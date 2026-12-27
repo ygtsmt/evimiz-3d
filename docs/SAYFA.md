@@ -17,6 +17,13 @@ Plain ES modules, no framework, no bundler, no build. One HTML page, one canvas,
 
 Units: metres. Plan/Blender coords `(x, y, z up)`; three = `(x, z, -y)`; helper `B(x,y,z)` (L21). **All saved data and ev.json use plan coords; `-position.z` is plan y.** +x is called Dogu (E), +y Kuzey (N) in unit names (real compass not confirmed). Angles `a` in saved items = three `rotation.y` in radians. `olcu` = `[en w, derinlik d, yukseklik h]`; `userData.b` is a Vector3 `(w, h, d)` - different order, easy to trip on.
 
+
+### Kapılar (27 Aralık akşamı eklendi, aşağıdaki haritada yok)
+- `kapi.js`: `MODEL` hazır desenler (mm, x menteseden kilide, y yukarıdan aşağı), `kapiKur()` -> `KAPI`. Eski `Kapi_X_Kanat` ve `Kapi_X_Kasa` gizlenir, yerine kod kapı çizer. Desen bir yükseklik resmine, oradan normal ve gölge resmine çevrilir. Işık eski kapının ışık resminden okunup küçük bir ışık resmine yazılır (`isikYaz`).
+- `kapipanel.js`: panel ve "Fotoğraftan kapı". `kapifoto.js`: fotoğrafı küçültür, `api/kapi` sonucunu düzleştirip desene çevirir (`desenYap`), elle yolda fotoğrafı düzleştirir (`duzlestir`).
+- Kayıt: `S.durum.kapi = {Oda1: {m: model, r: renk, kr: kasa rengi, kt: kol tipi, kc: kol rengi, a: 1 kapalı}}`; fotoğraftan gelen desenler kayıtta `kapiDes`, cihazda `localStorage['ev3d-kapilar']`.
+- `uygulama.js` içinde: `KAPI`, `kapiP()`, `kapiBak(id)` (kapının önüne geçer). Yeni kapının parçaları `S.yuzey` içindedir, `asil` adları `kapi_yeni`.
+
 ---
 ## 1. Files
 

@@ -6,6 +6,10 @@
 - Yürü: W A S D ya da ok tuşları (Shift ile hızlı). Bak: fareyle sürükle.
 - Üstteki düğmeler seni odaya götürür. Gündüz/Gece ışığı değiştirir, Üstten bütün evi gösterir, Fotoğraf görüntüyü indirir.
 - **Renk, fayans, parke:** değiştirmek istediğin yüzeye tıkla, listeden seç. "Bu bölüm", "Bu oda", "Bütün ev" diye nereye uygulanacağını seçersin.
+- **İç kapılar:** kapıya tıkla (ya da "Eşya ekle", "Model ve renk"). 20 model, 16 boya rengi ve ahşaplar; kasa rengi ve kol ayrı seçilir. "Bütün iç kapılar" dersen hepsi aynı olur. "Kapıyı kapat" deseni önden gösterir.
+  - **Fotoğraftan kapı:** "Fotoğraftan kapı ekle" de, beğendiğin kapının resmini seç ya da yapıştır. Deseni, rengi ve kolu okunup çizilir. Okuma kapalıysa dört köşeyi sen gösterirsin, fotoğraf kapıya kaplanır.
+  - Mağaza linkinde kapı varsa "Bu bir kapı: evdeki kapıya tak" düğmesi çıkar.
+  - Çelik giriş kapısı ve balkon kapıları bu listede yok, onların yalnız rengi değişir.
 - **Eşya:** "Eşya ekle", seç, sürükle. Eşya boş bir yere gelir; dolap gibi yüksek eşyalar pencere ve kapı önüne konmaz. Duvara yaklaşınca yaslanır. Tıklayınca kumaşı, rengi, yüksekliği değişir.
 - **Hazır mutfak ve banyo:** "Eşya ekle", "Hazır takım". Eskiler kendiliğinden kalkar, "Kaldır" dersen geri gelir.
 - **İnternette beğendiğin ürün:** linkini kopyala, "Eşya ekle"nin en üstündeki kutuya yapıştır. Adı, fotoğrafı, ölçüsü ve rengi kendi dolar; "Odaya koy" de.
@@ -42,10 +46,12 @@ Balkonların fotoğrafı yoktu, o yüzden modelde yok.
 - Link okuyucu: `scripts/link.py`. Denemek için `python3 scripts/link.py <url> [kayıtlı.html]`. Ürün türleri, tipik ölçüleri ve hangi modele benzediği `scripts/turler.py` içinde; çalıştırınca `gezinti/data/turler.json` yazılır. `b:` ile başlayan modeller kodla çizilir: `gezinti/kalip.js`. Fotoğraf inceleme `gezinti/urunfoto.js`.
 - Işık yeniden pişerse eklenen eşyanın parlaklığını da ölç: `scripts/esya_isigi_olc.mjs` (playwright-core ister), çıkan sayılar `data/esya_isigi.json`.
 - Yeni malzeme: `scripts/katalog.py`
+- İç kapılar: çizim `gezinti/kapi.js` (yeni model eklemek için `MODEL` listesi), panel `gezinti/kapipanel.js`, fotoğraf `gezinti/kapifoto.js`. Kapıların yeri ve ölçüsü `scripts/kapilar.py` ile `data/house.json`dan çıkar.
 
 ## İnternetteki sürüm
 - Adres ev sahibinde, repoya yazılmaz; ortak listenin adresi `gezinti/yerel.js` içinde (şifresiz, adresi bilen açar; arama motorlarına kapalı). Vercel, ücretsiz hesap. Ortak kayıtlar Vercel Blob deposu `evimiz-ortak` içinde.
 - Güncellemek: `.venv/bin/python scripts/yayinla.py`, sonra `cd yayin && vercel deploy --prod`. İlki `gezinti/` klasöründen `yayin/public` klasörünü üretir: ışık resimlerini ve modeli küçültür. `yayin/public` ve `yayin/py` elle değiştirilmez (`yayin/py/scripts/uc.py` hariç).
 - Sunucu parçaları: `yayin/api/link.py`, `yayin/api/al.py`, `yayin/api/ortak.js`. Sayfa tarafı `gezinti/ortak.js`.
+- Kapı fotoğrafını okuyan parça `yayin/api/kapi.js` Claude kullanır. Anahtar yalnız Vercel'de durur: proje ayarları, Environment Variables, `ANTHROPIC_API_KEY`; ekledikten sonra yeniden yayınla. Günde en çok 40 fotoğraf okur (`GUNLUK`).
 - Silinen ortak kaydın gövdesi depoda kalır, gerekirse geri konabilir.
 - Yavaş hatta yükleme koparsa aynı komutu yeniden çalıştır, giden dosyalar tekrar gitmez.

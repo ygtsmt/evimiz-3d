@@ -6,7 +6,8 @@
   "functions": {
     "api/link.py": { "maxDuration": 60, "includeFiles": "py/**", "excludeFiles": "{public,node_modules}/**" },
     "api/al.py": { "maxDuration": 60, "includeFiles": "py/**", "excludeFiles": "{public,node_modules}/**" },
-    "api/ortak.js": { "maxDuration": 30 }
+    "api/ortak.js": { "maxDuration": 30 },
+    "api/kapi.js": { "maxDuration": 240 }
   },
   "headers": [
     { "source": "/(.*)", "headers": [

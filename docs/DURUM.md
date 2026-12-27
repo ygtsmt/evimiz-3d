@@ -5,6 +5,7 @@
 - **Gezinti:** yürüme, odaya atlama, üstten bakış, fotoğraf indirme, telefonda dokunarak gezme.
 - **Deneme:** 74 malzeme (fayans, parke, boya, dolap, tezgah, kumaş), 63 hazır eşya, 3 hazır mutfak, 1 hazır banyo. Eski dolaplar kaldırılabiliyor.
 - **Linkten eşya:** mağaza linki yapıştırılıyor; ad, fotoğraf, ölçü, renk doluyor, eksikler tahminle (turuncu) tamamlanıyor.
+- **İç kapılar:** 7 iç kapının modeli (20 CNC desen), rengi, kasası, kolu seçiliyor; açılıp kapanıyor. Fotoğraftan kapı: Claude deseni okuyup çiziyor (canlı sitede `ANTHROPIC_API_KEY` ister); anahtar yoksa köşeler elle gösterilip fotoğraf kaplanıyor.
 - **Kombide logolu magnet, arka plan müziği** (TikTok'un resmi oynatıcısı, "Sesi kapat" düğmesiyle).
 - **İnternetteki sürüm:** Vercel'de, şifresiz, arama motorlarına kapalı. Kaydedilen "Seçenekler" siteyi açan herkeste ortak.
 
@@ -23,6 +24,9 @@ Ev sahibi modeli gördü: "inanılmaz iyi olmuş".
 - claude.ai/code bulut makinesinde sayfayı açıp ekran görüntüsü almak.
 
 ## Bilinen eksikler
+- Kapalı kapıda, eski açık kapının yere ve yan duvara düşen gölgesi duruyor (ışık önceden hesaplanmış). Kapalı kapının içinden yürünüyor.
+- Fotoğraf kaplanan kapıda kabartma düzdür, kol da resimdedir.
+- Çelik giriş kapısının ve balkon kapılarının modeli değişmiyor.
 - Eklenen eşyanın içinden yürünüyor, eşyalar üst üste sürüklenebiliyor.
 - Tek duvarı ayrı renge boyamak yok: salon ve odalarda bütün duvarlar tek parça.
 - Koyu duvar rengi odanın ışığını gerçekteki gibi karartmıyor (ışık önceden hesaplanmış).

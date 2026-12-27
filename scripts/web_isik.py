@@ -94,4 +94,5 @@ for k, v in json.loads((OUT.parents[1] / "data/esya_isigi.json").read_text()).it
     if k in out["odalar"]: out["odalar"][k]["ek"] = v
 if (R / "data/magnet.json").exists(): out["magnet"] = json.loads((R / "data/magnet.json").read_text())   # eve ozel suslemeler (uygulama.js magnetKur)
 if (R / "data/muzik.json").exists(): out["muzik"] = json.loads((R / "data/muzik.json").read_text())   # arka plan muzigi (muzik.js)
+if (R / "data/kapilar.json").exists(): out["kapilar"] = json.loads((R / "data/kapilar.json").read_text())   # ic kapi olculeri (scripts/kapilar.py, kapi.js)
 (OUT / "ev.json").write_text(json.dumps(out, ensure_ascii=False)); print("isik", {k: len(v) for k, v in isik.items()}, "yurunur parca", len(ps), [round(p.area, 1) for p in ps], sum(f.stat().st_size for f in (OUT / "isik").iterdir()) // 1024, "KB")
