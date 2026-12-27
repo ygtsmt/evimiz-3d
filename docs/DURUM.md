@@ -1,7 +1,8 @@
 # Son durum (27 Aralık 2026)
 
 ## Biten ve çalışan
-- **Ev modeli:** giriş, koridor, tuvalet, banyo, mutfak, salon, üç oda. Bugünkü haliyle, gündüz ve gece ışığıyla. 111 telefon fotoğrafından çıkarıldı.
+- **Ev modeli:** giriş, koridor, tuvalet, banyo, mutfak, salon, üç oda. 111 telefon fotoğrafından çıkarıldı. Işık yalnız gündüz (27 Aralık gecesi gece ışığı kaldırıldı, Gündüz/Gece düğmesi gizli).
+- **Yenileme (açılışta görünen hal):** salon, üç oda, giriş ve koridorda vizon meşe laminat (tahta 19 × 129 cm, giriş kapısından banyoya doğru, kapılardan kesintisiz); parke olan her yerde 10 cm beyaz düz süpürgelik; salon, odalar, giriş, koridor ve mutfakta 12 × 12 cm sade kartonpiyer; eski kartonpiyer ve perdelik alçılar ile oda eşiklerindeki metal çıtalar yok; mutfak, banyo, tuvalet kapısında 1 cm gümüş parke-fayans çıtası; yedi iç kapı beyaz tek panel, mat krom kol, 5,5 cm kasa. Işık bu hale göre pişti. "Tadilatsız hali" eski evi gösterir, "Yenilenmiş hali" geri getirir. Ürün markası ve kodu yok, sipariş verilmedi.
 - **Gezinti:** yürüme, odaya atlama, üstten bakış, fotoğraf indirme, telefonda dokunarak gezme.
 - **Deneme:** 74 malzeme (fayans, parke, boya, dolap, tezgah, kumaş), 63 hazır eşya, 3 hazır mutfak, 1 hazır banyo. Eski dolaplar kaldırılabiliyor.
 - **Linkten eşya:** mağaza linki yapıştırılıyor; ad, fotoğraf, ölçü, renk doluyor, eksikler tahminle (turuncu) tamamlanıyor.
@@ -13,6 +14,7 @@
 Ev sahibi modeli gördü: "inanılmaz iyi olmuş".
 
 ## Bekleyenler
+0. **Yenilemede sorulmadan seçilenler:** parkenin yönü (girişten banyoya), mutfağa da kartonpiyer, kasa eni 5,5 cm (mutfakta raf kapıya 5,6 cm; 7 cm'lik pervaz rafa giriyordu), mutfak/banyo/tuvalet kapısının da beyaz olması, kol tipi (yuvarlak rozetli). Beğenilmezse değişir. Karar bekleyen: pencere ve balkon kapıları beyaz mı olsun, perde için tavana gizli ray mı korniş mi.
 1. **Gerçek ölçüler:** salonun ve mutfağın eni boyu, balkonlu odanın boyu, tavan yüksekliği. En yararlı ilk ölçü giriş holünün eni (modelde 1,93 m). Gelince `data/olculer.json` ya da `data/plan_duzeltme.json` içine yazılır, ev yeniden kurulur (OKU.md, "Geliştirici notu").
 2. **Balkon fotoğrafları:** üç balkon kapısı var, balkonlar modelde yok.
 3. **Neler kalacak:** petek, kombi, kapı, pencere, elektrik tadilatta kalacak mı, konuşulmadı. Simülasyondaki "kaldırılabilir" listesi yalnız bir varsayım.
@@ -25,6 +27,8 @@ Ev sahibi modeli gördü: "inanılmaz iyi olmuş".
 - claude.ai/code bulut makinesinde sayfayı açıp ekran görüntüsü almak.
 
 ## Bilinen eksikler
+- "Tadilatsız hali"nde duvar ve zeminin ışığı yeni hale göre pişti; eski kartonpiyer ve perdeliğin tavana düşen gölgesi yok (fark küçük). Eski kayıtlı seçenekler eski evle açılır.
+- Balkon kapılarının altındaki dar parke şeridi aynı parkeyle kaplandı ama tahtaların yönü odayla aynı olmayabilir.
 - Kapalı kapıda, eski açık kapının yere ve yan duvara düşen gölgesi duruyor (ışık önceden hesaplanmış). Kapalı kapının içinden yürünüyor.
 - Fotoğraftan döşemede tek karodan çoğaltılan desen kendini tekrar eder; resimdeki parlama ya da leke de karoyla birlikte gelir. Pinterest linki açılmaz, resim gerekir.
 - Fotoğraf kaplanan kapıda kabartma düzdür, kol da resimdedir.

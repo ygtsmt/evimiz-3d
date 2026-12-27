@@ -2,7 +2,8 @@ import { chromium } from 'playwright-core';
 const b = await chromium.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: true, args: ['--use-angle=metal', '--enable-gpu', '--ignore-gpu-blocklist'] });
 const p = await b.newPage({ viewport: { width: 900, height: 600 } }); p.on('pageerror', e => console.log('HATA', e.message)); p.on('console', m => m.type() === 'error' && console.log('K', m.text().slice(0, 300)));
 await p.goto('http://localhost:8123/'); await p.waitForFunction(() => document.body.dataset.hazir, null, { timeout: 60000 });
-for (const mod of ['gunduz', 'gece']) { console.log(mod, JSON.stringify(await p.evaluate(async mod => {
+for (const mod of await p.evaluate(() => Object.keys(EV.S.ev.isik))) {   // pisirilmis isik modlari (bugun yalniz gunduz)
+ console.log(mod, JSON.stringify(await p.evaluate(async mod => {
   const T = await import('three'), { S, R, sahne, esyaG } = EV; if (S.isik !== mod) await EV.isikDegis(mod); await new Promise(r => setTimeout(r, 1500)); const N = 64, rt = new T.WebGLCubeRenderTarget(N, { type: T.FloatType }), cc = new T.CubeCamera(.05, 40, rt), o = {}, tm = R.toneMapping; R.toneMapping = T.NoToneMapping; esyaG.visible = false;
   const oku = () => { const l = [], a = new Float32Array(N * N * 4); for (let f = 0; f < 6; f++) { R.readRenderTargetPixels(rt, 0, 0, N, N, a, f); for (let i = 0; i < N * N; i++) l.push([.2126 * a[i * 4] + .7152 * a[i * 4 + 1] + .0722 * a[i * 4 + 2], f]); } return l; }, orta = l => l.reduce((a, b) => a + b, 0) / l.length;
   for (const [id, z] of Object.entries(S.ev.odalar)) {

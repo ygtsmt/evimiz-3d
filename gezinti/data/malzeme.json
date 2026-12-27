@@ -644,6 +644,13 @@
 "cc": 0.0,
 "e": 0.0
 },
+"cita_gumus": {
+"c": "#d3d4d3",
+"r": 0.3,
+"m": 0.85,
+"cc": 0.0,
+"e": 0.0
+},
 "davlumbaz_beyaz": {
 "c": "#e9ebee",
 "r": 0.28,
@@ -1066,6 +1073,13 @@
 "karanlik": {
 "c": "#0b0b0c",
 "r": 0.8,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"kartonpiyer_beyaz": {
+"c": "#f0efeb",
+"r": 0.55,
 "m": 0.0,
 "cc": 0.0,
 "e": 0.0
@@ -1529,6 +1543,13 @@
 "r": 0.375,
 "cc": 0.0,
 "ns": 0.1
+},
+"supurgelik_beyaz": {
+"c": "#efeee9",
+"r": 0.36,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
 },
 "supurgelik_fayans": {
 "d": "floor_beige_d.webp",

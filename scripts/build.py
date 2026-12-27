@@ -14,7 +14,7 @@ import lib
 from fixtures import *
 from lib import *
 
-ZONES = ["mutfak", "banyo_wc", "hol", "odalar"]
+ZONES = ["mutfak", "banyo_wc", "hol", "odalar", "yenileme"]
 
 
 def shell(h, g):

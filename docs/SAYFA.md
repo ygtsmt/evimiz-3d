@@ -24,6 +24,15 @@ Units: metres. Plan/Blender coords `(x, y, z up)`; three = `(x, z, -y)`; helper 
 - `dosemepanel.js`: `foto` -> `oku` (`api/doseme`) -> `bulunan` -> `bitir` -> `ayar`; elle yol `isaret`. Zemin ve duvar paneline `parca()` ekler. `uygulama.js` içinde `DOS`, `dosP()`.
 - `dikKay(o)`: banyo ve mutfakta alt duvar, bordür, üst duvar ayrı parçadır; yeni kaplama yerden tavana tek sıra gitsin diye kaydırılır (katalogdaki fayanslar için de).
 
+### Yenileme (27 Aralık gecesi eklendi, aşağıdaki haritada yok)
+- Veri: `ev.json` `yenileme = {yeni: [birim], eski: [birim], yuzey: {anahtar: tarif}, kapi: {Oda1: {...}}}` (`scripts/web_isik.py`, kaynak `data/yenileme.json` + `data/yenileme_birim.json`). Geometri `scripts/yenileme.py`; yeni birimlerin adı `_Yeni` ile biter.
+- Durum: `S.durum.yeni = 1` yenilenmiş hal. `topla()` bunu `yeni: 1` diye yazar; işaretsiz eski kayıtlar ve "Tadilatsız hali" (`{}`) eski evi gösterir. Açılışta kayıt yoksa `yeniHal()` kurulur (parke tabanı + yedi kapı).
+- `tadGor(b)`: yeni birim yalnız yenide, eski birim yalnız eskide görünür (`gizle` ve `tadilatKur` buna bakar; kullanıcının kaldırdıkları `gizli`de ayrıca durur).
+- `taban(o)`: yenide parke kullanıcı seçimi değil tabandır: `uygula(o, null)` ("İlk haline döndür") parkeye döner, `S.durum.yuzey` yalnız kullanıcının seçimlerini tutar.
+- Zemin "Bu oda": odanın bütün zemin parçaları (kapı altındaki `Zemin_<oda>_Esik_..._Yeni` parke parçaları dahil).
+- Işık: eski birimler `<oda>_t` haritasında, yeni hal ışığında pişer (pişerken yeniler saklanır). Gece ışığı yok: `ev.json isik.gece` yoksa `#gun` gizlenir, `isikDegis('gece')` bir şey yapmaz.
+- Kapı kasası/pervaz eni: `ev.json kapilar[id].p` (m, `scripts/kapilar.py`, `data/yenileme.json kapi_pervaz`); yoksa 7 cm.
+
 ### Kapılar (27 Aralık akşamı eklendi, aşağıdaki haritada yok)
 - `kapi.js`: `MODEL` hazır desenler (mm, x menteseden kilide, y yukarıdan aşağı), `kapiKur()` -> `KAPI`. Eski `Kapi_X_Kanat` ve `Kapi_X_Kasa` gizlenir, yerine kod kapı çizer. Desen bir yükseklik resmine, oradan normal ve gölge resmine çevrilir. Işık eski kapının ışık resminden okunup küçük bir ışık resmine yazılır (`isikYaz`).
 - `kapipanel.js`: panel ve "Fotoğraftan kapı". `kapifoto.js`: fotoğrafı küçültür, `api/kapi` sonucunu düzleştirip desene çevirir (`desenYap`), elle yolda fotoğrafı düzleştirir (`duzlestir`).

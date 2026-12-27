@@ -1,0 +1,137 @@
+{
+ "_not": "Yenileme (27 Aralik 2026). Evin acilista gorunen hali budur; 'Tadilatsiz hali' eski hali gosterir. 'eski': yerine yenisi konan Blender birimleri (yenide gizlenir). Yeni birimlerin adi '_Yeni' ile biter (scripts/yenileme.py). 'parke': parke dosenen yuzeyler (birim|malzeme) ve tarif. 'kapi': yedi ic kapinin hali (gezinti/kapi.js). kapi_pervaz: kapi kasasi/pervaz eni (m); mutfakta raf kapiya 5,6 cm, 7 cm'lik pervaz rafa giriyordu. Olculer fotograftan tahmindir: siparisten once metreyle olc.",
+ "kapi_pervaz": 0.055,
+ "eski": [
+  "Salon_Supurgelik",
+  "Oda1_Supurgelik",
+  "Oda2_Supurgelik",
+  "Oda3_Supurgelik",
+  "Hol_Supurgelik",
+  "Salon_Perdelik_Dogu_Kuzey",
+  "Salon_Kartonpiyer_Bati_Guney",
+  "Oda1_Perdelik_Bati",
+  "Oda1_Perdelik_Kuzey",
+  "Oda2_Perdelik",
+  "Oda3_Perdelik",
+  "Mutfak_Kartonpiyer",
+  "Kapi_Oda1_Esik",
+  "Kapi_Oda2_Esik",
+  "Kapi_Oda3_Esik",
+  "Kapi_Salon_Esik",
+  "Kapi_Mutfak_Esik",
+  "Kapi_Banyo_Esik",
+  "Kapi_Wc_Esik"
+ ],
+ "parke": {
+  "yuzey": [
+   "Zemin_hol|floor_beige",
+   "Zemin_koridor|floor_beige",
+   "Zemin_salon|laminate",
+   "Zemin_oda1|laminate",
+   "Zemin_oda2|laminate",
+   "Zemin_oda3|laminate",
+   "Zemin_salon_Esik_Salon_Yeni|laminate",
+   "Zemin_oda1_Esik_Oda1_Yeni|laminate",
+   "Zemin_oda2_Esik_Oda2_Yeni|laminate",
+   "Zemin_oda3_Esik_Oda3_Yeni|laminate",
+   "Zemin_hol_Esik_Mutfak_Yeni|laminate",
+   "Zemin_koridor_Esik_Banyo_Yeni|laminate",
+   "Zemin_koridor_Esik_Wc_Yeni|laminate",
+   "Balkon_Kapisi_salon_Esik|laminate",
+   "Balkon_Kapisi_oda1_Esik|laminate"
+  ],
+  "tarif": {
+   "id": "m27",
+   "ad": "Vizon meşe 19×129",
+   "grup": "Parke",
+   "sinif": [
+    "zemin"
+   ],
+   "d": "kat/m27_d.webp",
+   "n": "kat/m27_n.webp",
+   "w": 2.58,
+   "h": 2.66,
+   "r": 0.38,
+   "ns": 0.7
+  }
+ },
+ "kapi": {
+  "Oda1": {
+   "m": "cerceve1",
+   "r": {
+    "id": "kf1f0ec",
+    "ad": "Beyaz",
+    "c": "#f1f0ec",
+    "r": 0.42
+   },
+   "kt": "yuvarlak",
+   "kc": "krom"
+  },
+  "Oda2": {
+   "m": "cerceve1",
+   "r": {
+    "id": "kf1f0ec",
+    "ad": "Beyaz",
+    "c": "#f1f0ec",
+    "r": 0.42
+   },
+   "kt": "yuvarlak",
+   "kc": "krom"
+  },
+  "Oda3": {
+   "m": "cerceve1",
+   "r": {
+    "id": "kf1f0ec",
+    "ad": "Beyaz",
+    "c": "#f1f0ec",
+    "r": 0.42
+   },
+   "kt": "yuvarlak",
+   "kc": "krom"
+  },
+  "Salon": {
+   "m": "cerceve1",
+   "r": {
+    "id": "kf1f0ec",
+    "ad": "Beyaz",
+    "c": "#f1f0ec",
+    "r": 0.42
+   },
+   "kt": "yuvarlak",
+   "kc": "krom"
+  },
+  "Mutfak": {
+   "m": "cerceve1",
+   "r": {
+    "id": "kf1f0ec",
+    "ad": "Beyaz",
+    "c": "#f1f0ec",
+    "r": 0.42
+   },
+   "kt": "yuvarlak",
+   "kc": "krom"
+  },
+  "Banyo": {
+   "m": "cerceve1",
+   "r": {
+    "id": "kf1f0ec",
+    "ad": "Beyaz",
+    "c": "#f1f0ec",
+    "r": 0.42
+   },
+   "kt": "yuvarlak",
+   "kc": "krom"
+  },
+  "Wc": {
+   "m": "cerceve1",
+   "r": {
+    "id": "kf1f0ec",
+    "ad": "Beyaz",
+    "c": "#f1f0ec",
+    "r": 0.42
+   },
+   "kt": "yuvarlak",
+   "kc": "krom"
+  }
+ }
+}

@@ -327,3 +327,13 @@ Süreç
 - Karar: Pinterest linki okunmaz. robots.txt sıradan okuyuculara kapalı ("Disallow: /"), engel aşılmaz; resim kaydedilip atılır.
 - Karar: sitede şifre olmadığı için kapı ve döşeme okuması birlikte günde 40 ile sınırlı.
 - Ders: parkede tahtayı aynalayarak uzatmak kaleydoskop gibi durdu → parçalar birbirine eritilir. Büyük mermer plakayı dikişsiz doku yapmak ek yerlerini bulandırdı → tek büyük karo sayılır.
+
+# Bölüm 4: yenileme (27 Aralık gecesi)
+
+- Nişanlısı kendi bilgisayarında bir yenileme yaptırmış ama GitHub'a gönderememiş; elimizde yalnız o işin özeti (MD) vardı. Ev sahibi "kız arkadaşımın dedikleri yapılsın" dedi; bu repoda özetteki gibi yeniden yapıldı.
+- İstenenler: vizon meşe laminat (19 × 129 cm, odadan odaya kesintisiz; salon, üç oda, giriş, koridor), 10 × 1,6 cm beyaz düz süpürgelik (üstü hafif eğimli), 12 × 12 cm sade iç bükey kartonpiyer (mutfak dahil), eski kartonpiyer ve perdelik alçıların kalkması, oda eşiklerinde metal çıtanın kalkması, mutfak/banyo/tuvalet kapısında 1 cm açık gümüş çıta, yedi iç kapı beyaz tek panel + mat metal kol, kapı 4 cm.
+- Değişmeyenler: banyo/tuvalet/mutfak fayansları, mutfak dolabı ve tezgah, banyo/tuvalet takımları, pencereler ve balkon kapıları, çelik kapı, duvar boyası, petek, kombi, lambalar.
+- Ev sahibi: "Gece ışığına gerek yok." Işık yalnız gündüz pişirildi, gece düğmesi gizlendi.
+- Karar: eski parçalar silinmedi, "Tadilatsız hali" eski evi göstermeye devam etsin diye. Eski evin duvar ışığı yeni hale göre (fark küçük).
+- Karar: kasa eni 5,5 cm. Mutfakta raf ve tezgah kapı açıklığına 5,6 cm; 7 cm'lik pervaz rafa 1,4 cm giriyordu.
+- Parke dokusu katalogda yoktu: Poly Haven'ın serbest lisanslı (CC0) meşe kaplamasından vizon tonda, 19 × 129 cm tahtalarla üretildi ("Vizon meşe 19×129").

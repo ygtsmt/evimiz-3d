@@ -1,38 +1,29 @@
 {
  "hol": {
-  "gunduz": 1.01,
-  "gece": 1.1
+  "gunduz": 1.08
  },
  "koridor": {
-  "gunduz": 1.02,
-  "gece": 1.17
+  "gunduz": 1.0
  },
  "wc": {
-  "gunduz": 1.1,
-  "gece": 1.12
+  "gunduz": 1.17
  },
  "banyo": {
-  "gunduz": 1.31,
-  "gece": 1.33
+  "gunduz": 1.3
  },
  "mutfak": {
-  "gunduz": 1.37,
-  "gece": 1.39
+  "gunduz": 1.63
  },
  "salon": {
-  "gunduz": 1.43,
-  "gece": 1.32
+  "gunduz": 1.62
  },
  "oda1": {
-  "gunduz": 1.38,
-  "gece": 1.24
+  "gunduz": 1.43
  },
  "oda2": {
-  "gunduz": 1.24,
-  "gece": 1.24
+  "gunduz": 1.32
  },
  "oda3": {
-  "gunduz": 1.31,
-  "gece": 1.25
+  "gunduz": 1.45
  }
 }

@@ -4,7 +4,8 @@
 
 ## Gezerken
 - Yürü: W A S D ya da ok tuşları (Shift ile hızlı). Bak: fareyle sürükle.
-- Üstteki düğmeler seni odaya götürür. Gündüz/Gece ışığı değiştirir, Üstten bütün evi gösterir, Fotoğraf görüntüyü indirir.
+- Üstteki düğmeler seni odaya götürür. Üstten bütün evi gösterir, Fotoğraf görüntüyü indirir. Işık yalnız gündüz (gece ışığı kaldırıldı).
+- **Ev yenilenmiş haliyle açılır:** vizon meşe parke (tahta 19 × 129 cm, odadan odaya kesintisiz), 10 cm beyaz süpürgelik, 12 cm sade kartonpiyer, beyaz tek panelli iç kapılar (mat krom kol, 5,5 cm kasa). Eski kartonpiyer, perdelik alçılar ve kapı eşiklerindeki metal çıtalar yok; mutfak, banyo ve tuvalet kapısında 1 cm gümüş geçiş çıtası var. Evin eski hali için "Seçenekler", "Tadilatsız hali"; yenisine dönmek için "Yenilenmiş hali". Ölçüler fotoğraftan tahmindir, sipariş öncesi metreyle ölç.
 - **Renk, fayans, parke:** değiştirmek istediğin yüzeye tıkla, listeden seç. "Bu bölüm", "Bu oda", "Bütün ev" diye nereye uygulanacağını seçersin.
 - **Fotoğraftan döşe:** Pinterest'te ya da başka yerde beğendiğin banyonun, salonun resmini at; zemini ve duvarı evine döşensin. "Eşya ekle", "Fotoğraftan döşe" de ya da bir zemine, duvara tıklayıp aynı düğmeye bas. Resmi seç ya da yapıştır.
   - Resimdeki kaplamalar numaralı çıkar. "Yer bu olsun", "Duvar bu olsun" diye seç, odayı seç, "Eve döşe" de. Yanlış yeri almışsa "Yerini düzelt" ile dört noktayı kendin koy.
@@ -24,7 +25,6 @@
   - Trendyol ve Amazon gibi siteler sayfayı programlara okutmuyor. O zaman ad linkten alınır, ölçüler tahmin edilir. Tam ölçü için ürün sayfasında ⌘A, ⌘C yapıp çıkan kutuya yapıştır.
   - Sonradan düzeltmek için eşyaya tıkla, "Ölçüsünü düzelt" de. Adı, türü, rengi ve fotoğrafı da oradan değişir. "Geri al" eski ölçüye döndürür.
 - **Linksiz eşya:** "Eşya ekle", "Kendi eşyan", "Linksiz ekle". Ölçüsünü elle yaz. Elinde .glb dosyası varsa gerçek modeli gelir.
-- **Müzik:** sayfaya ilk dokunduğunda başlar, sürekli döner. Alttaki "Sesi kapat" ile susturursun, seçimini hatırlar. İnternet ister.
 - **Seçenekler:** denediğin hali kaydet, sonra karşılaştır. Kaydettiklerin ortaktır: siteyi açan herkes görür, siler. Kaydetmediğin düzen yalnız o cihazda durur. Bilgisayarda eskiden kaydettiklerini "Ortak yap" ile siteye gönderirsin.
 
 ## Resimler
@@ -38,7 +38,7 @@ Balkonların fotoğrafı yoktu, o yüzden modelde yok.
 
 ## Geliştirici notu
 - Plan: `data/analiz/plan_walk.json` + düzeltmeler `data/plan_duzeltme.json` -> `scripts/make_house.py` -> `data/house.json`
-- Her şeyi yeniden kur: `scripts/make_house.py data/analiz/plan_walk.json` (`.venv/bin/python` ile), sonra `scripts/gezinti_yap.sh --res 2048 --samples 128 --modlar gunduz,gece`
+- Her şeyi yeniden kur: `scripts/make_house.py data/analiz/plan_walk.json` (`.venv/bin/python` ile), sonra `caffeinate -i scripts/gezinti_yap.sh --res 2048 --samples 128 --modlar gunduz` (gece ışığı pişirilmiyor; sayfa gece ışığı yoksa Gündüz/Gece düğmesini gizler)
 - Ürün ekle: `scripts/urunler.py` (LISTE), sonra Blender ile `scripts/urun_ekle.py -- --id <id>` ve `scripts/urun_katalog.py`
 - Fotoğrafla karşılaştır: `scripts/karsilastir.py --photos 77,82 --out /tmp/x`
 - Hareketsiz görüntü: `scripts/resim.py` (açılar ve oda başına pozlama `data/resim_acilari.json`), sonuçlar `renders/`
@@ -52,6 +52,7 @@ Balkonların fotoğrafı yoktu, o yüzden modelde yok.
 - Işık yeniden pişerse eklenen eşyanın parlaklığını da ölç: `scripts/esya_isigi_olc.mjs` (playwright-core ister), çıkan sayılar `data/esya_isigi.json`.
 - Yeni malzeme: `scripts/katalog.py`
 - Fotoğraftan döşeme: resim işleme ve dizme `gezinti/doseme.js`, ekranlar `gezinti/dosemepanel.js`, okuyan sunucu parçası `yayin/api/doseme.js`.
+- Yenileme (parke, süpürgelik, kartonpiyer, eşikler, açılıştaki kapılar): veri `data/yenileme.json`, geometri `scripts/yenileme.py`. Yeni Blender birimlerinin adı `_Yeni` ile biter; eskiler silinmez, kendi ışık haritasında (`<oda>_t`) durur, sayfa ikisinden birini gösterir. Parke kataloğa da eklendi: "Vizon meşe 19×129" (`scripts/katalog.py`, Poly Haven CC0 meşe dokusundan).
 - İç kapılar: çizim `gezinti/kapi.js` (yeni model eklemek için `MODEL` listesi), panel `gezinti/kapipanel.js`, fotoğraf `gezinti/kapifoto.js`. Kapıların yeri ve ölçüsü `scripts/kapilar.py` ile `data/house.json`dan çıkar.
 
 ## İnternetteki sürüm

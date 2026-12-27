@@ -14,11 +14,13 @@ ROOT = Path(__file__).resolve().parent.parent
 TILE = {"wall_h": .252, "border": .077}
 
 # oda -> malzeme. Fayans degistirmek icin burasi (ya da simulasyondaki secici) yeterli.
+# zemin UV'si: butun kuru odalarda ayni (dunya y, x) ve ayni kaydirma -> parke kapidan kapiya kesintisiz devam eder (yenileme 2026-12-27).
+# Kare karoda eksenleri degistirmek derzleri yerinden oynatmaz.
 FIN = {
-    "hol": dict(floor_mat="floor_beige"), "koridor": dict(floor_mat="floor_beige"),
+    "hol": dict(floor_mat="floor_beige", floor_grain="x"), "koridor": dict(floor_mat="floor_beige", floor_grain="x"),
     "salon": dict(floor_mat="laminate", floor_grain="x"),
     "oda1": dict(floor_mat="laminate", floor_grain="x"), "oda2": dict(floor_mat="laminate", floor_grain="x"), "oda3": dict(floor_mat="laminate", floor_grain="x"),
-    "mutfak": dict(floor_mat="floor_beige", bands=[["kit_beige", 0, 1.0], ["border_kitchen", 1.0, 1.07], ["kit_white", 1.07, 9]]),
+    "mutfak": dict(floor_mat="floor_beige", floor_grain="x", bands=[["kit_beige", 0, 1.0], ["border_kitchen", 1.0, 1.07], ["kit_white", 1.07, 9]]),
     "banyo": dict(floor_mat="floor_blue", bands=[["tile_blue", 0, 1.008], ["border_blue", 1.008, 1.085], ["tile_white", 1.085, 9]]),
     "wc": dict(floor_mat="floor_blue", bands=[["tile_blue", 0, 1.008], ["border_blue", 1.008, 1.085], ["tile_white", 1.085, 9]]),
 }
@@ -60,7 +62,7 @@ def main():
         f = FIN[r["id"]]
         q = {"id": r["id"], "name": r["name_tr"], "polygon": [[r3(x), r3(y)] for x, y in p.exterior.coords[:-1]], "ceiling_h": r["ceiling_h"],
              "floor_mat": f["floor_mat"]}
-        if f["floor_mat"] == "floor_beige":
+        if f["floor_mat"] in ("floor_beige", "laminate"):
             q["floor_off"] = [.334, 3.837]
         if "floor_grain" in f:
             q["floor_grain"] = f["floor_grain"]

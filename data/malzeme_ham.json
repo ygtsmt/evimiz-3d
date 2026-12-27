@@ -472,6 +472,20 @@
 "sss": 0.0,
 "var": 0.0
 },
+"cita_gumus": {
+"kind": "flat",
+"color": "#d3d4d3",
+"rough": 0.3,
+"metal": 0.85,
+"coat": 0.0,
+"trans": 0.0,
+"ior": 1.45,
+"emit": 0.0,
+"bump": 0.0,
+"bump_scale": 60,
+"sss": 0.0,
+"var": 0.0
+},
 "conduit_grey": {
 "kind": "flat",
 "color": "#9aa3a8",
@@ -1274,6 +1288,20 @@
 "kind": "flat",
 "color": "#0b0b0c",
 "rough": 0.8,
+"metal": 0.0,
+"coat": 0.0,
+"trans": 0.0,
+"ior": 1.45,
+"emit": 0.0,
+"bump": 0.0,
+"bump_scale": 60,
+"sss": 0.0,
+"var": 0.0
+},
+"kartonpiyer_beyaz": {
+"kind": "flat",
+"color": "#f0efeb",
+"rough": 0.55,
 "metal": 0.0,
 "coat": 0.0,
 "trans": 0.0,
@@ -2305,6 +2333,20 @@
 "coat": 0.0,
 "contrast": 0.5,
 "nor": 0.1
+},
+"supurgelik_beyaz": {
+"kind": "flat",
+"color": "#efeee9",
+"rough": 0.36,
+"metal": 0.0,
+"coat": 0.0,
+"trans": 0.0,
+"ior": 1.45,
+"emit": 0.0,
+"bump": 0.0,
+"bump_scale": 60,
+"sss": 0.0,
+"var": 0.0
 },
 "supurgelik_fayans": {
 "kind": "tile",

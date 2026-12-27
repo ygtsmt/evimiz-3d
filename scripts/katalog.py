@@ -17,11 +17,11 @@ def nz(H, W, sc, r):
 
 
 def karo(ad, tw, th, nx, ny, yuzey, derz, gw=.002, bevel=.0012, var=.012, seed=1, kaydir=0, rough=.1):
-    """yuzey(H,W,rng)->rgb; her karo ayri kesit alir. kaydir: sira kaydirma orani (tugla dizilis)."""
+    """yuzey(H,W,rng)->rgb; her karo ayri kesit alir. kaydir: sira kaydirma orani (tugla dizilis) ya da her sira icin ayri oran listesi (parke)."""
     r = rng0(seed); W, H = round(tw * nx * PX), round(th * ny * PX); img = np.zeros((H, W, 3), np.float32)
     big = yuzey(max(H, W) + 64, max(H, W) + 64, r); h = np.ones((H, W), np.float32)
     for j in range(ny):
-        y0, y1 = round(j * H / ny), round((j + 1) * H / ny); off = round((j * kaydir % 1) * tw * PX)
+        y0, y1 = round(j * H / ny), round((j + 1) * H / ny); off = round(((kaydir[j] if isinstance(kaydir, (list, tuple)) else j * kaydir) % 1) * tw * PX)
         for i in range(nx):
             x0, x1 = round(i * W / nx), round((i + 1) * W / nx); a, b = y1 - y0, x1 - x0
             sy, sx = r.integers(0, big.shape[0] - a + 1), r.integers(0, big.shape[1] - b + 1); t = big[sy:sy + a, sx:sx + b]
@@ -128,6 +128,8 @@ MAL += [
     ("Tezgah", "Gri kuvars", [TZ, K], levha(duz("#b3b1ac", "#a19f9a", .5, ((.05, 1), (.006, .8)), .05), 35, .22)),
     ("Tezgah", "Beyaz kuvars", [TZ, K], levha(duz("#edece8", "#dddbd5", .5, ((.05, 1), (.006, .8)), .03), 36, .16)),
     ("Tezgah", "Masif meşe", [TZ, K], lambda a: foto(a, "oak_veneer_01", 1.83, "#b88f5c", 1.0, .4, 90, "")),
+    # yenilemede secilen parke (2026-12-27): genis tahtali bej-gri (vizon) mese laminat, tahta 19 x 129 cm, siralar rastgele kaydirilmis. Doku: Poly Haven oak_veneer_01 (CC0)
+    ("Parke", "Vizon meşe 19×129", [Z], lambda a: karo(a, 1.29, .19, 2, 14, ahsap("oak_veneer_01", "#ada193", .65), "#7a7064", kaydir=[0, .62, .27, .81, .44, .09, .70, .36, .93, .55, .18, .77, .40, .05], seed=41, rough=.38, var=.035, gw=.0012, bevel=.0014)),
 ]
 KUMAS = [("Keten", "rough_linen", .27, [("Kırık beyaz", "#e6e0d4"), ("Bej", "#c9b99f"), ("Açık gri", "#b9b8b4"), ("Koyu gri", "#5a5b5e"), ("Adaçayı", "#8b957c"), ("Lacivert", "#2f3d55")]),
          ("Bukle", "curly_teddy_natural", .24, [("Krem", "#ebe4d6"), ("Kum", "#cdbfa8"), ("Gri", "#a5a4a1")]),

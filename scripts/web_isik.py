@@ -94,4 +94,7 @@ for k, v in json.loads((OUT.parents[1] / "data/esya_isigi.json").read_text()).it
     if k in out["odalar"]: out["odalar"][k]["ek"] = v
 if (R / "data/magnet.json").exists(): out["magnet"] = json.loads((R / "data/magnet.json").read_text())   # eve ozel suslemeler (uygulama.js magnetKur)
 if (R / "data/kapilar.json").exists(): out["kapilar"] = json.loads((R / "data/kapilar.json").read_text())   # ic kapi olculeri (scripts/kapilar.py, kapi.js)
+if (R / "data/yenileme.json").exists():   # yenilenmis hal (acilista gorunen): yeni/eski birimler, parke, kapilar (uygulama.js 'yenileme')
+    Y = json.loads((R / "data/yenileme.json").read_text()); Yb = json.loads((R / "data/yenileme_birim.json").read_text()) if (R / "data/yenileme_birim.json").exists() else {}
+    out["yenileme"] = {"yeni": Yb.get("yeni", []), "eski": Yb.get("eski", Y["eski"]), "yuzey": {k: Y["parke"]["tarif"] for k in Y["parke"]["yuzey"]}, "kapi": Y["kapi"]}
 (OUT / "ev.json").write_text(json.dumps(out, ensure_ascii=False)); print("isik", {k: len(v) for k, v in isik.items()}, "yurunur parca", len(ps), [round(p.area, 1) for p in ps], sum(f.stat().st_size for f in (OUT / "isik").iterdir()) // 1024, "KB")

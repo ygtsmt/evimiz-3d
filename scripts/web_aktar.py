@@ -13,6 +13,8 @@ opt = lambda k, d: A[A.index("--" + k) + 1] if "--" + k in A else d
 RES, SMP, MODS = int(opt("res", 2048)), int(opt("samples", 192)), opt("modlar", "gunduz,gece").split(",")
 OUT = ROOT / "gezinti/data"; NP = ROOT / "data/isik_ham"; NP.mkdir(exist_ok=True, parents=True); (OUT / "isik").mkdir(exist_ok=True, parents=True)
 h = json.loads((ROOT / "data/house.json").read_text())
+YN = json.loads((ROOT / "data/yenileme.json").read_text()) if (ROOT / "data/yenileme.json").exists() else {}   # yenileme: eski birimler kendi isik haritasinda (_t), yenilerin adi _Yeni ile biter
+ESKI = set(YN.get("eski", []))
 rooms = {r["id"]: r["polygon"] for r in h["rooms"] if not r.get("outdoor")}
 sc = bpy.context.scene
 
@@ -165,8 +167,9 @@ for k, u in units.items():
     o["birim"], o["oda"], o["tur"] = k, u["oda"], u["tur"]
     oda = u["oda"] or "hol"
     if u["tur"] == "isik": o["lm"] = ""; o.visible_shadow = False; o.visible_diffuse = False; objs.append(o); continue
-    o["lm"] = f"{oda}_{'y' if u['tur'] in ('zemin', 'duvar', 'tavan', 'kiris') else 'e'}" if u["oda"] else ""
+    o["lm"] = (f"{oda}_t" if k in ESKI else f"{oda}_{'y' if u['tur'] in ('zemin', 'duvar', 'tavan', 'kiris') else 'e'}") if u["oda"] else ""
     objs.append(o)
+(ROOT / "data/yenileme_birim.json").write_text(json.dumps({"yeni": sorted(o.name for o in objs if o.name.endswith("_Yeni")), "eski": sorted(o.name for o in objs if o.name in ESKI)}, ensure_ascii=False, indent=0))
 KALIR = ("Pencere", "Dograma", "Petek", "Radyator", "Supurgelik", "Kartonpiyer", "Kiris", "Tavan", "Elektrik", "Sigorta", "Buat", "priz", "Priz", "Anahtar", "Profil", "Cita", "Derz", "Havalandirma", "Kombi", "Esik", "Kasa", "Boru", "Denizlik", "Siva", "Zil", "Diafon", "Kapi", "Sarkit", "Avize", "Kablo")
 SOKULUR = ("Banyo_Petek", "Banyo_Kor_Boru")   # hazir banyo takimi bunlari da kaldiriyor
 sokul = {}   # tadilatta kalkacak eski esyalar: oda -> {birim: alan}
@@ -260,20 +263,37 @@ if "--isiksiz" not in A:
             b = np.empty(len(o.data.loops) * 2, np.float32); o.data.uv_layers["LM"].data.foreach_get("uv", b); q.update(np.round(b * 4096).astype(np.int32).tobytes())
         return q.hexdigest()
     UVF = ROOT / "data/lm_uv.json"; uvs = {k: ozet(v) for k, v in atl.items()}; onc = json.loads(UVF.read_text()) if UVF.exists() else {}; UVF.unlink(missing_ok=True)
-    bake = {}; ATL = {k: v for k, v in atl.items() if not only or k.split("_")[0] in only.split(",") or onc.get(k) != uvs[k]}; print("birim pisecek", list(ATL))
-    for k, os_ in atl.items():
-        cp = []
-        for o in os_:
-            c = o.copy(); c.data = o.data.copy(); sc.collection.objects.link(c); cp.append(c)
+    bake = {}; baken = {}; ATL = {k: v for k, v in atl.items() if not only or k.split("_")[0] in only.split(",") or onc.get(k) != uvs[k]}; print("birim pisecek", list(ATL))
+    PARKE = dict(u.split("|") for u in YN.get("parke", {}).get("yuzey", []))   # isik yeni parkeyle pisirilir (yansiyan renk); sayfadaki asil malzeme degismez
+    bp = None
+    if PARKE:
+        bp = bpy.data.materials.new("bake_parke"); bp.use_nodes = True; _b = next(n for n in bp.node_tree.nodes if n.type == "BSDF_PRINCIPLED")
+        _b.inputs["Base Color"].default_value = (.40, .35, .29, 1); _b.inputs["Roughness"].default_value = .4
+
+    def kopya(o):
+        c = o.copy(); c.data = o.data.copy(); sc.collection.objects.link(c)
+        if bp and o.name in PARKE:
+            for i, m in enumerate(c.data.materials):
+                if m and m.name == PARKE[o.name]: c.data.materials[i] = bp
+        return c
+
+    def birles(cp, ad):
         if len(cp) > 1:
             with bpy.context.temp_override(active_object=cp[0], object=cp[0], selected_objects=cp, selected_editable_objects=cp):
                 bpy.ops.object.join()
-        cp[0].name = "BAKE_" + k; bake[k] = cp[0]
+        cp[0].name = ad; return cp[0]
+    for k, os_ in atl.items():   # yeni birimler ayri kopya: eski halin isigi pisirilirken saklanir
+        es_ = [o for o in os_ if not o.name.endswith("_Yeni")]; yn_ = [o for o in os_ if o.name.endswith("_Yeni")]
+        if es_: bake[k] = birles([kopya(o) for o in es_], "BAKE_" + k)
+        if yn_: baken[k] = birles([kopya(o) for o in yn_], "BAKEN_" + k)
+        if k not in bake: bake[k] = baken.pop(k)
+    TT = [k for k in bake if k.endswith("_t")]
+    for k in TT: bake[k].hide_render = True
     KALAN = {}   # eskiler sokuldugunde yerinde kalanlar (petek, pencere, korniş...): onlarin da 'bos oda' isigi pisirilir
     for od in ("mutfak", "banyo", "wc", "hol"):
         cp = []
         for o in atl.get(od + "_e", []):
-            if o.name not in sokul.get(o["oda"], {}): c = o.copy(); c.data = o.data.copy(); sc.collection.objects.link(c); cp.append(c)
+            if o.name not in sokul.get(o["oda"], {}): cp.append(kopya(o))
         if not cp: continue
         if len(cp) > 1:
             with bpy.context.temp_override(active_object=cp[0], object=cp[0], selected_objects=cp, selected_editable_objects=cp):
@@ -284,31 +304,41 @@ if "--isiksiz" not in A:
             o.hide_render = True   # yerlerine birlesik kopyalari var
     render.setup(samples=SMP); c = sc.cycles; c.use_adaptive_sampling = False; c.max_bounces = 8; c.diffuse_bounces = 7; c.sample_clamp_indirect = 8
     nodes = {}
-    rz = {k: coz(k, [o]) for k, o in bake.items()}
+    rz = {k: coz(k, os_) for k, os_ in atl.items()}
     for m in bpy.data.materials:
         if m.users and m.node_tree:
             nt = m.node_tree; i = nt.nodes.new("ShaderNodeTexImage"); u = nt.nodes.new("ShaderNodeUVMap"); u.uv_map = "LM"; nt.links.new(u.outputs[0], i.inputs[0]); nodes[m.name] = i
     for mod in MODS:
         render.isik_modu(mod == "gunduz", h)
-        for k, o, bos in [(k, o, 0) for k, o in bake.items() if k in ATL] + [(k + "_b", bake[k], 1) for k in ("mutfak_y", "banyo_y", "wc_y", "hol_y") if k in ATL] + [(q + "_e_b", o, 1) for q, o in KALAN.items() if q + "_e" in ATL]:
+        # bos 0: yenilenmis ev; 1: eski esyalari sokulmus oda (_b); 2: eski supurgelik, kartonpiyer, esikler (_t), yeniler saklanir
+        for k, o, bos in [(k, o, 0) for k, o in bake.items() if k in ATL and k not in TT] + [(k + "_b", bake[k], 1) for k in ("mutfak_y", "banyo_y", "wc_y", "hol_y") if k in ATL] + [(q + "_e_b", o, 1) for q, o in KALAN.items() if q + "_e" in ATL] + [(k, bake[k], 2) for k in TT if k in ATL]:
             if sad and not k.endswith(sad) and onc.get(k.removesuffix("_b")) == uvs[k.removesuffix("_b")]: continue
-            es = bake.get(k.split("_")[0] + "_e"); kal = [KALAN[k.split("_")[0]]] if k.split("_")[0] in KALAN else []
-            if bos and es:   # eski esyalar sokulmus oda: duvarda dolap golgesi kalmasin
-                es.hide_render = True
+            es = bake.get(k.split("_")[0] + "_e") if bos == 1 else None; kal = [KALAN[k.split("_")[0]]] if k.split("_")[0] in KALAN else []
+            hedef = [o] + ([baken[k.removesuffix("_b")]] if k.removesuffix("_b") in baken and not k.endswith("_e_b") else [])
+            saklanan = ([es, baken.get(k.split("_")[0] + "_e")] if es else []) + (list(baken.values()) if bos == 2 else [])
+            for q in saklanan:
+                if q: q.hide_render = True
+            if es:   # eski esyalar sokulmus oda: duvarda dolap golgesi kalmasin
                 for q in kal: q.hide_render = False
+            if bos == 2:
+                for q in TT: bake[q].hide_render = False
             t = time.time(); r_ = rz[k.removesuffix("_b")]; im = bpy.data.images.new("LM", r_, r_, alpha=False, float_buffer=True); im.colorspace_settings.name = "Non-Color"
             for m, i in nodes.items():
                 i.image = im; bpy.data.materials[m].node_tree.nodes.active = i
-            bpy.ops.object.select_all(action="DESELECT"); o.select_set(True); vl.objects.active = o; o.data.uv_layers.active = o.data.uv_layers["LM"]
+            bpy.ops.object.select_all(action="DESELECT"); vl.objects.active = o
+            for q in hedef: q.select_set(True); q.data.uv_layers.active = q.data.uv_layers["LM"]
             bpy.ops.object.bake(type="DIFFUSE", pass_filter={"DIRECT", "INDIRECT"}, margin=0, use_clear=True, target="IMAGE_TEXTURES")
             a = np.empty(r_ * r_ * 4, np.float32); im.pixels.foreach_get(a); a = a.reshape(r_, r_, 4)[::-1, :, :3]
-            if bos and es:
-                es.hide_render = False
+            for q in saklanan:
+                if q: q.hide_render = False
+            if es:
                 for q in kal: q.hide_render = True
+            if bos == 2:
+                for q in TT: bake[q].hide_render = True
             np.save(NP / f"{mod}_{k}.npy", a.astype(np.float16)); bpy.data.images.remove(im)
             print("PISTI", mod, k, r_, "ort", round(float(a.mean()), 4), "maks", round(float(a.max()), 2), round(time.time() - t), "sn", flush=True)
     UVF.write_text(json.dumps(uvs))
-    for o in [*bake.values(), *KALAN.values()]:
+    for o in [*bake.values(), *baken.values(), *KALAN.values()]:
         bpy.data.objects.remove(o)
     for o in objs:
         o.hide_render = False

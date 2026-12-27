@@ -28,7 +28,8 @@
    "floor_off": [
     0.334,
     3.837
-   ]
+   ],
+   "floor_grain": "x"
   },
   {
    "id": "koridor",
@@ -64,7 +65,8 @@
    "floor_off": [
     0.334,
     3.837
-   ]
+   ],
+   "floor_grain": "x"
   },
   {
    "id": "wc",
@@ -254,6 +256,7 @@
     0.334,
     3.837
    ],
+   "floor_grain": "x",
    "bands": [
     {
      "mat": "kit_beige",
@@ -311,6 +314,10 @@
    ],
    "ceiling_h": 2.66,
    "floor_mat": "laminate",
+   "floor_off": [
+    0.334,
+    3.837
+   ],
    "floor_grain": "x"
   },
   {
@@ -352,6 +359,10 @@
    ],
    "ceiling_h": 2.67,
    "floor_mat": "laminate",
+   "floor_off": [
+    0.334,
+    3.837
+   ],
    "floor_grain": "x"
   },
   {
@@ -393,6 +404,10 @@
    ],
    "ceiling_h": 2.68,
    "floor_mat": "laminate",
+   "floor_off": [
+    0.334,
+    3.837
+   ],
    "floor_grain": "x"
   },
   {
@@ -442,6 +457,10 @@
    ],
    "ceiling_h": 2.68,
    "floor_mat": "laminate",
+   "floor_off": [
+    0.334,
+    3.837
+   ],
    "floor_grain": "x"
   },
   {

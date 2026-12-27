@@ -43,6 +43,8 @@ Sayfanın derleme adımı yok: dosyayı kaydet, sayfayı yenile. Python araçlar
 - Türkçe metinde `.lower()` kullanma ("İ" iki karakter olur); `link.py` içindeki `duz` ve `_KUC` var.
 - `yayin/public`, `yayin/py/scripts/link.py` ve `gezinti/data/turler.json` üretilir, elle değiştirme. `yayin/py/scripts/uc.py` elle yazılmıştır.
 - `gezinti/yerel.js` varsa 8130'daki sayfa canlı ortak listeye yazar ve oradan siler. Denemeyi 8123 portunda yap.
+- Ev açılışta yenilenmiş haliyle gelir (`data/yenileme.json`, `scripts/yenileme.py`). Eski parçalar silinmez, "Tadilatsız hali" onları gösterir. Yeni Blender parçasının adı `_Yeni` ile biter; yerine geçtiği eski birim `yenileme.json` `eski` listesine yazılır.
+- Işık yalnız gündüz pişirilir (`--modlar gunduz`). Pişirmeyi `caffeinate -i` ile çalıştır, yoksa Mac uyuyunca saatler sürer.
 
 ## Denemek
 `cd test && npm install`, başka pencerede `python3 scripts/sunucu.py gezinti 8123`, sonra `node ui.mjs` (ayrıca `y1 z1 z2 tel dok`). Chrome yolu Mac'e göre yazılı. Resimler `test/cikti/` içine düşer.

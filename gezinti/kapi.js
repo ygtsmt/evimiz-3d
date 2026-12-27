@@ -6,7 +6,7 @@ import * as THREE from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 
 const V3 = THREE.Vector3, V2 = THREE.Vector2, RAD = Math.PI / 180;
-const KP = .070, PK = .016, KT = .040, ML = .0165, OY = .0045, ALT = .009, IC = .012, YAN = .0015, BOSLUK = .004;   // pervaz eni ve kalinligi, kanat kalinligi, mentese ekseni, kanat yuzu, alt bosluk, kasa ici, dayama, kenar payi
+const KP0 = .070, PK = .016, KT = .040, ML = .0165, OY = .0045, ALT = .009, IC = .012, YAN = .0015, BOSLUK = .004;   // pervaz eni (ev.json kapilar p ile degisir) ve kalinligi, kanat kalinligi, mentese ekseni, kanat yuzu, alt bosluk, kasa ici, dayama, kenar payi
 const KOLY = 1.0, KOLX = .055;
 
 // ------------------------------------------------------------ hazir modeller
@@ -105,7 +105,7 @@ class Yuzler {   // dortgen ve ucgenlerden parca; yerel (x, y, z yukari) -> thre
 const SAT = 16, BOLGE = {}; let GEN = 0; for (const [ad, n] of [['hol', 8], ['oda', 8], ['sol', 3], ['sag', 3], ['ust', 3], ['kh', 8], ['ko', 8], ['uc', 1], ['men', 1], ['dip', 1]]) { BOLGE[ad] = { x: GEN + 1, n }; GEN += n + 2; }
 const YUK = SAT + 2, iv = (b, i, j) => [(BOLGE[b].x + .5 + Math.max(-.9, Math.min(BOLGE[b].n - .1, i * (BOLGE[b].n - 1)))) / GEN, (1.5 + Math.max(-.9, Math.min(SAT - .1, j * (SAT - 1)))) / YUK];   // i, j: 0..1
 function kasaKur(q) {
-  const { w, h, T } = q, ys = T - .030, c = .002, e = .004, L = Math.hypot, ho = new Yuzler(), od = new Yuzler();
+  const { w, h, T } = q, KP = q.p || KP0, ys = T - .030, c = .002, e = .004, L = Math.hypot, ho = new Yuzler(), od = new Yuzler();
   const bh = (x, y, z) => iv('hol', (x + .02) / (w + .04), (z - .04) / (h - .02)), bo = (x, y, z) => iv('oda', (x + .02) / (w + .04), (z - .04) / (h - .02));
   const supur = (G, P) => { let s = 0; for (let m = 1; m < P.length; m++) { const [a, b, r] = P[m - 1], [a2, b2] = P[m], d = L(a2 - a, b2 - b), n = [-(b2 - b) / d, (a2 - a) / d], yol = (A, B) => [[A, B, 0], [A, B, h - A], [w - A, B, h - A], [w - A, B, 0]], U = yol(a, b), V = yol(a2, b2);
     [['sol', [n[0], n[1], 0]], ['ust', [0, n[1], -n[0]]], ['sag', [-n[0], n[1], 0]]].forEach(([yan, N], i) => { const K = [U[i], U[i + 1], V[i + 1], V[i]], boy = p => i === 1 ? p[0] : p[2], isik = p => r === 'dip' ? iv('dip', 0, p[2] / h) : r === 'ic' ? iv(yan, -p[1] / ys, i === 1 ? p[0] / w : (p[2] - .04) / (h - .07)) : r === 'oda' ? bo(...p) : bh(...p); G.dort(...K, N, K.map((p, j) => [j < 2 ? s : s + d, boy(p)]), K.map(isik)); }); s += d; } };
