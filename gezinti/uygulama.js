@@ -6,6 +6,8 @@ import { muzikKur } from './muzik.js';
 import { ortakKur } from './ortak.js';
 import { kapiKur } from './kapi.js';
 import { kapiPanelKur } from './kapipanel.js';
+import { dosemeKur } from './doseme.js';
+import { dosemePanelKur, PIN } from './dosemepanel.js';
 
 const $ = s => document.querySelector(s), D = 'data/', V3 = THREE.Vector3;
 // WEB: internetteki surum (scripts/yayinla.py). Telefonda isik resimlerinin yarim boyu iner, ekran bellegine sigsin
@@ -25,10 +27,10 @@ const B = (x, y, z = 0) => new V3(x, z, -y);
 let kapiP_ = null;
 const S = { mal: {}, ev: null, kat: null, birim: {}, yuzey: [], isik: 'gunduz', lm: {}, prob: {}, secili: null, gecmis: [], durum: { yuzey: {}, gizli: [], esya: [] } };
 const dok = {};
-function doku(u, renk) { const k = u + renk; if (!dok[k]) { const t = dok[k] = TL.load(u); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = maxA; if (renk) t.colorSpace = THREE.SRGBColorSpace; } return dok[k]; }
+function doku(u, renk) { if (u.startsWith('k:')) return DOS.doku(u, renk); const k = u + renk; if (!dok[k]) { const t = dok[k] = TL.load(u); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = maxA; if (renk) t.colorSpace = THREE.SRGBColorSpace; } return dok[k]; }
 function dokuM(u, renk, w, h, rot = 0, off = [0, 0], ayna) {
-  const t = doku(u, renk).clone(); if (ayna) t.wrapS = t.wrapT = THREE.MirroredRepeatWrapping; const c = Math.cos(rot * Math.PI / 180), s = Math.sin(rot * Math.PI / 180);
-  t.matrixAutoUpdate = false; t.matrix.set(c / w, -s / h, off[0] / w, s / w, c / h, off[1] / h, 0, 0, 1); return t;
+  const t0 = doku(u, renk), t = t0.clone(); t0.klon?.add(t); if (ayna) t.wrapS = t.wrapT = THREE.MirroredRepeatWrapping; const c = Math.cos(rot * Math.PI / 180), s = Math.sin(rot * Math.PI / 180);
+  t.matrixAutoUpdate = false; if (t0.klon) t.matrix.set(c / w, -s / w, (c * off[0] - s * off[1]) / w, s / h, c / h, (s * off[0] + c * off[1]) / h, 0, 0, 1); else t.matrix.set(c / w, -s / h, off[0] / w, s / w, c / h, off[1] / h, 0, 0, 1); return t;
 }
 // Isik haritasi = dolayli+dolaysiz isinim. Ortam kupu yalnizca yansima icin; yaygin kismi kapatilir, yansima karanlikta kisilir.
 function yama(m) {
@@ -68,7 +70,7 @@ function malzeme(ad, tanim, esya) {
   if (p.e) { m.emissive.set(p.c); m.userData.isima = p.e; }
   return esya ? m : yama(m);
 }
-const yol = u => u.includes('/') ? D + u : D + 'tex/' + u;
+const yol = u => u.startsWith('k:') ? u : u.includes('/') ? D + u : D + 'tex/' + u;
 
 // ------------------------------------------------------------ yukleme
 const yuz = p => $('#yukle i').style.width = p + '%';
@@ -99,10 +101,10 @@ async function basla() {
   });
   sahne.add(g.scene); S.kok = g.scene; try { magnetKur(); } catch (e) { console.warn('magnet', e); }
   yururKur(); odaMenusu(); isikUygula(); git(S.ev.baslangic || 'hol'); await dokuBekle(S.kok, 300); probKur(); yuz(97);
-  await kendiYukle(); try { const k = localStorage.getItem('ev3d'); if (k) await durumKur(JSON.parse(k)); } catch { }
+  await Promise.all([kendiYukle(), DOS.yukle()]); try { const k = localStorage.getItem('ev3d'); if (k) await durumKur(JSON.parse(k)); } catch { }
   yuz(100); R.setAnimationLoop(dongu); setTimeout(() => { $('#yukle').style.opacity = 0; setTimeout(() => $('#yukle').remove(), 700); }, 250);
   setTimeout(() => $('#ipucu').style.opacity = 0, 14000);
-  window.EV = { S, bosMu, yurunur, enYakin, odaBul, git, kam, R, sahne, dongu, isikDegis, durumKur, esyaKoy, uygula, gizle, kucukResim, ekle, sec, topla, yuzeyPanel, koy, esyaG, KAPI, kapiP, kapiBak }; document.body.dataset.hazir = 1; EV.muzik = muzikKur(S.ev.muzik, $('#ses'));
+  window.EV = { S, bosMu, yurunur, enYakin, odaBul, git, kam, R, sahne, dongu, isikDegis, durumKur, esyaKoy, uygula, gizle, kucukResim, ekle, sec, topla, yuzeyPanel, koy, esyaG, KAPI, kapiP, kapiBak, DOS, dosP }; document.body.dataset.hazir = 1; EV.muzik = muzikKur(S.ev.muzik, $('#ses'));
 }
 // eve ozel sus: ev.json "magnet" [{birim, resim, p:[x,y,z], yon:[x,y], cap, egim}]; birimin yuzune yapisir, birim kaldirilinca onunla gider
 // logo rengi ton esleme sonrasi carpilir: isik ve golge odadan gelir, marka rengi solmaz
@@ -259,7 +261,7 @@ cv.addEventListener('wheel', e => { e.preventDefault(); if (ustten) { isin(e); c
 if (matchMedia('(pointer:coarse)').matches) { const j = $('#joy'), i = j.firstElementChild; j.hidden = false; const h = e => { const r = j.getBoundingClientRect(); let x = (e.clientX - r.left) / 56 - 1, y = (e.clientY - r.top) / 56 - 1, l = Math.hypot(x, y); if (l > 1) { x /= l; y /= l; } joy = [x, y]; i.style.transform = `translate(${x * 34}px,${y * 34}px)`; }; j.onpointerdown = e => { j.setPointerCapture(e.pointerId); h(e); }; j.onpointermove = e => e.buttons && h(e); j.onpointerup = j.onpointercancel = () => { joy = [0, 0]; i.style.transform = ''; }; }
 
 // ------------------------------------------------------------ panel
-function panel(b, el) { const yeni = $('#panel').hidden || $('#panel h2').textContent !== b; $('#panel').hidden = false; $('#panel h2').textContent = b; $('#panel .ic').replaceChildren(...el.filter(Boolean)); if (yeni) $('#panel .ic').scrollTop = 0; }
+function panel(b, el) { $('#panel').classList.remove('genis'); const yeni = $('#panel').hidden || $('#panel h2').textContent !== b; $('#panel').hidden = false; $('#panel h2').textContent = b; $('#panel .ic').replaceChildren(...el.filter(Boolean)); if (yeni) $('#panel .ic').scrollTop = 0; }
 $('#panel').addEventListener('wheel', () => { const a = document.activeElement; if (a?.type === 'number') a.blur(); }, { passive: true, capture: true });   // kaydirirken olcu degismesin
 function kapat() { $('#panel').hidden = true; sec(null); }
 $('#panel .kapat').onclick = kapat; $('#panel').addEventListener('click', e => { if (ekle.s && !e.target.closest('.kapat')) e.stopPropagation(); }, true);   // cift tik ikinci esyayi ekleyip kumasi degistirmesin
@@ -279,11 +281,13 @@ function yuzeyPanel(o) {
   const renk = el('input', { type: 'color', value: su?.c || '#e9e8e6', onchange: e => uyg({ id: 'renk' + e.target.value, ad: 'Boya', c: e.target.value, r: sinif === 'dolap' ? .3 : .6 }) });
   panel(`${oda}${oda && TUR[u.tur] ? ' · ' : ''}${TUR[u.tur] || (oda ? ' · ' : '') + (oda && guzel(u.birim).split(oda).join('').replace(/\s+/g, ' ').trim().replace(/^./, h => h.toLocaleUpperCase('tr')) || guzel(u.birim))}`, [
     ...(TUR[u.tur] ? [] : [el('div', { className: 'sat' }, el('button', { textContent: 'Bunu kaldır', onclick: () => { gecmisEkle(); gizle(u.birim, true); kaydet(); kapat(); } }))]),
-    el('h3', { textContent: 'Nereye uygulansın?' }), el('div', { className: 'sekme' }, ...ks.map(q => el('button', { className: q === kapsam ? 'on' : '', textContent: kadi[q], onclick: () => { kapsamSon[u.tur] = q; yuzeyPanel(o); } }))),
+    el('h3', { textContent: 'Nereye uygulansın?' }), el('div', { className: 'sekme' }, ...ks.map(q => el('button', { className: q === kapsam ? 'on' : '', textContent: kadi[q], onclick: () => { kapsamSon[u.tur] = q; yuzeyPanel(o); } }))), ...dosP().parca(o, kapsam, sinif, uyg),
     ...Object.entries(grup).flatMap(([g, l]) => [el('h3', { textContent: g }), el('div', { className: 'izg' }, ...l.map(kart))]),
     el('h3', { textContent: 'Kendi rengin' }), el('div', { className: 'sat' }, el('label', {}, 'Boya rengi seç', renk)),
     su && el('div', { className: 'sat' }, el('button', { textContent: 'İlk haline döndür', onclick: () => { gecmisEkle(); for (const a of hedef(o, kapsam)) uygula(a, null); kaydet(); yuzeyPanel(o); } }))]);
 }
+// fotograftan doseme (doseme.js, dosemepanel.js)
+const dosP = () => dosP.p ||= dosemePanelKur({ S, DOS, panel, el, taban: 'ortak' in AYAR ? AYAR.ortak : null, gecmisEkle, kaydet, uygula, hedef: (o, k) => hedef(o, k), oda: () => odaBul(kam.position.x, -kam.position.z) || S.pozOda || 'salon', git: o => { if (!ustten) git(o); }, yuzeyPanel });
 // kapi paneli (kapipanel.js). kapiBak: kapinin onune gec; hangi taraf daha genisse oradan bakilir
 const kapiP = () => kapiP_ ||= kapiPanelKur({ S, KAPI, panel, el, yol, gecmisEkle, kaydet, taban: 'ortak' in AYAR ? AYAR.ortak : null, prob: () => { clearTimeout(kapiP.b); kapiP.b = setTimeout(async () => { await dokuBekle(KAPI.grup); probKur(); }, 300); }, bak: kapiBak, eskiBoya: id => yuzeyPanel(S.birim[`Kapi_${id}_Kanat`].ag.find(o => /^kapi_(mese|wc_kirmizi)/.test(o.userData.asil))),
   enYakin: () => Object.entries(S.ev.kapilar).map(([k, q]) => [Math.hypot(q.o[0] - kam.position.x, q.o[1] + kam.position.z), k]).sort((a, b) => a[0] - b[0])[0][1] });
@@ -298,8 +302,13 @@ const hedef = (o, kapsam) => {
   const u = o.userData.b, dv = ['duvar', 'kiris'].includes(u.tur), isl = ISLAK.includes(u.oda); if (kapsam === 'bu') return S.yuzey.filter(a => a === o || !dv && a.userData.b.birim === u.birim && soy(a) === soy(o));
   return S.yuzey.filter(a => { const b = a.userData.b; if (kapsam === 'oda' && b.oda !== u.oda) return false; if (dv) return ['duvar', 'kiris'].includes(b.tur) && ISLAK.includes(b.oda) === isl && a.userData.asil !== 'reveal' || a === o; if (['zemin', 'tavan'].includes(u.tur)) return b.tur === u.tur && (u.tur === 'tavan' || (['banyo', 'wc'].includes(b.oda) === ['banyo', 'wc'].includes(u.oda))); return soy(a) === soy(o) && b.tur === u.tur; });
 };
+// duvar alt, bordur ve ust diye ayri parcalardir ve her birinin deseni kendi dibinden baslar; yeni kaplama yerden tavana tek sira gitsin
+function dikKay(o) {
+  if (o.userData.dk !== undefined) return o.userData.dk; const u = o.geometry.attributes.uv, q = o.geometry.attributes.position, v = new V3(); let a = 9, b = -9; if (o.userData.b.tur === 'duvar' && u) for (let i = 0; i < u.count; i++) { const d = u.getY(i) - v.fromBufferAttribute(q, i).applyMatrix4(o.matrixWorld).y; a = Math.min(a, d); b = Math.max(b, d); }
+  return o.userData.dk = b - a < .004 && b > -9 && Math.abs(a) > .004 ? [0, -(a + b) / 2] : null;
+}
 function uygula(o, t) {
-  if (o.userData.b.birim === 'Duvar_dis') return; const eski = o.material; if (!t && aynaM.has(o)) aynaYap(o); else { o.material = malzeme(t ? t.id : o.userData.asil, t); o.material.name = o.userData.asil; }
+  if (o.userData.b.birim === 'Duvar_dis') return; const eski = o.material; if (!t && aynaM.has(o)) aynaYap(o); else { const kay = t?.d && !t.off && dikKay(o); o.material = malzeme(t ? t.id : o.userData.asil, kay ? { ...t, off: kay } : t); o.material.name = o.userData.asil; }
   if (t) S.durum.yuzey[o.userData.anahtar] = t; else delete S.durum.yuzey[o.userData.anahtar];
   const l = isikSec(S.lm[S.isik], o.userData.b); if (o.material.userData.isima) o.material.emissiveIntensity = S.isik === 'gece' ? 6 : .15; if (l && o.material.isMeshPhysicalMaterial && !o.material.transparent) { o.material.lightMap = l.t; o.material.lightMapIntensity = l.k * Math.PI; } if (o.material.isMeshPhysicalMaterial) o.material.envMap = S.prob[o.userData.b.oda] || S.prob.hol; eski.dispose(); clearTimeout(uygula.b); uygula.b = setTimeout(async () => { await dokuBekle(S.kok); probKur(); }, 300);
 }
@@ -307,6 +316,7 @@ function gizle(b, g) { const u = S.birim[b]; if (!u) return; const ic = g && kut
 
 // ------------------------------------------------------------ esya
 const KAPI = kapiKur({ S, B, sahne, maxA, malzeme, isikSec, TL });   // ic kapi modelleri: kapi.js
+const DOS = dosemeKur({ S, maxA });
 const esyaG = new THREE.Group(); sahne.add(esyaG); esyaG.addEventListener('childremoved', e => { e.child.userData.lamba?.dispose(); e.child.traverse(o => aynaM.get(o)?.rt.dispose()); }); const gl = new GLTFLoader(), mod = {};
 const halka = new THREE.Box3Helper(new THREE.Box3(), 0xe3a45b); halka.visible = false; sahne.add(halka);
 const YUMUSAK = ['Masa ve sehpa', 'Süs', 'Halı ve perde', 'Aydınlatma'], malBul = id => S.kat.malzeme.find(m => m.id === id);
@@ -361,6 +371,7 @@ const fotoAl = async (u, sn = 20) => { for (let i = 0; ; i++) { const q = await 
 // fotograflar birlikte iner, tek tek acilir (bellek); ek: her gelen icin
 const fotolar = (l, ipucu, F, ek) => { let kuy = Promise.resolve(); return Promise.all(l.map((u, i) => fotoAl(u).then(b => kuy = kuy.then(async () => { try { const f = await incele(b, ipucu); if (Math.min(f.bm.width, f.bm.height) > 90) { F.push({ u, f, no: i }); ek?.(); } } catch { } })).catch(() => { }))); };
 async function linkGetir(url, ek) {
+  if (/^https?:\/\/([\w-]+\.)*(pinterest\.[a-z.]+|pin\.it|pinimg\.com)(\/|$)/i.test(url)) { sec(null); linkNo++; return panel('Pinterest', [el('p', { className: 'uyari', textContent: PIN }), el('h3', { textContent: 'Resimdeki ne?' }), el('div', { className: 'sat' }, el('button', { textContent: 'Zemin, fayans', onclick: () => dosP().foto(null) }), el('button', { textContent: 'Kapı', onclick: () => kapiP().onuneFoto() }), el('button', { textContent: 'Eşya', onclick: kendiForm }))]); }
   if (!ek && linkGetir.y === url && $('#panel .bekle')) return;   // cift tik sayfayi iki kez indirmesin
   linkGetir.y = url; const no = ++linkNo, P = 'Linkten ekle', yaz = t => panel(P, [linkKutu(url), el('p', { className: 'bekle', textContent: t })]), dur = () => no !== linkNo || $('#panel').hidden || $('#panel h2').textContent !== P; if (!ek) sec(null); yaz('Sayfaya bakıyorum…'); let r;
   try { turler ||= await (await fetch(D + 'turler.json')).json(); const q = await fetch('api/link', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ url, ...ek }), signal: AbortSignal.timeout(90000) }); if (!q.ok && !(q.headers.get('Content-Type') || '').includes('json')) throw 0; r = await q.json(); } catch { r = { hata: WEB ? 'Linki okuyamadım. İnternetine bakıp yeniden dene, olmazsa elle ekle.' : 'Linki okuyan parçaya ulaşamadım. “Evi Gez” penceresini kapatıp yeniden aç, sonra tekrar dene.' }; }
@@ -598,7 +609,7 @@ function yerBul(u, X, Y, a) {
 let esyaGrup = null;
 $('#esya').onclick = () => {
   sec(null); const g = {}; S.kat.urun.forEach(u => u.yerel || (g[u.grup] ||= []).push(u)); g[KENDI] = kendiListe(); const ad = Object.keys(g); if (!g[esyaGrup]) esyaGrup = ad[0];
-  panel('Eşya ekle', [el('h3', { textContent: 'İnternette beğendiğin ürün' }), linkKutu(), el('h3', { textContent: 'İç kapılar' }), el('div', { className: 'sat', style: 'margin:0 0 4px' }, el('button', { textContent: 'Model ve renk', onclick: () => kapiP().onune() }), el('button', { textContent: 'Fotoğraftan ekle', onclick: () => kapiP().onuneFoto() })), el('h3', { textContent: 'Hazır eşyalar' }), el('p', { textContent: ad.length ? 'Seçtiğin eşya önüne gelir, sonra sürükleyip yerleştir.' : 'Henüz eşya yok.' }), (() => { const o = odaBul(kam.position.x, -kam.position.z), l = Object.keys(S.ev.sokul?.[o] || {}).filter(b => !S.durum.gizli.includes(b)); return !ustten && l.length ? el('div', { className: 'sat' }, el('button', { textContent: `${S.ev.odalar[o].ad}: eskileri topluca kaldır (${l.length})`, onclick: () => { gecmisEkle(); l.forEach(b => gizle(b, true)); kaydet(); $('#esya').click(); } })) : ''; })(),
+  panel('Eşya ekle', [el('h3', { textContent: 'İnternette beğendiğin ürün' }), linkKutu(), el('h3', { textContent: 'Zemin, duvar ve kapılar' }), el('div', { className: 'sat uclu' }, el('button', { textContent: 'Fotoğraftan döşe', onclick: () => dosP().foto(null) }), el('button', { textContent: 'Fotoğraftan kapı', onclick: () => kapiP().onuneFoto() }), el('button', { textContent: 'Kapı modelleri', onclick: () => kapiP().onune() })), el('h3', { textContent: 'Hazır eşyalar' }), el('p', { textContent: ad.length ? 'Seçtiğin eşya önüne gelir, sonra sürükleyip yerleştir.' : 'Henüz eşya yok.' }), (() => { const o = odaBul(kam.position.x, -kam.position.z), l = Object.keys(S.ev.sokul?.[o] || {}).filter(b => !S.durum.gizli.includes(b)); return !ustten && l.length ? el('div', { className: 'sat' }, el('button', { textContent: `${S.ev.odalar[o].ad}: eskileri topluca kaldır (${l.length})`, onclick: () => { gecmisEkle(); l.forEach(b => gizle(b, true)); kaydet(); $('#esya').click(); } })) : ''; })(),
     el('div', { className: 'sekme' }, ...ad.map(a => el('button', { className: a === esyaGrup ? 'on' : '', textContent: a, onclick: () => { esyaGrup = a; $('#esya').click(); } }))),
     esyaGrup === KENDI && S.vtHata && el('p', { className: 'uyari', textContent: 'Kendi eşyaların şu an açılamadı, silinmediler. Sayfayı yenile.' }), esyaGrup === KENDI && el('div', { className: 'sat' }, el('button', { textContent: '+ Linksiz ekle, ölçüyü elle yaz', onclick: kendiForm })),
     ad.length && el('div', { className: 'izg iki' }, ...g[esyaGrup].map(u => el('button', { className: 'kart', onclick: async () => { ekle.s = 1; try { await ekle(u); } finally { setTimeout(() => ekle.s = 0, 350); } } }, el('i', { style: u.yerel ? `background:${u.resim ? '#e9e7e3' : u.yerel.renk || '#e9e7e3'} ${u.resim ? `url(${u.resim})` : ''} center/contain no-repeat` : `background:#e9e7e3 url(${D + u.resim}) center/92% no-repeat` }), el('span', { textContent: u.ad })))),
@@ -634,8 +645,8 @@ function secenekler(uyari, hazir) {
   const yerel = () => l.map(s => secKart(s.ad, s.r, () => ac(s.d), () => { if (!confirm(`“${s.ad}” silinsin mi?`)) return; l.splice(l.indexOf(s), 1); depoY(l); secenekler(); }));
   if (!ORT) return panel('Seçenekler', [el('p', { textContent: 'Kurduğun düzeni kaydet, sonra aynı noktada durup aralarında geçiş yaparak karşılaştır.' }), el('div', { className: 'sat' }, i, el('button', { textContent: 'Kaydet', onclick: () => { l.push({ ad: i.value.trim() || `${l.length + 1}. seçenek`, d: topla(), r: kucuk() }); depoY(l); secenekler(); } })), el('h3', { textContent: 'Kayıtlı' }), secIzg(ilk, ...yerel())]);
   const yer = el('div', {}, secIzg(ilk), el('p', { className: 'bekle', textContent: 'Kayıtlar geliyor…' })), not = el('p', { className: 'uyari', textContent: uyari || '' }), hata = e => { not.textContent = e.message; };
-  const ciz = o => yer.replaceChildren(secIzg(ilk, ...o.map(s => secKart(s.ad, s.r, async e => { const b = e.currentTarget; if (b.disabled) return; b.disabled = true; not.textContent = ''; try { const q = await ORT.ac(s.id); await urunAl(q.urunler); await ac(q.d || {}); } catch (x) { hata(x); } b.disabled = false; }, async e => { if (!confirm(`“${s.ad}” silinsin mi? Herkesten silinir.`)) return; e.target.disabled = true; try { ciz(await ORT.sil(s.id)); } catch (x) { hata(x); e.target.disabled = false; } }))));
-  const koy = async (ad, d, r, b) => { const y = b.textContent; b.disabled = true; b.textContent = 'Kaydediliyor…'; not.textContent = ''; try { return await ORT.kaydet(ad, r, d, secEsya(d)); } finally { b.disabled = false; b.textContent = y; } };
+  const ciz = o => yer.replaceChildren(secIzg(ilk, ...o.map(s => secKart(s.ad, s.r, async e => { const b = e.currentTarget; if (b.disabled) return; b.disabled = true; not.textContent = ''; try { const q = await ORT.ac(s.id); await urunAl(q.urunler); await DOS.al(q.d?.dokuDes); await ac(q.d || {}); } catch (x) { hata(x); } b.disabled = false; }, async e => { if (!confirm(`“${s.ad}” silinsin mi? Herkesten silinir.`)) return; e.target.disabled = true; try { ciz(await ORT.sil(s.id)); } catch (x) { hata(x); e.target.disabled = false; } }))));
+  const koy = async (ad, d, r, b) => { const y = b.textContent; b.disabled = true; b.textContent = 'Kaydediliyor…'; not.textContent = ''; try { return await ORT.kaydet(ad, r, { ...d, dokuDes: DOS.kullanilan(d) }, secEsya(d)); } finally { b.disabled = false; b.textContent = y; } };
   panel('Seçenekler', [el('p', { textContent: 'Kurduğun düzeni kaydet. Kaydettiklerin bu linki açan herkeste görünür, başkasınınkini açmak kendi düzenini silmez: “Geri al” seninkini getirir.' }),
     el('div', { className: 'sat' }, i, el('button', { textContent: 'Kaydet', onclick: async e => { const s = { ad: i.value.trim() || 'Seçenek ' + new Date().toLocaleString('tr', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }), d: topla(), r: kucuk() }; try { const o = await koy(s.ad, s.d, s.r, e.currentTarget); i.value = ''; ciz(o); } catch (x) { l.push(s); depoY(l); if (burada()) secenekler(x.message + ' Şimdilik bu cihaza kaydettim.'); } } })), not,
     el('h3', { textContent: 'Ortak kayıtlar' }), yer,

@@ -9,7 +9,7 @@ export async function fotoOku(f, taban) {   // taban: api adresi
   const r = await q.json().catch(() => ({})); if (!q.ok) throw Object.assign(Error(r.hata || 'Fotoğrafı okuyamadım.'), { kapali: r.kapali }); return r;
 }
 // dort nokta (sol ust, sag ust, sag alt, sol alt) -> birim kare; geri: kareden fotografa
-function izdusum(K) {
+export function izdusum(K) {
   const [[x0, y0], [x1, y1], [x2, y2], [x3, y3]] = K, a = x1 - x2, b = x3 - x2, c = x0 - x1 + x2 - x3, d = y1 - y2, e = y3 - y2, f = y0 - y1 + y2 - y3, n = a * e - b * d, g = (c * e - b * f) / n, h = (a * f - c * d) / n, A = [x1 - x0 + g * x1, x3 - x0 + h * x3, x0, y1 - y0 + g * y1, y3 - y0 + h * y3, y0, g, h, 1];
   const [p, q, r, s, t, u, v, w, z] = A, T = [t * z - u * w, r * w - q * z, q * u - r * t, u * v - s * z, p * z - r * v, r * s - p * u, s * w - t * v, q * v - p * w, p * t - q * s], uy = (M, X, Y) => { const k = M[6] * X + M[7] * Y + M[8]; return [(M[0] * X + M[1] * Y + M[2]) / k, (M[3] * X + M[4] * Y + M[5]) / k]; };
   return { kare: (X, Y) => uy(T, X, Y), foto: (u_, v_) => uy(A, u_, v_) };

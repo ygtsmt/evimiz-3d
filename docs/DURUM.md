@@ -5,7 +5,8 @@
 - **Gezinti:** yürüme, odaya atlama, üstten bakış, fotoğraf indirme, telefonda dokunarak gezme.
 - **Deneme:** 74 malzeme (fayans, parke, boya, dolap, tezgah, kumaş), 63 hazır eşya, 3 hazır mutfak, 1 hazır banyo. Eski dolaplar kaldırılabiliyor.
 - **Linkten eşya:** mağaza linki yapıştırılıyor; ad, fotoğraf, ölçü, renk doluyor, eksikler tahminle (turuncu) tamamlanıyor.
-- **İç kapılar:** 7 iç kapının modeli (20 CNC desen), rengi, kasası, kolu seçiliyor; açılıp kapanıyor. Fotoğraftan kapı: Claude deseni okuyup çiziyor (canlı sitede `ANTHROPIC_API_KEY` ister); anahtar yoksa köşeler elle gösterilip fotoğraf kaplanıyor.
+- **İç kapılar:** 7 iç kapının modeli (20 CNC desen), rengi, kasası, kolu seçiliyor; açılıp kapanıyor. Fotoğraftan kapı: Claude deseni okuyup çiziyor (canlı sitede açık, anahtar Vercel'de); anahtar yoksa köşeler elle gösterilip fotoğraf kaplanıyor.
+- **Fotoğraftan döşeme:** bir oda resminden zemin ve duvar kaplaması alınıp gerçek ölçüsünde eve döşeniyor (fayans, parke, düz doku). Claude yerini, boyunu, derzini, rengini okuyor; sayfa düzleştirip yeniden diziyor. Ölçü tahmindir, ekrandan değişir. Okuma olmazsa dört nokta elle konur. 11 resimle denendi (8 gerçek fotoğraf, 3 kendi evimizden görüntü).
 - **Kombide logolu magnet, arka plan müziği** (TikTok'un resmi oynatıcısı, "Sesi kapat" düğmesiyle).
 - **İnternetteki sürüm:** Vercel'de, şifresiz, arama motorlarına kapalı. Kaydedilen "Seçenekler" siteyi açan herkeste ortak.
 
@@ -25,6 +26,7 @@ Ev sahibi modeli gördü: "inanılmaz iyi olmuş".
 
 ## Bilinen eksikler
 - Kapalı kapıda, eski açık kapının yere ve yan duvara düşen gölgesi duruyor (ışık önceden hesaplanmış). Kapalı kapının içinden yürünüyor.
+- Fotoğraftan döşemede tek karodan çoğaltılan desen kendini tekrar eder; resimdeki parlama ya da leke de karoyla birlikte gelir. Pinterest linki açılmaz, resim gerekir.
 - Fotoğraf kaplanan kapıda kabartma düzdür, kol da resimdedir.
 - Çelik giriş kapısının ve balkon kapılarının modeli değişmiyor.
 - Eklenen eşyanın içinden yürünüyor, eşyalar üst üste sürüklenebiliyor.

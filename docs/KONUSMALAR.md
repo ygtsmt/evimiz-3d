@@ -319,3 +319,11 @@ Süreç
 - Mağazalara istek: sırayla, ≥4 sn arayla, reddedilince tekrar yok, mümkünse kayıtlı sayfayla. Bir denetçinin kabuk hatası 2 dakikada 12 mağazaya 401 istek attı; bir başka test ev ağındaki iki adrese birer bağlantı denedi. İkisi de ev sahibine söylendi.
 - Kendi yazdığın örneklerdeki başarı gerçek başarı değildir; görülmemiş sayfayla ölç.
 
+# Bölüm 3: kapılar ve fotoğraftan döşeme (27 Aralık akşamı)
+
+- İstek: "kapılarda bu tarz CNC desenler ve farklı renkler var, panelden seçebilmek istiyorum"; resimden kapı eklenebilsin, canlıda da çalışsın. Yapıldı.
+- İstek: "Pinterest'ten bir fotoğraf atayım, yerler, fayanslar bu olsun demek istiyorum". Yapıldı ("Fotoğraftan döşe").
+- Claude anahtarını ev sahibi verdi; yalnız Vercel ortam değişkeninde durur, hiçbir dosyada yok.
+- Karar: Pinterest linki okunmaz. robots.txt sıradan okuyuculara kapalı ("Disallow: /"), engel aşılmaz; resim kaydedilip atılır.
+- Karar: sitede şifre olmadığı için kapı ve döşeme okuması birlikte günde 40 ile sınırlı.
+- Ders: parkede tahtayı aynalayarak uzatmak kaleydoskop gibi durdu → parçalar birbirine eritilir. Büyük mermer plakayı dikişsiz doku yapmak ek yerlerini bulandırdı → tek büyük karo sayılır.

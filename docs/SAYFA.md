@@ -18,6 +18,12 @@ Plain ES modules, no framework, no bundler, no build. One HTML page, one canvas,
 Units: metres. Plan/Blender coords `(x, y, z up)`; three = `(x, z, -y)`; helper `B(x,y,z)` (L21). **All saved data and ev.json use plan coords; `-position.z` is plan y.** +x is called Dogu (E), +y Kuzey (N) in unit names (real compass not confirmed). Angles `a` in saved items = three `rotation.y` in radians. `olcu` = `[en w, derinlik d, yukseklik h]`; `userData.b` is a Vector3 `(w, h, d)` - different order, easy to trip on.
 
 
+### Fotoğraftan döşeme (27 Aralık akşamı eklendi, aşağıdaki haritada yok)
+- `doseme.js`: `duzlestir` (işaretli dörtgen -> düz resim), `isikDuzle` (fotoğrafın kendi ışığını alır), `olcek` + `dizle` (karoları yeniden dizer, derz ve normal resmi çizer), `dosemeKur()` -> `DOS` (kayıtlar ve ekran dokuları).
+- Kayıt (resim + `tip karo|parke|doku`, `nx, ny`, ayar `a`) IndexedDB `ev3d-doku` içindedir. Yüzey kaydı yalnız kimlik ve ayarı taşır: `S.durum.yuzey[...] = {id:'k:<id>', d:'k:<id>|en|boy|derz|derz rengi|dizilis|desenli|acik|sicak', w, h, ...}`. `yol()` ve `doku()` `k:` ile başlayanı `DOS`a sorar. Ortak kayıtta resimler `d.dokuDes` ile gider.
+- `dosemepanel.js`: `foto` -> `oku` (`api/doseme`) -> `bulunan` -> `bitir` -> `ayar`; elle yol `isaret`. Zemin ve duvar paneline `parca()` ekler. `uygulama.js` içinde `DOS`, `dosP()`.
+- `dikKay(o)`: banyo ve mutfakta alt duvar, bordür, üst duvar ayrı parçadır; yeni kaplama yerden tavana tek sıra gitsin diye kaydırılır (katalogdaki fayanslar için de).
+
 ### Kapılar (27 Aralık akşamı eklendi, aşağıdaki haritada yok)
 - `kapi.js`: `MODEL` hazır desenler (mm, x menteseden kilide, y yukarıdan aşağı), `kapiKur()` -> `KAPI`. Eski `Kapi_X_Kanat` ve `Kapi_X_Kasa` gizlenir, yerine kod kapı çizer. Desen bir yükseklik resmine, oradan normal ve gölge resmine çevrilir. Işık eski kapının ışık resminden okunup küçük bir ışık resmine yazılır (`isikYaz`).
 - `kapipanel.js`: panel ve "Fotoğraftan kapı". `kapifoto.js`: fotoğrafı küçültür, `api/kapi` sonucunu düzleştirip desene çevirir (`desenYap`), elle yolda fotoğrafı düzleştirir (`duzlestir`).
