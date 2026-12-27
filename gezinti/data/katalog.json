@@ -404,6 +404,20 @@
 "rot": 90
 },
 {
+"id": "m27",
+"ad": "Vizon meşe 19×129",
+"grup": "Parke",
+"sinif": [
+"zemin"
+],
+"d": "kat/m27_d.webp",
+"n": "kat/m27_n.webp",
+"w": 2.58,
+"h": 2.66,
+"r": 0.38,
+"ns": 0.7
+},
+{
 "id": "ke6e0d4rou",
 "ad": "Kırık beyaz keten",
 "grup": "Keten",
