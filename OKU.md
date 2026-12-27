@@ -47,7 +47,7 @@ Balkonların fotoğrafı yoktu, o yüzden modelde yok.
 - Tablonun resmi kendi çizimimiz: `scripts/tablo_resim.py`
 - Yerel sunucu: `scripts/sunucu.py <klasör> <port>`. `/api/link` ürün sayfasını okur, `/api/al` ürün fotoğrafını getirir; ikisi de yalnız bu sayfadan çağrılabilir.
 - Eve özel süsler (kombideki Roachy magneti): `data/magnet.json`. Yeri `p`, çapı `cap` (metre), eğimi `egim`. `scripts/web_isik.py` bunu `gezinti/data/ev.json` içine taşır; elle değiştirirsen orada da değiştir.
-- Arka plan müziği: `gezinti/muzik.js`, TikTok'un resmi gömülü oynatıcısı. Başka videoya geçmek için `data/muzik.json` ve `gezinti/data/ev.json` içindeki `muzik.tiktok` numarasını değiştir.
+- Arka plan müziği yok (27 Aralık 2026'da kaldırıldı).
 - Link okuyucu: `scripts/link.py`. Denemek için `python3 scripts/link.py <url> [kayıtlı.html]`. Ürün türleri, tipik ölçüleri ve hangi modele benzediği `scripts/turler.py` içinde; çalıştırınca `gezinti/data/turler.json` yazılır. `b:` ile başlayan modeller kodla çizilir: `gezinti/kalip.js`. Fotoğraf inceleme `gezinti/urunfoto.js`.
 - Işık yeniden pişerse eklenen eşyanın parlaklığını da ölç: `scripts/esya_isigi_olc.mjs` (playwright-core ister), çıkan sayılar `data/esya_isigi.json`.
 - Yeni malzeme: `scripts/katalog.py`

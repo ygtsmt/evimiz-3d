@@ -2,7 +2,6 @@ import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { incele, kirp, ortRenk, hexLab, fark, hex, carpan } from './urunfoto.js';
 import { PARCA, kalipKur, golgeDoku } from './kalip.js';
-import { muzikKur } from './muzik.js';
 import { ortakKur } from './ortak.js';
 import { kapiKur } from './kapi.js';
 import { kapiPanelKur } from './kapipanel.js';
@@ -104,7 +103,7 @@ async function basla() {
   await Promise.all([kendiYukle(), DOS.yukle()]); try { const k = localStorage.getItem('ev3d'); if (k) await durumKur(JSON.parse(k)); } catch { }
   yuz(100); R.setAnimationLoop(dongu); setTimeout(() => { $('#yukle').style.opacity = 0; setTimeout(() => $('#yukle').remove(), 700); }, 250);
   setTimeout(() => $('#ipucu').style.opacity = 0, 14000);
-  window.EV = { S, bosMu, yurunur, enYakin, odaBul, git, kam, R, sahne, dongu, isikDegis, durumKur, esyaKoy, uygula, gizle, kucukResim, ekle, sec, topla, yuzeyPanel, koy, esyaG, KAPI, kapiP, kapiBak, DOS, dosP }; document.body.dataset.hazir = 1; EV.muzik = muzikKur(S.ev.muzik, $('#ses'));
+  window.EV = { S, bosMu, yurunur, enYakin, odaBul, git, kam, R, sahne, dongu, isikDegis, durumKur, esyaKoy, uygula, gizle, kucukResim, ekle, sec, topla, yuzeyPanel, koy, esyaG, KAPI, kapiP, kapiBak, DOS, dosP }; document.body.dataset.hazir = 1;
 }
 // eve ozel sus: ev.json "magnet" [{birim, resim, p:[x,y,z], yon:[x,y], cap, egim}]; birimin yuzune yapisir, birim kaldirilinca onunla gider
 // logo rengi ton esleme sonrasi carpilir: isik ve golge odadan gelir, marka rengi solmaz
