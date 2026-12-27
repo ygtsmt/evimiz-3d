@@ -1,0 +1,1057 @@
+{
+ "exterior_wall": 0.22,
+ "wall_height": 2.72,
+ "rooms": [
+  {
+   "id": "hol",
+   "name": "Giriş holü",
+   "polygon": [
+    [
+     -0.55,
+     0.0
+    ],
+    [
+     1.38,
+     0.0
+    ],
+    [
+     1.38,
+     3.82
+    ],
+    [
+     -0.55,
+     3.82
+    ]
+   ],
+   "ceiling_h": 2.64,
+   "floor_mat": "floor_beige",
+   "floor_off": [
+    0.334,
+    3.837
+   ]
+  },
+  {
+   "id": "koridor",
+   "name": "Koridor",
+   "polygon": [
+    [
+     -0.55,
+     3.82
+    ],
+    [
+     0.55,
+     3.82
+    ],
+    [
+     0.55,
+     7.07
+    ],
+    [
+     -0.66,
+     7.07
+    ],
+    [
+     -0.66,
+     5.47
+    ],
+    [
+     -0.55,
+     5.47
+    ]
+   ],
+   "ceiling_h": 2.43,
+   "floor_mat": "floor_beige",
+   "floor_off": [
+    0.334,
+    3.837
+   ]
+  },
+  {
+   "id": "wc",
+   "name": "Tuvalet (alaturka)",
+   "polygon": [
+    [
+     0.67,
+     3.93
+    ],
+    [
+     1.72,
+     3.93
+    ],
+    [
+     1.72,
+     6.29
+    ],
+    [
+     0.67,
+     6.29
+    ]
+   ],
+   "ceiling_h": 2.45,
+   "floor_mat": "floor_blue",
+   "bands": [
+    {
+     "mat": "tile_blue",
+     "z0": 0,
+     "z1": 1.008
+    },
+    {
+     "mat": "border_blue",
+     "z0": 1.008,
+     "z1": 1.085
+    },
+    {
+     "mat": "tile_white",
+     "z0": 1.085,
+     "z1": 2.72
+    }
+   ],
+   "tile_off": {
+    "N": 0.07,
+    "E": 0.13
+   },
+   "floor_off": [
+    1.04,
+    5.89
+   ],
+   "floor_holes": [
+    [
+     [
+      1.006,
+      5.579
+     ],
+     [
+      1.336,
+      5.579
+     ],
+     [
+      1.336,
+      6.114
+     ],
+     [
+      1.006,
+      6.114
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "banyo",
+   "name": "Banyo",
+   "polygon": [
+    [
+     -0.62,
+     7.23
+    ],
+    [
+     1.8,
+     7.23
+    ],
+    [
+     1.8,
+     8.72
+    ],
+    [
+     1.649,
+     8.72
+    ],
+    [
+     1.649,
+     9.24
+    ],
+    [
+     -0.48,
+     9.24
+    ],
+    [
+     -0.48,
+     9.21
+    ],
+    [
+     -0.62,
+     9.21
+    ]
+   ],
+   "ceiling_h": 2.43,
+   "floor_mat": "floor_blue",
+   "bands": [
+    {
+     "mat": "tile_blue",
+     "z0": 0,
+     "z1": 1.008
+    },
+    {
+     "mat": "border_blue",
+     "z0": 1.008,
+     "z1": 1.085
+    },
+    {
+     "mat": "tile_white",
+     "z0": 1.085,
+     "z1": 2.72
+    }
+   ],
+   "tile_off": {
+    "N": 0.15,
+    "S": 0.11,
+    "E": 0.11,
+    "E@1.65": 0.13,
+    "W": 0
+   },
+   "floor_off": [
+    0.07,
+    7.86
+   ]
+  },
+  {
+   "id": "mutfak",
+   "name": "Mutfak",
+   "polygon": [
+    [
+     5.7,
+     2.48
+    ],
+    [
+     2.17,
+     2.48
+    ],
+    [
+     2.17,
+     2.36
+    ],
+    [
+     1.56,
+     2.36
+    ],
+    [
+     1.56,
+     0.285
+    ],
+    [
+     2.055,
+     0.285
+    ],
+    [
+     2.055,
+     -0.12
+    ],
+    [
+     5.62,
+     -0.12
+    ],
+    [
+     5.62,
+     0.06
+    ],
+    [
+     5.7,
+     0.06
+    ]
+   ],
+   "ceiling_h": 2.66,
+   "floor_mat": "floor_beige",
+   "floor_off": [
+    0.334,
+    3.837
+   ],
+   "bands": [
+    {
+     "mat": "kit_beige",
+     "z0": 0,
+     "z1": 1.0
+    },
+    {
+     "mat": "border_kitchen",
+     "z0": 1.0,
+     "z1": 1.07
+    },
+    {
+     "mat": "kit_white",
+     "z0": 1.07,
+     "z1": 2.72
+    }
+   ]
+  },
+  {
+   "id": "salon",
+   "name": "Salon",
+   "polygon": [
+    [
+     5.7,
+     2.69
+    ],
+    [
+     5.7,
+     7.83
+    ],
+    [
+     5.66,
+     7.83
+    ],
+    [
+     5.66,
+     8.72
+    ],
+    [
+     1.92,
+     8.72
+    ],
+    [
+     1.92,
+     3.86
+    ],
+    [
+     1.56,
+     3.86
+    ],
+    [
+     1.56,
+     2.69
+    ]
+   ],
+   "ceiling_h": 2.66,
+   "floor_mat": "laminate",
+   "floor_grain": "x"
+  },
+  {
+   "id": "oda1",
+   "name": "Oda 1 (balkon kapılı, banyo yanı)",
+   "polygon": [
+    [
+     -3.98,
+     5.49
+    ],
+    [
+     -0.79,
+     5.49
+    ],
+    [
+     -0.79,
+     9.31
+    ],
+    [
+     -1.06,
+     9.31
+    ],
+    [
+     -1.06,
+     9.71
+    ],
+    [
+     -3.939,
+     9.71
+    ],
+    [
+     -3.939,
+     8.89
+    ],
+    [
+     -3.98,
+     8.89
+    ]
+   ],
+   "ceiling_h": 2.67,
+   "floor_mat": "laminate",
+   "floor_grain": "x"
+  },
+  {
+   "id": "oda2",
+   "name": "Oda 2 (WC karşısı)",
+   "polygon": [
+    [
+     -4.42,
+     5.139
+    ],
+    [
+     -4.42,
+     2.09
+    ],
+    [
+     -1.23,
+     2.09
+    ],
+    [
+     -1.23,
+     2.361
+    ],
+    [
+     -0.67,
+     2.361
+    ],
+    [
+     -0.67,
+     5.35
+    ],
+    [
+     -3.939,
+     5.35
+    ],
+    [
+     -3.939,
+     5.139
+    ]
+   ],
+   "ceiling_h": 2.68,
+   "floor_mat": "laminate",
+   "floor_grain": "x"
+  },
+  {
+   "id": "oda3",
+   "name": "Oda 3 (giriş kapısı yanı)",
+   "polygon": [
+    [
+     -0.66,
+     0.0
+    ],
+    [
+     -0.66,
+     1.92
+    ],
+    [
+     -3.929,
+     1.92
+    ],
+    [
+     -3.929,
+     1.76
+    ],
+    [
+     -4.42,
+     1.76
+    ],
+    [
+     -4.42,
+     -1.32
+    ],
+    [
+     -3.869,
+     -1.32
+    ],
+    [
+     -3.869,
+     -1.39
+    ],
+    [
+     -0.75,
+     -1.39
+    ],
+    [
+     -0.75,
+     0.0
+    ]
+   ],
+   "ceiling_h": 2.68,
+   "floor_mat": "laminate",
+   "floor_grain": "x"
+  },
+  {
+   "id": "aydinlik",
+   "name": "Aydinlik",
+   "outdoor": true,
+   "polygon": [
+    [
+     1.72,
+     6.4
+    ],
+    [
+     1.72,
+     7.08
+    ],
+    [
+     0.67,
+     7.08
+    ],
+    [
+     0.67,
+     6.4
+    ]
+   ],
+   "ceiling_h": 2.72,
+   "floor_mat": "exterior",
+   "wall_mat": "exterior"
+  }
+ ],
+ "beams": [
+  {
+   "room": "hol",
+   "min": [
+    -0.55,
+    2.45
+   ],
+   "max": [
+    1.38,
+    2.67
+   ],
+   "z0": 2.13,
+   "z1": 2.64,
+   "mat": "wall_paint"
+  },
+  {
+   "room": "koridor",
+   "min": [
+    -0.66,
+    5.47
+   ],
+   "max": [
+    -0.55,
+    7.07
+   ],
+   "z0": 2.17,
+   "z1": 2.43,
+   "mat": "wall_paint"
+  },
+  {
+   "room": "wc",
+   "min": [
+    1.58,
+    3.93
+   ],
+   "max": [
+    1.72,
+    6.29
+   ],
+   "z0": 2.09,
+   "z1": 2.45,
+   "mat": "tile_white"
+  },
+  {
+   "room": "banyo",
+   "min": [
+    1.65,
+    7.23
+   ],
+   "max": [
+    1.8,
+    8.72
+   ],
+   "z0": 2.14,
+   "z1": 2.43,
+   "mat": "tile_white"
+  },
+  {
+   "room": "banyo",
+   "min": [
+    -0.62,
+    7.23
+   ],
+   "max": [
+    -0.48,
+    9.24
+   ],
+   "z0": 2.14,
+   "z1": 2.43,
+   "mat": "tile_white"
+  },
+  {
+   "room": "mutfak",
+   "min": [
+    2.17,
+    2.36
+   ],
+   "max": [
+    5.7,
+    2.48
+   ],
+   "z0": 2.1,
+   "z1": 2.66,
+   "mat": "kit_white"
+  },
+  {
+   "room": "oda2",
+   "min": [
+    -3.94,
+    5.23
+   ],
+   "max": [
+    -0.67,
+    5.35
+   ],
+   "z0": 2.15,
+   "z1": 2.68,
+   "mat": "wall_paint"
+  },
+  {
+   "room": "oda3",
+   "min": [
+    -3.93,
+    1.8
+   ],
+   "max": [
+    -0.66,
+    1.92
+   ],
+   "z0": 2.14,
+   "z1": 2.68,
+   "mat": "wall_paint"
+  }
+ ],
+ "doors": [
+  {
+   "id": "D_giris",
+   "between": [
+    "disari",
+    "hol"
+   ],
+   "p0": [
+    -0.475,
+    0.0
+   ],
+   "p1": [
+    0.475,
+    0.0
+   ],
+   "height": 1.995,
+   "hinge": "Hinge on the -X side (left when seen from outside). Opens inward to the hall, leaf swings to the -X wall.",
+   "leaf": "Steel security door, dark brown wood-look panel. p0-p1 is the outer edge of the frame (about 1.05 m). Clear opening is about 0.90 m."
+  },
+  {
+   "id": "D_oda3",
+   "between": [
+    "hol",
+    "oda3"
+   ],
+   "p0": [
+    -0.55,
+    0.905
+   ],
+   "p1": [
+    -0.55,
+    1.685
+   ],
+   "height": 1.975,
+   "hinge": "Hinge at the +Y jamb. Opens into oda3 and rests against its north wall.",
+   "leaf": "Yellow veneer leaf with a narrow vertical glass strip, dark red-brown painted frame. p0-p1 is the outer edge of the frame. Leaf is about 0.80 m."
+  },
+  {
+   "id": "D_oda2",
+   "between": [
+    "koridor",
+    "oda2"
+   ],
+   "p0": [
+    -0.55,
+    4.225
+   ],
+   "p1": [
+    -0.55,
+    4.985
+   ],
+   "height": 1.975,
+   "hinge": "Hinge at the +Y jamb. Opens into oda2 and rests against its north wall. Directly opposite the WC door.",
+   "leaf": "Yellow veneer leaf with a narrow vertical glass strip, red-brown frame. p0-p1 is the outer edge of the frame. Leaf is about 0.78 m."
+  },
+  {
+   "id": "D_oda1",
+   "between": [
+    "koridor",
+    "oda1"
+   ],
+   "p0": [
+    -0.66,
+    5.615
+   ],
+   "p1": [
+    -0.66,
+    6.385
+   ],
+   "height": 1.975,
+   "hinge": "Hinge at the -Y jamb. Opens into oda1 and rests against its south wall.",
+   "leaf": "Yellow veneer leaf with a narrow vertical glass strip, red-brown frame. p0-p1 is the outer edge of the frame. Leaf is about 0.78 m. The door wall is set back about 11 cm behind the oda2 wall."
+  },
+  {
+   "id": "D_banyo",
+   "between": [
+    "koridor",
+    "banyo"
+   ],
+   "p0": [
+    -0.515,
+    7.07
+   ],
+   "p1": [
+    0.135,
+    7.07
+   ],
+   "height": 1.975,
+   "hinge": "Hinge on the -X side. Opens into the bathroom against its west wall.",
+   "leaf": "Yellow veneer leaf with a square frosted glass panel in the upper part, red-brown frame. p0-p1 is the outer edge of the frame. Leaf is about 0.68-0.70 m."
+  },
+  {
+   "id": "D_wc",
+   "between": [
+    "koridor",
+    "wc"
+   ],
+   "p0": [
+    0.55,
+    4.135
+   ],
+   "p1": [
+    0.55,
+    4.775
+   ],
+   "height": 1.975,
+   "hinge": "Hinge at the -Y jamb. Opens into the WC against its south wall.",
+   "leaf": "Dark red painted leaf with a square frosted glass panel in the upper part, red-brown frame. p0-p1 is the outer edge of the frame. Leaf is about 0.65-0.68 m."
+  },
+  {
+   "id": "D_mutfak",
+   "between": [
+    "hol",
+    "mutfak"
+   ],
+   "p0": [
+    1.38,
+    1.445
+   ],
+   "p1": [
+    1.38,
+    2.255
+   ],
+   "height": 1.975,
+   "hinge": "Hinge at the +Y jamb. Opens into the kitchen and rests against its north wall.",
+   "leaf": "Yellow veneer leaf with a narrow vertical glass strip, dark red-brown frame. p0-p1 is the outer edge of the frame. Leaf is about 0.80-0.82 m. The +X end of the hall wardrobe hides the south jamb from the hall."
+  },
+  {
+   "id": "D_salon",
+   "between": [
+    "hol",
+    "salon"
+   ],
+   "p0": [
+    1.38,
+    2.865
+   ],
+   "p1": [
+    1.38,
+    3.605
+   ],
+   "height": 1.975,
+   "hinge": "Hinge at the -Y jamb. Opens into the salon and rests against its south wall, inside a recess 0.36 m deep.",
+   "leaf": "Yellow veneer leaf with a narrow vertical glass strip, red-brown frame. p0-p1 is the outer edge of the frame. Leaf is about 0.75-0.80 m."
+  },
+  {
+   "id": "D_balkon_salon",
+   "between": [
+    "salon",
+    "balkon_salon"
+   ],
+   "p0": [
+    5.7,
+    4.72
+   ],
+   "p1": [
+    5.7,
+    5.51
+   ],
+   "height": 2.15,
+   "hinge": "Handle on the -Y side, so the hinge is on the +Y side. Inward opening is assumed.",
+   "leaf": "Dark red-brown timber balcony door: glass in the upper part, solid panel in the lower part. p0-p1 is the opening at the inner wall face."
+  },
+  {
+   "id": "D_balkon_mutfak",
+   "between": [
+    "mutfak",
+    "balkon_mutfak"
+   ],
+   "p0": [
+    5.7,
+    1.53
+   ],
+   "p1": [
+    5.7,
+    2.26
+   ],
+   "height": 2.15,
+   "hinge": "Handle on the +Y side, so the hinge is on the -Y side at the mullion. Inward opening is assumed.",
+   "leaf": "Dark red-brown timber balcony door, glass upper half and solid lower half. It shares one opening and one frame with the kitchen window immediately to the south."
+  },
+  {
+   "id": "D_balkon_oda1",
+   "between": [
+    "oda1",
+    "balkon_oda1"
+   ],
+   "p0": [
+    -3.98,
+    5.61
+   ],
+   "p1": [
+    -3.98,
+    6.35
+   ],
+   "height": 2.15,
+   "hinge": "Handle on the +Y side, so the hinge is on the -Y side. Inward opening is assumed.",
+   "leaf": "Dark red-brown timber balcony door: glass upper half, solid lower half."
+  }
+ ],
+ "windows": [
+  {
+   "id": "W_salon_N",
+   "room": "salon",
+   "p0": [
+    3.07,
+    8.72
+   ],
+   "p1": [
+    4.67,
+    8.72
+   ],
+   "sill": 0.9,
+   "head": 2.15,
+   "layout": "Brown timber, 3 bays: fixed left, opening sash in the middle, fixed right, with 3 small transom panes above. Projecting stone sill. Panel radiator below at x 3.06-3.98."
+  },
+  {
+   "id": "W_salon_E",
+   "room": "salon",
+   "p0": [
+    5.7,
+    6.26
+   ],
+   "p1": [
+    5.7,
+    7.83
+   ],
+   "sill": 0.9,
+   "head": 2.15,
+   "layout": "Brown timber, 3 bays: fixed left, opening sash in the middle, fixed right, with 3 transom panes above. Projecting stone sill. The wall below is slightly recessed. Radiator below at y 6.24-7.19."
+  },
+  {
+   "id": "W_mutfak",
+   "room": "mutfak",
+   "p0": [
+    5.7,
+    0.71
+   ],
+   "p1": [
+    5.7,
+    1.53
+   ],
+   "sill": 0.9,
+   "head": 2.15,
+   "layout": "One fixed lower pane with one transom pane above holding a round ventilator. Same frame as the balcony door to its north. Radiator of 0.5 x 0.6 m below at y 0.83-1.35."
+  },
+  {
+   "id": "W_oda1",
+   "room": "oda1",
+   "p0": [
+    -3.18,
+    9.71
+   ],
+   "p1": [
+    -1.64,
+    9.71
+   ],
+   "sill": 0.91,
+   "head": 2.16,
+   "layout": "Brown timber, 3 bays with the opening sash in the middle, and 3 transom panes above. Stone sill. Radiator below at x -3.25 to -2.00."
+  },
+  {
+   "id": "W_oda2",
+   "room": "oda2",
+   "p0": [
+    -4.42,
+    2.84
+   ],
+   "p1": [
+    -4.42,
+    4.42
+   ],
+   "sill": 0.9,
+   "head": 2.16,
+   "layout": "Brown timber, 3 bays with the opening sash in the middle, and 3 transom panes above. Stone sill. Radiator below at y 3.26-4.36."
+  },
+  {
+   "id": "W_oda3",
+   "room": "oda3",
+   "p0": [
+    -4.42,
+    -0.54
+   ],
+   "p1": [
+    -4.42,
+    0.98
+   ],
+   "sill": 0.91,
+   "head": 2.16,
+   "layout": "Brown timber, 3 bays with the opening sash in the middle, and 3 transom panes above. Stone sill. Radiator below at y 0.09-0.97."
+  },
+  {
+   "id": "W_banyo_N",
+   "room": "banyo",
+   "p0": [
+    -0.47,
+    9.24
+   ],
+   "p1": [
+    -0.01,
+    9.24
+   ],
+   "sill": 1.6,
+   "head": 2.14,
+   "layout": "Small single red-brown painted timber sash set in a tiled reveal, latch at the top. On the facade side."
+  },
+  {
+   "id": "W_banyo_S",
+   "room": "banyo",
+   "p0": [
+    1.1,
+    7.23
+   ],
+   "p1": [
+    1.53,
+    7.23
+   ],
+   "sill": 1.7,
+   "head": 2.19,
+   "layout": "Small single timber sash, hinged on the +X side and opening inward. Looks into the light shaft between the bathroom and the WC."
+  },
+  {
+   "id": "W_wc",
+   "room": "wc",
+   "p0": [
+    0.96,
+    6.29
+   ],
+   "p1": [
+    1.42,
+    6.29
+   ],
+   "sill": 1.73,
+   "head": 2.2,
+   "layout": "Small single timber sash above the squat toilet, hinged on the +X side and opening inward. Looks into the same light shaft. A ventilation or flue duct runs above it."
+  }
+ ],
+ "fixtures_hint": [
+  {
+   "room": "salon",
+   "kind": "other",
+   "p0": [
+    1.56,
+    2.69
+   ],
+   "p1": [
+    1.92,
+    3.86
+   ],
+   "drop_or_note": "Door recess: the salon west wall steps out 0.36 m north of y=3.86. A lintel beam runs over the recess; its soffit was not measured and about 2.1 is a guess."
+  },
+  {
+   "room": "hol",
+   "kind": "fixture",
+   "p0": [
+    0.85,
+    0.08
+   ],
+   "p1": [
+    1.38,
+    1.45
+   ],
+   "drop_or_note": "Portmanto (hall wardrobe) against the +X wall, depth 0.53 m. Tall cabinet 2.02 m high at y 0.98-1.45, low bench with coat panel and hooks at y 0.08-0.98."
+  },
+  {
+   "room": "hol",
+   "kind": "fixture",
+   "p0": [
+    -0.55,
+    2.39
+   ],
+   "p1": [
+    -0.45,
+    2.92
+   ],
+   "drop_or_note": "Panel radiator on the -X wall, z 0.11-0.70. Two wall switches or thermostats north of it at y about 3.05 and 3.45, z about 1.35."
+  },
+  {
+   "room": "mutfak",
+   "kind": "fixture",
+   "p0": [
+    1.56,
+    -0.2
+   ],
+   "p1": [
+    4.7,
+    0.4
+   ],
+   "drop_or_note": "Worktop along the south wall, 0.60 m deep, z about 0.87, ends about 1.0 m before the E wall. Sink at x about 3.9. A short return runs along the W wall to y about 1.35, about 0.6 m deep with chamfered open shelves at the end. Wall units above, with a shorter pair of units at the E end."
+  },
+  {
+   "room": "mutfak",
+   "kind": "fixture",
+   "p0": [
+    4.9,
+    2.13
+   ],
+   "p1": [
+    5.35,
+    2.48
+   ],
+   "drop_or_note": "Combi boiler on the north wall near the E corner, z about 1.3-1.9. Position good to about 15 cm."
+  },
+  {
+   "room": "banyo",
+   "kind": "fixture",
+   "p0": [
+    0.74,
+    8.28
+   ],
+   "p1": [
+    1.65,
+    9.24
+   ],
+   "drop_or_note": "Tiled shower plinth, about 8 cm high. Its south edge continues to x=1.80 in the recess. The shower mixer is on the N wall. Floor drain at (0.62, 8.41)."
+  },
+  {
+   "room": "banyo",
+   "kind": "fixture",
+   "p0": [
+    1.1,
+    7.55
+   ],
+   "p1": [
+    1.8,
+    7.95
+   ],
+   "drop_or_note": "Close-coupled WC pan backed to the +X recess wall, centre y about 7.75."
+  },
+  {
+   "room": "banyo",
+   "kind": "fixture",
+   "p0": [
+    -0.62,
+    8.28
+   ],
+   "p1": [
+    -0.12,
+    8.86
+   ],
+   "drop_or_note": "Pedestal washbasin on the -X wall, centre y about 8.57, rim about 0.85. Arched mirror above."
+  },
+  {
+   "room": "wc",
+   "kind": "fixture",
+   "p0": [
+    0.92,
+    5.55
+   ],
+   "p1": [
+    1.44,
+    6.2
+   ],
+   "drop_or_note": "Squat toilet (alaturka) at the N end, slab about 0.5 x 0.65 m."
+  },
+  {
+   "room": "wc",
+   "kind": "fixture",
+   "p0": [
+    1.48,
+    4.3
+   ],
+   "p1": [
+    1.72,
+    4.7
+   ],
+   "drop_or_note": "Small wall-hung basin on the +X wall opposite the door, centre y about 4.5, arched mirror above."
+  }
+ ]
+}

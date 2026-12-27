@@ -1,0 +1,38 @@
+{
+ "hol": {
+  "gunduz": 1.01,
+  "gece": 1.1
+ },
+ "koridor": {
+  "gunduz": 1.02,
+  "gece": 1.17
+ },
+ "wc": {
+  "gunduz": 1.1,
+  "gece": 1.12
+ },
+ "banyo": {
+  "gunduz": 1.31,
+  "gece": 1.33
+ },
+ "mutfak": {
+  "gunduz": 1.37,
+  "gece": 1.39
+ },
+ "salon": {
+  "gunduz": 1.43,
+  "gece": 1.32
+ },
+ "oda1": {
+  "gunduz": 1.38,
+  "gece": 1.24
+ },
+ "oda2": {
+  "gunduz": 1.24,
+  "gece": 1.24
+ },
+ "oda3": {
+  "gunduz": 1.31,
+  "gece": 1.25
+ }
+}

@@ -1,0 +1,1626 @@
+{
+"wall_paint": {
+"c": "#e9e8e6",
+"r": 0.62,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"ceiling_paint": {
+"c": "#ecebe9",
+"r": 0.75,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"gypsum": {
+"c": "#efeeec",
+"r": 0.6,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"exterior": {
+"c": "#cfc6b8",
+"r": 0.85,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"wall_top": {
+"c": "#3a3a3c",
+"r": 0.8,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"reveal": {
+"c": "#e6e4e1",
+"r": 0.65,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"laminate": {
+"d": "laminate_d.webp",
+"n": "laminate_floor_n.webp",
+"w": 2.4,
+"h": 2.4,
+"rot": 0,
+"r": 0.3,
+"cc": 0.0,
+"ns": 0.15
+},
+"door_oak": {
+"d": "door_oak_d.webp",
+"n": "oak_veneer_01_n.webp",
+"w": 1.6,
+"h": 1.6,
+"rot": 0,
+"r": 0.335,
+"cc": 0.3,
+"ns": 0.35
+},
+"door_frame": {
+"c": "#5a332d",
+"r": 0.33,
+"m": 0,
+"cc": 0.35,
+"e": 0
+},
+"wc_door_red": {
+"c": "#7a3a2e",
+"r": 0.3,
+"m": 0,
+"cc": 0.4,
+"e": 0
+},
+"mahogany": {
+"d": "mahogany_d.webp",
+"n": "oak_veneer_01_n.webp",
+"w": 1.6,
+"h": 1.6,
+"rot": 0,
+"r": 0.335,
+"cc": 0.2,
+"ns": 0.35
+},
+"cab_frame": {
+"d": "cab_frame_d.webp",
+"n": "cherry_veneer_n.webp",
+"w": 1.4,
+"h": 1.4,
+"rot": 90,
+"r": 0.325,
+"cc": 0.25,
+"ns": 0.35
+},
+"cab_panel": {
+"c": "#e3e4e6",
+"r": 0.28,
+"m": 0.0,
+"cc": 0.2,
+"e": 0.0
+},
+"cab_carcass": {
+"d": "cab_carcass_d.webp",
+"n": "cherry_veneer_n.webp",
+"w": 1.4,
+"h": 1.4,
+"rot": 90,
+"r": 0.425,
+"cc": 0,
+"ns": 0.35
+},
+"vestiyer_wood": {
+"d": "vestiyer_wood_d.webp",
+"n": "cherry_veneer_n.webp",
+"w": 1.4,
+"h": 1.4,
+"rot": 90,
+"r": 0.375,
+"cc": 0,
+"ns": 0.35
+},
+"vestiyer_cream": {
+"c": "#dad5c3",
+"r": 0.42,
+"m": 0,
+"cc": 0,
+"e": 0
+},
+"steel_door_wood": {
+"d": "steel_door_wood_d.webp",
+"n": "black_walnut_veneer_01_n.webp",
+"w": 1.2,
+"h": 1.2,
+"rot": 90,
+"r": 0.425,
+"cc": 0,
+"ns": 0.35
+},
+"steel_door_frame": {
+"c": "#241a17",
+"r": 0.35,
+"m": 0.3,
+"cc": 0,
+"e": 0
+},
+"pvc_white": {
+"c": "#eceae4",
+"r": 0.3,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"pvc_cream": {
+"c": "#e4dcc0",
+"r": 0.35,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"radiator_white": {
+"c": "#efefec",
+"r": 0.25,
+"m": 0.0,
+"cc": 0.3,
+"e": 0.0
+},
+"boiler_white": {
+"c": "#f0f1f2",
+"r": 0.22,
+"m": 0.0,
+"cc": 0.4,
+"e": 0.0
+},
+"ceramic": {
+"c": "#f1f0ee",
+"r": 0.07,
+"m": 0,
+"cc": 0.6,
+"e": 0
+},
+"ceramic_beige": {
+"c": "#d3c4b2",
+"r": 0.1,
+"m": 0,
+"cc": 0.5,
+"e": 0
+},
+"chrome": {
+"c": "#d9dcdf",
+"r": 0.08,
+"m": 1.0,
+"cc": 0.0,
+"e": 0.0
+},
+"steel": {
+"c": "#b9bcc0",
+"r": 0.28,
+"m": 1.0,
+"cc": 0.0,
+"e": 0.0
+},
+"brass": {
+"c": "#b08d45",
+"r": 0.32,
+"m": 1.0,
+"cc": 0.0,
+"e": 0.0
+},
+"nickel": {
+"c": "#c3b8a6",
+"r": 0.3,
+"m": 1.0,
+"cc": 0.0,
+"e": 0.0
+},
+"black_paint": {
+"c": "#17181a",
+"r": 0.35,
+"m": 0.0,
+"cc": 0.2,
+"e": 0.0
+},
+"black_plastic": {
+"c": "#1b1b1d",
+"r": 0.45,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"yellow_plastic": {
+"c": "#d9a521",
+"r": 0.4,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"rubber": {
+"c": "#202022",
+"r": 0.7,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"foil_silver": {
+"c": "#bfc2c4",
+"r": 0.3,
+"m": 0.9,
+"cc": 0,
+"e": 0
+},
+"conduit_grey": {
+"c": "#9aa3a8",
+"r": 0.45,
+"m": 0.4,
+"cc": 0.0,
+"e": 0.0
+},
+"mirror": {
+"c": "#f2f4f5",
+"r": 0.01,
+"m": 1.0,
+"cc": 0.0,
+"e": 0.0
+},
+"glass_clear": {
+"glass": 1,
+"c": "#ffffff",
+"r": 0.0
+},
+"glass_frosted": {
+"glass": 1,
+"c": "#eef1f1",
+"r": 0.35
+},
+"glass_satin": {
+"glass": 1,
+"c": "#e4e7e6",
+"r": 0.55
+},
+"counter_marble": {
+"d": "counter_marble_d.webp",
+"n": "counter_marble_n.webp",
+"rm": "counter_marble_r.webp",
+"w": 2.4,
+"h": 1.2,
+"r": 1,
+"ns": 0.8
+},
+"sill_marble": {
+"d": "sill_marble_d.webp",
+"n": "sill_marble_n.webp",
+"rm": "sill_marble_r.webp",
+"w": 2.0,
+"h": 0.5,
+"r": 1,
+"ns": 0.8
+},
+"skirting_beige": {
+"c": "#c4bbb1",
+"r": 0.2,
+"m": 0,
+"cc": 0.2,
+"e": 0
+},
+"skirting_wood": {
+"d": "skirting_wood_d.webp",
+"n": "laminate_floor_n.webp",
+"w": 2.4,
+"h": 2.4,
+"rot": 0,
+"r": 0.375,
+"cc": 0,
+"ns": 0.35
+},
+"threshold_brass": {
+"c": "#d8b45a",
+"r": 0.3,
+"m": 0.9,
+"cc": 0,
+"e": 0
+},
+"tile_blue": {
+"d": "tile_blue_d.webp",
+"n": "tile_blue_n.webp",
+"rm": "tile_blue_r.webp",
+"w": 1.2,
+"h": 1.008,
+"r": 1,
+"ns": 0.8
+},
+"tile_white": {
+"d": "tile_white_d.webp",
+"n": "tile_white_n.webp",
+"rm": "tile_white_r.webp",
+"w": 1.2,
+"h": 1.26,
+"r": 1,
+"ns": 0.8
+},
+"border_blue": {
+"d": "border_blue_d.webp",
+"n": "border_blue_n.webp",
+"rm": "border_blue_r.webp",
+"w": 0.2,
+"h": 0.077,
+"r": 1,
+"ns": 0.8
+},
+"floor_blue": {
+"d": "floor_blue_d.webp",
+"n": "floor_blue_n.webp",
+"rm": "floor_blue_r.webp",
+"w": 1.344,
+"h": 1.344,
+"r": 1,
+"ns": 0.8
+},
+"floor_beige": {
+"d": "floor_beige_d.webp",
+"n": "floor_beige_n.webp",
+"rm": "floor_beige_r.webp",
+"w": 1.344,
+"h": 1.344,
+"r": 1,
+"ns": 0.8
+},
+"kit_beige": {
+"d": "kit_beige_d.webp",
+"n": "kit_beige_n.webp",
+"rm": "kit_beige_r.webp",
+"w": 1.2,
+"h": 1.0,
+"r": 1,
+"ns": 0.8
+},
+"kit_white": {
+"d": "kit_white_d.webp",
+"n": "kit_white_n.webp",
+"rm": "kit_white_r.webp",
+"w": 1.2,
+"h": 1.25,
+"r": 1,
+"ns": 0.8
+},
+"border_kitchen": {
+"d": "border_kitchen_d.webp",
+"n": "border_kitchen_n.webp",
+"rm": "border_kitchen_r.webp",
+"w": 0.2,
+"h": 0.07,
+"r": 1,
+"ns": 0.8
+},
+"lamp_warm": {
+"c": "#fff1dc",
+"r": 0.5,
+"m": 0,
+"cc": 0,
+"e": 12.0
+},
+"lamp_white": {
+"c": "#f4f7ff",
+"r": 0.5,
+"m": 0.0,
+"cc": 0.0,
+"e": 12.0
+},
+"door_oak_light": {
+"d": "door_oak_light_d.webp",
+"n": "oak_veneer_01_n.webp",
+"w": 1.6,
+"h": 1.6,
+"rot": 0,
+"r": 0.335,
+"cc": 0.15,
+"ns": 0.35
+},
+"door_oak_worn": {
+"d": "door_oak_worn_d.webp",
+"n": "oak_veneer_01_n.webp",
+"w": 1.6,
+"h": 1.6,
+"rot": 0,
+"r": 0.5,
+"cc": 0.05,
+"ns": 0.35
+},
+"ahsap_vernik": {
+"d": "ahsap_vernik_d.webp",
+"n": "oak_veneer_01_n.webp",
+"w": 1.2,
+"h": 1.2,
+"rot": 0,
+"r": 0.33,
+"cc": 0.12,
+"ns": 0.35
+},
+"ahsap_vernik_asinmis": {
+"d": "ahsap_vernik_asinmis_d.webp",
+"n": "oak_veneer_01_n.webp",
+"w": 1.2,
+"h": 1.2,
+"rot": 0,
+"r": 0.33,
+"cc": 0.12,
+"ns": 0.35
+},
+"ahsap_vernik_wc": {
+"d": "ahsap_vernik_wc_d.webp",
+"n": "oak_veneer_01_n.webp",
+"w": 1.2,
+"h": 1.2,
+"rot": 0,
+"r": 0.33,
+"cc": 0.12,
+"ns": 0.35
+},
+"ahsap_vernik_wc_asinmis": {
+"d": "ahsap_vernik_wc_asinmis_d.webp",
+"n": "oak_veneer_01_n.webp",
+"w": 1.2,
+"h": 1.2,
+"rot": 0,
+"r": 0.33,
+"cc": 0.12,
+"ns": 0.35
+},
+"alci_dolgu": {
+"c": "#d3d1cb",
+"r": 0.85,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"alci_golgeli": {
+"c": "#a39e99",
+"r": 0.8,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"ampul_led": {
+"c": "#f3f7ff",
+"r": 0.5,
+"m": 0.0,
+"cc": 0.0,
+"e": 110
+},
+"anahtar_golge": {
+"c": "#6f6c60",
+"r": 0.6,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"avize_buzlu": {
+"glass": 1,
+"c": "#eef6fb",
+"r": 0.2
+},
+"avize_cam": {
+"glass": 1,
+"c": "#f3f9ff",
+"r": 0.03
+},
+"ayak_harci": {
+"c": "#b9b1a8",
+"r": 0.85,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"bant_boru": {
+"c": "#8f866c",
+"r": 0.8,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"bant_seffaf": {
+"glass": 1,
+"c": "#eef0ec",
+"r": 0.07000000029802322
+},
+"batarya_krom": {
+"c": "#a9adb2",
+"r": 0.2,
+"m": 1.0,
+"cc": 0.0,
+"e": 0.0
+},
+"boru_alcisi": {
+"c": "#c9c6bd",
+"r": 0.85,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"boru_galvaniz": {
+"c": "#9fa6ab",
+"r": 0.5,
+"m": 0.15000000596046448,
+"cc": 0.0,
+"e": 0.0
+},
+"bosluk_alci": {
+"c": "#8e8a83",
+"r": 0.9,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"bosluk_koyu": {
+"c": "#2b2a28",
+"r": 0.9,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"boya_kiremit": {
+"c": "#7f4a3d",
+"r": 0.36,
+"m": 0.0,
+"cc": 0.25,
+"e": 0.0
+},
+"bronz_eski": {
+"c": "#6d5a48",
+"r": 0.38,
+"m": 0.8,
+"cc": 0.0,
+"e": 0.0
+},
+"buat_kapak": {
+"c": "#d6d3cd",
+"r": 0.5,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"cam_buzlu": {
+"glass": 1,
+"c": "#e2e3df",
+"r": 0.4
+},
+"cam_buzlu_gri": {
+"glass": 1,
+"c": "#e4e7ea",
+"r": 0.56
+},
+"cam_buzlu_sicak": {
+"glass": 1,
+"c": "#ebe6dc",
+"r": 0.30000001192092896
+},
+"cam_cekic": {
+"glass": 1,
+"c": "#e4e9eb",
+"r": 0.34
+},
+"cam_gece": {
+"c": "#565956",
+"r": 0.24,
+"m": 0.0,
+"cc": 0.5,
+"e": 0.0
+},
+"cam_kenar": {
+"c": "#7fa398",
+"r": 0.15,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"celik_ahsap": {
+"d": "celik_kapi_ahsap_d.webp",
+"w": 1.0,
+"h": 1.0,
+"r": 0.41999998688697815,
+"cc": 0.10000000149011612,
+"ayna": 1
+},
+"celik_kasa_boya": {
+"c": "#332b30",
+"r": 0.5,
+"m": 0,
+"cc": 0,
+"e": 0
+},
+"cimento": {
+"c": "#a9aca6",
+"r": 0.85,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"ciplak_metal": {
+"c": "#c9c4b6",
+"r": 0.42,
+"m": 0.25,
+"cc": 0.0,
+"e": 0.0
+},
+"davlumbaz_beyaz": {
+"c": "#e9ebee",
+"r": 0.28,
+"m": 0.0,
+"cc": 0.25,
+"e": 0.0
+},
+"delik_siyah": {
+"c": "#0b0b0c",
+"r": 0.7,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"demir_eski": {
+"c": "#57504a",
+"r": 0.5,
+"m": 0.65,
+"cc": 0.0,
+"e": 0.0
+},
+"denizlik_gri": {
+"d": "sill_marble_d.webp",
+"n": "sill_marble_n.webp",
+"rm": "sill_marble_r.webp",
+"w": 2.0,
+"h": 0.5,
+"r": 1,
+"ns": 0.8,
+"c": "#dedddb"
+},
+"derz_acik": {
+"c": "#c9c4ba",
+"r": 0.8,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"derz_kirli": {
+"c": "#8d877a",
+"r": 0.8,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"derz_mermer": {
+"c": "#8b8681",
+"r": 0.85,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"derz_silikon": {
+"c": "#aaa6a0",
+"r": 0.6,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"disari_koyu": {
+"c": "#3a3d38",
+"r": 0.8,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"dograma": {
+"d": "dograma_d.webp",
+"n": "oak_veneer_01_n.webp",
+"w": 1.6,
+"h": 1.6,
+"rot": 0,
+"r": 0.44,
+"cc": 0.05,
+"ns": 0.22
+},
+"dolgu_beyaz": {
+"c": "#e2e0da",
+"r": 0.75,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"dolgu_duvar": {
+"c": "#e6e5e1",
+"r": 0.8,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"durbun_cam": {
+"c": "#2e2a12",
+"r": 0.06,
+"m": 0.0,
+"cc": 1.0,
+"e": 0.0
+},
+"dus_basi": {
+"c": "#8d9496",
+"r": 0.22,
+"m": 0.55,
+"cc": 0.0,
+"e": 0.0
+},
+"dus_fayans": {
+"d": "floor_blue_d.webp",
+"n": "floor_blue_n.webp",
+"rm": "floor_blue_r.webp",
+"w": 1.344,
+"h": 1.344,
+"r": 1,
+"ns": 0.8,
+"off": [
+-1.125,
+-9.022
+]
+},
+"dus_fayans_kenar": {
+"d": "floor_blue_d.webp",
+"n": "floor_blue_n.webp",
+"rm": "floor_blue_r.webp",
+"w": 1.344,
+"h": 1.344,
+"r": 1,
+"ns": 0.8,
+"off": [
+-0.736,
+-8.414
+]
+},
+"dus_grisi": {
+"c": "#4c5154",
+"r": 0.2,
+"m": 0.8,
+"cc": 0.0,
+"e": 0.0
+},
+"duvar_izi": {
+"c": "#c9c8c4",
+"r": 0.7,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"duy_koyu": {
+"c": "#80756e",
+"r": 0.5,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"esik_ahsap": {
+"d": "esik_ahsap_d.webp",
+"n": "oak_veneer_01_n.webp",
+"w": 1.3,
+"h": 1.3,
+"rot": 0,
+"r": 0.375,
+"cc": 0.0,
+"ns": 0.12
+},
+"esik_bej": {
+"c": "#c6b797",
+"r": 0.5,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"esik_harc": {
+"c": "#b5ac9d",
+"r": 0.75,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"esik_mermeri": {
+"d": "esik_mermer_d.webp",
+"w": 1.0,
+"h": 1.0,
+"r": 0.2199999988079071,
+"cc": 0.25,
+"ayna": 1
+},
+"esik_pirinc": {
+"c": "#c2a86c",
+"r": 0.36,
+"m": 0.8,
+"cc": 0.0,
+"e": 0.0
+},
+"etiket_gri": {
+"c": "#8c9298",
+"r": 0.4,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"etiket_lacivert": {
+"c": "#33465a",
+"r": 0.35,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"etiket_mavi": {
+"c": "#2f5f8f",
+"r": 0.35,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"evye_derz": {
+"c": "#7b736a",
+"r": 0.5,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"evye_seramik": {
+"c": "#cfc8bd",
+"r": 0.16,
+"m": 0.0,
+"cc": 0.35,
+"e": 0.0
+},
+"fildisi": {
+"c": "#e5e3d8",
+"r": 0.32,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"fildisi_plastik": {
+"c": "#dedac6",
+"r": 0.35,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"fildisi_tus": {
+"c": "#e2dbb8",
+"r": 0.35,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"filtre_alu": {
+"c": "#9ea2a6",
+"r": 0.42,
+"m": 1.0,
+"cc": 0.0,
+"e": 0.0
+},
+"flans_beyaz": {
+"c": "#e6e7e6",
+"r": 0.3,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"gider_su": {
+"c": "#827f77",
+"r": 0.03,
+"m": 0.0,
+"cc": 0.8,
+"e": 0.0
+},
+"ham_ahsap": {
+"c": "#94694f",
+"r": 0.6,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"hela_derzi": {
+"c": "#a9a393",
+"r": 0.85,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"hortum_altin": {
+"c": "#b57a3c",
+"r": 0.3,
+"m": 0.85,
+"cc": 0.0,
+"e": 0.0
+},
+"hortum_siyah": {
+"c": "#1d1e20",
+"r": 0.5,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"isik_kapak_opal": {
+"c": "#f1ecdd",
+"r": 0.24,
+"m": 0.0,
+"cc": 0.4,
+"e": 0.0
+},
+"kablo_gri": {
+"c": "#cbc5b8",
+"r": 0.45,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"kablo_koyu": {
+"c": "#4b4743",
+"r": 0.5,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"kablo_krem": {
+"c": "#ded4be",
+"r": 0.45,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"kapi_cam_masif": {
+"d": "kapi_cam_masif_d.webp",
+"n": "oak_veneer_01_n.webp",
+"w": 0.45,
+"h": 0.45,
+"rot": 0,
+"r": 0.425,
+"cc": 0.0,
+"ns": 0.35
+},
+"kapi_cita_bal": {
+"d": "kapi_cita_bal_d.webp",
+"n": "oak_veneer_01_n.webp",
+"w": 1.1,
+"h": 1.1,
+"rot": 0,
+"r": 0.325,
+"cc": 0.35,
+"ns": 0.35
+},
+"kapi_cita_mese": {
+"d": "kapi_cita_mese_d.webp",
+"n": "oak_veneer_01_n.webp",
+"w": 1.1,
+"h": 1.1,
+"rot": 0,
+"r": 0.325,
+"cc": 0.3,
+"ns": 0.35
+},
+"kapi_cita_salon": {
+"d": "kapi_cita_salon_d.webp",
+"n": "oak_veneer_01_n.webp",
+"w": 1.1,
+"h": 1.1,
+"rot": 0,
+"r": 0.325,
+"cc": 0.3,
+"ns": 0.35
+},
+"kapi_kenar_koyu": {
+"d": "kapi_kenar_koyu_d.webp",
+"n": "oak_veneer_01_n.webp",
+"w": 0.6,
+"h": 0.6,
+"rot": 0,
+"r": 0.425,
+"cc": 0.15,
+"ns": 0.35
+},
+"kapi_mese_acik": {
+"d": "kapi_kaplama_serit_d.webp",
+"w": 1.0,
+"h": 1.0,
+"r": 0.4000000059604645,
+"cc": 0.6000000238418579,
+"ayna": 1
+},
+"kapi_mese_bal": {
+"d": "kapi_kaplama_banyo_d.webp",
+"w": 1.0,
+"h": 1.0,
+"r": 0.3199999928474426,
+"cc": 0.6499999761581421,
+"ayna": 1
+},
+"kapi_mese_salon": {
+"d": "kapi_kaplama_salon_d.webp",
+"w": 1.0,
+"h": 1.0,
+"r": 0.41999998688697815,
+"cc": 0.44999998807907104,
+"ayna": 1
+},
+"kapi_mese_yipranmis": {
+"d": "kapi_kaplama_yipranmis_d.webp",
+"w": 1.0,
+"h": 1.0,
+"r": 0.5,
+"cc": 0.10000000149011612,
+"ayna": 1
+},
+"kapi_wc_cita": {
+"c": "#955a48",
+"r": 0.32,
+"m": 0.0,
+"cc": 0.3,
+"e": 0.0
+},
+"kapi_wc_kirmizi": {
+"c": "#86493d",
+"r": 0.34,
+"m": 0.0,
+"cc": 0.25,
+"e": 0.0
+},
+"karanlik": {
+"c": "#0b0b0c",
+"r": 0.8,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"kasa_boya": {
+"c": "#5e3f39",
+"r": 0.42,
+"m": 0.0,
+"cc": 0.12,
+"e": 0.0
+},
+"kilit_eski": {
+"c": "#8b7750",
+"r": 0.42,
+"m": 0.85,
+"cc": 0.0,
+"e": 0.0
+},
+"kirecli_beyaz": {
+"c": "#cbc5b6",
+"r": 0.5,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"kirmizi_plastik": {
+"c": "#a92a25",
+"r": 0.4,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"klozet_kapak": {
+"c": "#efe6e7",
+"r": 0.22,
+"m": 0.0,
+"cc": 0.35,
+"e": 0.0
+},
+"kombi_alt": {
+"c": "#3b3b3d",
+"r": 0.6,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"koyu_nikel": {
+"c": "#8d8a84",
+"r": 0.27,
+"m": 1.0,
+"cc": 0.0,
+"e": 0.0
+},
+"krem_plastik": {
+"c": "#cfc6b4",
+"r": 0.38,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"krem_priz": {
+"c": "#dccda9",
+"r": 0.35,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"krom_eski": {
+"c": "#c9ccd0",
+"r": 0.16,
+"m": 1,
+"cc": 0.0,
+"e": 0.0
+},
+"krom_mat": {
+"c": "#aeb2b6",
+"r": 0.34,
+"m": 1,
+"cc": 0.0,
+"e": 0.0
+},
+"kulp_nikel": {
+"c": "#aaa39a",
+"r": 0.33,
+"m": 1.0,
+"cc": 0.0,
+"e": 0.0
+},
+"lamba_akrilik": {
+"c": "#f2f6ff",
+"r": 0.4,
+"m": 0.0,
+"cc": 0.0,
+"e": 24.0
+},
+"lamba_cami": {
+"glass": 1,
+"c": "#eef1f0",
+"r": 0.05000000074505806
+},
+"lamba_govde": {
+"c": "#eef0f2",
+"r": 0.3,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"lastik_fitil": {
+"c": "#141414",
+"r": 0.6,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"mavi_plastik": {
+"c": "#3b5168",
+"r": 0.5,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"mentese_eski": {
+"c": "#4a3d28",
+"r": 0.45,
+"m": 0.75,
+"cc": 0.0,
+"e": 0.0
+},
+"mentese_koyu": {
+"c": "#3b2a22",
+"r": 0.4,
+"m": 0.6,
+"cc": 0.0,
+"e": 0.0
+},
+"mutfak_kiraz": {
+"d": "mutfak_kiraz_d.webp",
+"n": "cherry_veneer_n.webp",
+"w": 1.1,
+"h": 1.1,
+"rot": 90,
+"r": 0.34,
+"cc": 0.22,
+"ns": 0.35
+},
+"mutfak_maun": {
+"d": "mutfak_maun_d.webp",
+"n": "oak_veneer_01_n.webp",
+"w": 1.6,
+"h": 1.6,
+"rot": 0,
+"r": 0.365,
+"cc": 0.3,
+"ns": 0.35
+},
+"mutfak_mermer": {
+"d": "counter_marble_d.webp",
+"n": "counter_marble_n.webp",
+"rm": "counter_marble_r.webp",
+"w": 2.4,
+"h": 1.2,
+"r": 1,
+"ns": 0.8
+},
+"mutfak_suntalam": {
+"d": "mutfak_suntalam_d.webp",
+"n": "cherry_veneer_n.webp",
+"w": 1.4,
+"h": 1.4,
+"rot": 90,
+"r": 0.45,
+"cc": 0.0,
+"ns": 0.35
+},
+"mutfak_suntalam_koyu": {
+"d": "mutfak_suntalam_koyu_d.webp",
+"n": "cherry_veneer_n.webp",
+"w": 1.4,
+"h": 1.4,
+"rot": 90,
+"r": 0.45,
+"cc": 0.0,
+"ns": 0.35
+},
+"naylon_gri": {
+"c": "#332e2b",
+"r": 0.55,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"naylon_siyah": {
+"c": "#141619",
+"r": 0.3,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"panel_gri": {
+"c": "#dfe1e2",
+"r": 0.3,
+"m": 0.0,
+"cc": 0.2,
+"e": 0.0
+},
+"pas": {
+"c": "#7d5240",
+"r": 0.8,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"pas_boru": {
+"c": "#6b5b50",
+"r": 0.7,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"pas_halesi": {
+"c": "#c9b3a2",
+"r": 0.35,
+"m": 0.0,
+"cc": 0.3,
+"e": 0.0
+},
+"pas_lekesi": {
+"c": "#6d6a5e",
+"r": 0.55,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"petek_damga": {
+"c": "#cfccc0",
+"r": 0.35,
+"m": 0.0,
+"cc": 0.2,
+"e": 0.0
+},
+"petek_ic": {
+"c": "#1f211d",
+"r": 0.85,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"petek_krem": {
+"c": "#ece9de",
+"r": 0.27,
+"m": 0.0,
+"cc": 0.35,
+"e": 0.0
+},
+"pirinc_donuk": {
+"c": "#8c7c60",
+"r": 0.42,
+"m": 1.0,
+"cc": 0.0,
+"e": 0.0
+},
+"pirinc_eski": {
+"c": "#8f6f3c",
+"r": 0.42,
+"m": 0.8,
+"cc": 0.0,
+"e": 0.0
+},
+"pirinc_kararmis": {
+"c": "#3b342a",
+"r": 0.55,
+"m": 0.7,
+"cc": 0.0,
+"e": 0.0
+},
+"pirinc_kol": {
+"c": "#b89b58",
+"r": 0.33,
+"m": 0.75,
+"cc": 0.2,
+"e": 0.0
+},
+"pirinc_koyu": {
+"c": "#7d6a42",
+"r": 0.42,
+"m": 0.9,
+"cc": 0.0,
+"e": 0.0
+},
+"ppr_beyaz": {
+"c": "#e2e3df",
+"r": 0.38,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"priz_eski": {
+"c": "#cbc8bf",
+"r": 0.38,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"priz_siyah": {
+"c": "#101011",
+"r": 0.8,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"pvc_profil": {
+"c": "#dcdcd6",
+"r": 0.35,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"pvc_profil_kirli": {
+"c": "#b4b6b1",
+"r": 0.42,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"raf_plastik": {
+"c": "#ecedea",
+"r": 0.26,
+"m": 0.0,
+"cc": 0.2,
+"e": 0.0
+},
+"rakor_kirecli": {
+"c": "#b3ab93",
+"r": 0.75,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"sari_plastik_eski": {
+"c": "#d6c88f",
+"r": 0.4,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"sari_plastik_tus": {
+"c": "#dccf98",
+"r": 0.38,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"sari_silikon": {
+"c": "#c3b593",
+"r": 0.75,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"saten_nikel": {
+"c": "#bdb6aa",
+"r": 0.26,
+"m": 1.0,
+"cc": 0.0,
+"e": 0.0
+},
+"seffaf_plastik": {
+"glass": 1,
+"c": "#e9ebe8",
+"r": 0.15000000596046448
+},
+"seramik_sari": {
+"c": "#ebe8de",
+"r": 0.09,
+"m": 0.0,
+"cc": 0.6,
+"e": 0.0
+},
+"sigorta_beyaz": {
+"c": "#e6e7e8",
+"r": 0.35,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"sigorta_krem": {
+"c": "#dbdccb",
+"r": 0.36,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"silikon": {
+"c": "#e9e7e2",
+"r": 0.45,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"silikon_beyaz": {
+"c": "#d9d8d2",
+"r": 0.45,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"silikon_kirli": {
+"c": "#a9a49f",
+"r": 0.55,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"siva_beyaz": {
+"c": "#d3cec8",
+"r": 0.75,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"siva_krem": {
+"c": "#d9d3bf",
+"r": 0.85,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"siyah_oluk": {
+"c": "#0f0c0b",
+"r": 0.45,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"sove_fayans": {
+"d": "tile_white_d.webp",
+"n": "tile_white_n.webp",
+"rm": "tile_white_r.webp",
+"w": 1.2,
+"h": 1.26,
+"r": 1,
+"ns": 0.8,
+"off": [
+-0.03,
+-0.012
+]
+},
+"sunta_kirik": {
+"c": "#5f4632",
+"r": 0.9,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"supurgelik_acik": {
+"d": "supurgelik_acik_d.webp",
+"n": "oak_veneer_01_n.webp",
+"w": 1.3,
+"h": 1.3,
+"rot": 0,
+"r": 0.375,
+"cc": 0.0,
+"ns": 0.1
+},
+"supurgelik_fayans": {
+"d": "floor_beige_d.webp",
+"n": "floor_beige_n.webp",
+"rm": "floor_beige_r.webp",
+"w": 1.344,
+"h": 1.344,
+"r": 1,
+"ns": 0.8,
+"c": "#dfdad2"
+},
+"suzgec_gri": {
+"c": "#83868a",
+"r": 0.38,
+"m": 0.8,
+"cc": 0.0,
+"e": 0.0
+},
+"tasma_seramik": {
+"c": "#cfcaba",
+"r": 0.2,
+"m": 0.0,
+"cc": 0.4,
+"e": 0.0
+},
+"tavan_sivasi": {
+"c": "#d2d1cc",
+"r": 0.42,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"vana_gri": {
+"c": "#a2a4a4",
+"r": 0.42,
+"m": 0.25,
+"cc": 0.0,
+"e": 0.0
+},
+"vestiyer_bant": {
+"c": "#a9775c",
+"r": 0.38,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"vestiyer_beyaz_kenar": {
+"c": "#dedacb",
+"r": 0.35,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"vestiyer_kayin": {
+"d": "vestiyer_kayin_d.webp",
+"n": "cherry_veneer_n.webp",
+"w": 0.85,
+"h": 0.85,
+"rot": 90,
+"r": 0.375,
+"cc": 0.0,
+"ns": 0.35
+},
+"vestiyer_krem": {
+"c": "#dbd5b8",
+"r": 0.42,
+"m": 0.0,
+"cc": 0.0,
+"e": 0.0
+},
+"vestiyer_wood_acik": {
+"d": "vestiyer_wood_acik_d.webp",
+"n": "cherry_veneer_n.webp",
+"w": 1.4,
+"h": 1.4,
+"rot": 90,
+"r": 0.375,
+"cc": 0.0,
+"ns": 0.35
+},
+"vitrifiye": {
+"c": "#eceae5",
+"r": 0.06,
+"m": 0.0,
+"cc": 0.7,
+"e": 0.0
+},
+"vitrifiye_eski": {
+"c": "#dbd8d0",
+"r": 0.16,
+"m": 0.0,
+"cc": 0.45,
+"e": 0.0
+}
+}

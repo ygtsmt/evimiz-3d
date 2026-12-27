@@ -1,0 +1,8 @@
+import { chromium } from 'playwright-core';
+const b = await chromium.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: true, args: ['--use-angle=metal', '--enable-gpu', '--ignore-gpu-blocklist'] });
+const p = await b.newPage({ viewport: { width: 1200, height: 750 } }); p.on('pageerror', e => console.log('HATA', e.message)); await p.goto('http://localhost:8123/'); await p.waitForFunction(() => document.body.dataset.hazir, null, { timeout: 60000 }); const ev = x => p.evaluate(x);
+const son = "EV.esyaG.children.map(k=>k.userData.id+'@'+EV.odaBul(k.position.x,-k.position.z)+' '+[...k.position.toArray(),k.rotation.y].map(v=>+v.toFixed(2))).join(' | ')";
+for (const o of ['salon', 'oda1', 'oda2', 'oda3', 'banyo', 'wc', 'mutfak']) { const r = await ev(`(async()=>{EV.esyaG.clear();EV.git('${o}');for(const i of ['tv55','tablo','tablo','ayna80'])await EV.ekle(EV.S.kat.urun.find(u=>u.id==i));EV.sec(null);return ${son}})()`); console.log(r); }
+await ev(`(async()=>{EV.esyaG.clear();EV.git('salon');await EV.ekle(EV.S.kat.urun.find(u=>u.id=='tvunite'));const k=EV.esyaG.children[0];EV.koy(k,2,6.2);EV.S.ev.odalar.salon.g=[4.6,6.2,-90,-.1];EV.git('salon');for(const i of ['tv55','lavabo80'])await EV.ekle(EV.S.kat.urun.find(u=>u.id==i))})()`); console.log('unite ustu tv', await ev(son)); await ev('EV.sec(null)'); await p.waitForTimeout(500); await p.screenshot({ path: 'cikti/zz0.png' });
+await p.click('#ustten'); await ev("(async()=>{for(const i of ['tablo','tablo','ayna80'])await EV.ekle(EV.S.kat.urun.find(u=>u.id==i))})()"); console.log('ustten', await ev(son));
+setTimeout(() => process.exit(), 2500); await b.close(); process.exit();

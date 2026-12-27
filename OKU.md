@@ -1,0 +1,51 @@
+# Evimiz 3D
+
+**Gezmek için:** Masaüstündeki `Evi Gez` dosyasına çift tıkla. Tarayıcıda açılır. Açılan siyah pencere gezerken açık kalsın.
+
+## Gezerken
+- Yürü: W A S D ya da ok tuşları (Shift ile hızlı). Bak: fareyle sürükle.
+- Üstteki düğmeler seni odaya götürür. Gündüz/Gece ışığı değiştirir, Üstten bütün evi gösterir, Fotoğraf görüntüyü indirir.
+- **Renk, fayans, parke:** değiştirmek istediğin yüzeye tıkla, listeden seç. "Bu bölüm", "Bu oda", "Bütün ev" diye nereye uygulanacağını seçersin.
+- **Eşya:** "Eşya ekle", seç, sürükle. Eşya boş bir yere gelir; dolap gibi yüksek eşyalar pencere ve kapı önüne konmaz. Duvara yaklaşınca yaslanır. Tıklayınca kumaşı, rengi, yüksekliği değişir.
+- **Hazır mutfak ve banyo:** "Eşya ekle", "Hazır takım". Eskiler kendiliğinden kalkar, "Kaldır" dersen geri gelir.
+- **İnternette beğendiğin ürün:** linkini kopyala, "Eşya ekle"nin en üstündeki kutuya yapıştır. Adı, fotoğrafı, ölçüsü ve rengi kendi dolar; "Odaya koy" de.
+  - Turuncu yazan ölçüler sayfada yoktu, tahmindir. Almadan önce gerçeğine bak.
+  - "Benzer model": şekli örnektir, ölçüsü ve rengi ürününkidir. Birebir aynısı değildir. Önden çekilmiş fotoğraf varsa "Fotoğraflı kutu" ürüne daha çok benzer.
+  - Masa lambası, vazo, ocak, mikrodalga gibi eşyalar altındaki masanın ya da tezgahın üstüne oturur, masayı sürükleyince birlikte gelir.
+  - Trendyol ve Amazon gibi siteler sayfayı programlara okutmuyor. O zaman ad linkten alınır, ölçüler tahmin edilir. Tam ölçü için ürün sayfasında ⌘A, ⌘C yapıp çıkan kutuya yapıştır.
+  - Sonradan düzeltmek için eşyaya tıkla, "Ölçüsünü düzelt" de. Adı, türü, rengi ve fotoğrafı da oradan değişir. "Geri al" eski ölçüye döndürür.
+- **Linksiz eşya:** "Eşya ekle", "Kendi eşyan", "Linksiz ekle". Ölçüsünü elle yaz. Elinde .glb dosyası varsa gerçek modeli gelir.
+- **Müzik:** sayfaya ilk dokunduğunda başlar, sürekli döner. Alttaki "Sesi kapat" ile susturursun, seçimini hatırlar. İnternet ister.
+- **Seçenekler:** denediğin hali kaydet, sonra karşılaştır. Kaydettiklerin ortaktır: siteyi açan herkes görür, siler. Kaydetmediğin düzen yalnız o cihazda durur. Bilgisayarda eskiden kaydettiklerini "Ortak yap" ile siteye gönderirsin.
+
+## Resimler
+- `renders/simdi`: evin şimdiki hali, 12 açı, gündüz ve gece
+- `renders/sonra`: tadilat sonrası örnekler
+
+## Ölçüler
+Ölçüler fotoğraflardan hesaplandı, metreyle alınmadı. Bir odanın eni ya da boyu 10-12 cm şaşabilir.
+Bir şey sipariş etmeden önce yeri metreyle ölç. Mutfak ve banyo dolabını ustası yerinde ölçsün.
+Balkonların fotoğrafı yoktu, o yüzden modelde yok.
+
+## Geliştirici notu
+- Plan: `data/analiz/plan_walk.json` + düzeltmeler `data/plan_duzeltme.json` -> `scripts/make_house.py` -> `data/house.json`
+- Her şeyi yeniden kur: `scripts/make_house.py data/analiz/plan_walk.json` (`.venv/bin/python` ile), sonra `scripts/gezinti_yap.sh --res 2048 --samples 128 --modlar gunduz,gece`
+- Ürün ekle: `scripts/urunler.py` (LISTE), sonra Blender ile `scripts/urun_ekle.py -- --id <id>` ve `scripts/urun_katalog.py`
+- Fotoğrafla karşılaştır: `scripts/karsilastir.py --photos 77,82 --out /tmp/x`
+- Hareketsiz görüntü: `scripts/resim.py` (açılar ve oda başına pozlama `data/resim_acilari.json`), sonuçlar `renders/`
+- Işığın bir kısmını yeniden pişir: `scripts/gezinti_yap.sh ... --odalar mutfak,banyo --sadece _e_b`. Parça dizilimi kayan odalar (`data/lm_uv.json`) kendiliğinden yeniden pişer.
+- Bellek 16 GB: aynı anda iki Blender açma, ikisi de takılır. Ekran kartı işlerini `scripts/kilit.py` ile sıraya koy.
+- Tablonun resmi kendi çizimimiz: `scripts/tablo_resim.py`
+- Yerel sunucu: `scripts/sunucu.py <klasör> <port>`. `/api/link` ürün sayfasını okur, `/api/al` ürün fotoğrafını getirir; ikisi de yalnız bu sayfadan çağrılabilir.
+- Eve özel süsler (kombideki Roachy magneti): `data/magnet.json`. Yeri `p`, çapı `cap` (metre), eğimi `egim`. `scripts/web_isik.py` bunu `gezinti/data/ev.json` içine taşır; elle değiştirirsen orada da değiştir.
+- Arka plan müziği: `gezinti/muzik.js`, TikTok'un resmi gömülü oynatıcısı. Başka videoya geçmek için `data/muzik.json` ve `gezinti/data/ev.json` içindeki `muzik.tiktok` numarasını değiştir.
+- Link okuyucu: `scripts/link.py`. Denemek için `python3 scripts/link.py <url> [kayıtlı.html]`. Ürün türleri, tipik ölçüleri ve hangi modele benzediği `scripts/turler.py` içinde; çalıştırınca `gezinti/data/turler.json` yazılır. `b:` ile başlayan modeller kodla çizilir: `gezinti/kalip.js`. Fotoğraf inceleme `gezinti/urunfoto.js`.
+- Işık yeniden pişerse eklenen eşyanın parlaklığını da ölç: `scripts/esya_isigi_olc.mjs` (playwright-core ister), çıkan sayılar `data/esya_isigi.json`.
+- Yeni malzeme: `scripts/katalog.py`
+
+## İnternetteki sürüm
+- Adres ev sahibinde, repoya yazılmaz; ortak listenin adresi `gezinti/yerel.js` içinde (şifresiz, adresi bilen açar; arama motorlarına kapalı). Vercel, ücretsiz hesap. Ortak kayıtlar Vercel Blob deposu `evimiz-ortak` içinde.
+- Güncellemek: `.venv/bin/python scripts/yayinla.py`, sonra `cd yayin && vercel deploy --prod`. İlki `gezinti/` klasöründen `yayin/public` klasörünü üretir: ışık resimlerini ve modeli küçültür. `yayin/public` ve `yayin/py` elle değiştirilmez (`yayin/py/scripts/uc.py` hariç).
+- Sunucu parçaları: `yayin/api/link.py`, `yayin/api/al.py`, `yayin/api/ortak.js`. Sayfa tarafı `gezinti/ortak.js`.
+- Silinen ortak kaydın gövdesi depoda kalır, gerekirse geri konabilir.
+- Yavaş hatta yükleme koparsa aynı komutu yeniden çalıştır, giden dosyalar tekrar gitmez.

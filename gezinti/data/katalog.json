@@ -1,0 +1,2758 @@
+{
+"malzeme": [
+{
+"id": "m00",
+"ad": "Beyaz mermer 60×120",
+"grup": "Büyük seramik",
+"sinif": [
+"zemin",
+"duvar"
+],
+"d": "kat/m00_d.webp",
+"n": "kat/m00_n.webp",
+"w": 2.4,
+"h": 2.4,
+"r": 0.07,
+"ns": 0.7
+},
+{
+"id": "m01",
+"ad": "Altın damarlı mermer 60×120",
+"grup": "Büyük seramik",
+"sinif": [
+"zemin",
+"duvar"
+],
+"d": "kat/m01_d.webp",
+"n": "kat/m01_n.webp",
+"w": 2.4,
+"h": 2.4,
+"r": 0.07,
+"ns": 0.7
+},
+{
+"id": "m02",
+"ad": "Traverten bej 60×120",
+"grup": "Büyük seramik",
+"sinif": [
+"zemin",
+"duvar"
+],
+"d": "kat/m02_d.webp",
+"n": "kat/m02_n.webp",
+"w": 2.4,
+"h": 2.4,
+"r": 0.38,
+"ns": 0.7
+},
+{
+"id": "m03",
+"ad": "Açık gri beton 60×60",
+"grup": "Büyük seramik",
+"sinif": [
+"zemin",
+"duvar"
+],
+"d": "kat/m03_d.webp",
+"n": "kat/m03_n.webp",
+"w": 2.4,
+"h": 2.4,
+"r": 0.45,
+"ns": 0.7
+},
+{
+"id": "m04",
+"ad": "Antrasit 60×120",
+"grup": "Büyük seramik",
+"sinif": [
+"zemin",
+"duvar"
+],
+"d": "kat/m04_d.webp",
+"n": "kat/m04_n.webp",
+"w": 2.4,
+"h": 2.4,
+"r": 0.42,
+"ns": 0.7
+},
+{
+"id": "m05",
+"ad": "Siyah mermer 60×120",
+"grup": "Büyük seramik",
+"sinif": [
+"zemin",
+"duvar"
+],
+"d": "kat/m05_d.webp",
+"n": "kat/m05_n.webp",
+"w": 2.4,
+"h": 2.4,
+"r": 0.06,
+"ns": 0.7
+},
+{
+"id": "m06",
+"ad": "Meşe görünümlü 20×120",
+"grup": "Büyük seramik",
+"sinif": [
+"zemin",
+"duvar"
+],
+"d": "kat/m06_d.webp",
+"n": "kat/m06_n.webp",
+"w": 2.4,
+"h": 1.8,
+"r": 0.4,
+"ns": 0.7
+},
+{
+"id": "m07",
+"ad": "Beyaz metro 7,5×15",
+"grup": "Küçük fayans",
+"sinif": [
+"duvar"
+],
+"d": "kat/m07_d.webp",
+"n": "kat/m07_n.webp",
+"w": 1.2,
+"h": 1.2,
+"r": 0.06,
+"ns": 0.7
+},
+{
+"id": "m08",
+"ad": "Zümrüt yeşili 6,5×20",
+"grup": "Küçük fayans",
+"sinif": [
+"duvar"
+],
+"d": "kat/m08_d.webp",
+"n": "kat/m08_n.webp",
+"w": 1.04,
+"h": 1.0,
+"r": 0.07,
+"ns": 0.7
+},
+{
+"id": "m09",
+"ad": "Kiremit 10×10",
+"grup": "Küçük fayans",
+"sinif": [
+"duvar"
+],
+"d": "kat/m09_d.webp",
+"n": "kat/m09_n.webp",
+"w": 1.2,
+"h": 1.2,
+"r": 0.12,
+"ns": 0.7
+},
+{
+"id": "m10",
+"ad": "Kum bej 10×10",
+"grup": "Küçük fayans",
+"sinif": [
+"duvar"
+],
+"d": "kat/m10_d.webp",
+"n": "kat/m10_n.webp",
+"w": 1.2,
+"h": 1.2,
+"r": 0.12,
+"ns": 0.7
+},
+{
+"id": "m11",
+"ad": "Terrazzo",
+"grup": "Taş",
+"sinif": [
+"zemin",
+"duvar"
+],
+"d": "kat/m11_d.webp",
+"n": "kat/m11_n.webp",
+"w": 1.2,
+"h": 1.2,
+"r": 0.2,
+"ns": 0.4,
+"rot": 0
+},
+{
+"id": "m12",
+"ad": "Doğal meşe",
+"grup": "Parke",
+"sinif": [
+"zemin"
+],
+"d": "kat/m12_d.webp",
+"n": "kat/m12_n.webp",
+"w": 1.7,
+"h": 1.7,
+"r": 0.36,
+"ns": 0.4,
+"rot": 0
+},
+{
+"id": "m13",
+"ad": "Açık meşe",
+"grup": "Parke",
+"sinif": [
+"zemin"
+],
+"d": "kat/m13_d.webp",
+"n": "kat/m13_n.webp",
+"w": 1.7,
+"h": 1.7,
+"r": 0.4,
+"ns": 0.4,
+"rot": 0
+},
+{
+"id": "m14",
+"ad": "Gri meşe",
+"grup": "Parke",
+"sinif": [
+"zemin"
+],
+"d": "kat/m14_d.webp",
+"n": "kat/m14_n.webp",
+"w": 1.7,
+"h": 1.7,
+"r": 0.4,
+"ns": 0.4,
+"rot": 0
+},
+{
+"id": "m15",
+"ad": "Ceviz",
+"grup": "Parke",
+"sinif": [
+"zemin"
+],
+"d": "kat/m15_d.webp",
+"n": "kat/m15_n.webp",
+"w": 2.08,
+"h": 2.08,
+"r": 0.33,
+"ns": 0.4,
+"rot": 90
+},
+{
+"id": "m16",
+"ad": "Balıksırtı meşe",
+"grup": "Parke",
+"sinif": [
+"zemin"
+],
+"d": "kat/m16_d.webp",
+"n": "kat/m16_n.webp",
+"w": 1.6,
+"h": 1.6,
+"r": 0.34,
+"ns": 0.4,
+"rot": 0
+},
+{
+"id": "m17",
+"ad": "Balıksırtı koyu",
+"grup": "Parke",
+"sinif": [
+"zemin"
+],
+"d": "kat/m17_d.webp",
+"n": "kat/m17_n.webp",
+"w": 1.6,
+"h": 1.6,
+"r": 0.33,
+"ns": 0.4,
+"rot": 0
+},
+{
+"id": "m18",
+"ad": "Ceviz",
+"grup": "Kapak",
+"sinif": [
+"dolap"
+],
+"d": "kat/m18_d.webp",
+"n": "kat/m18_n.webp",
+"w": 1.2,
+"h": 1.2,
+"r": 0.4,
+"ns": 0.4,
+"rot": 90
+},
+{
+"id": "m19",
+"ad": "Açık meşe",
+"grup": "Kapak",
+"sinif": [
+"dolap"
+],
+"d": "kat/m19_d.webp",
+"n": "kat/m19_n.webp",
+"w": 1.83,
+"h": 1.83,
+"r": 0.42,
+"ns": 0.4,
+"rot": 0
+},
+{
+"id": "m20",
+"ad": "Beyaz mermer",
+"grup": "Tezgah",
+"sinif": [
+"tezgah",
+"dolap"
+],
+"d": "kat/m20_d.webp",
+"n": "kat/m20_n.webp",
+"w": 2.4,
+"h": 1.2,
+"r": 0.08,
+"ns": 0.7
+},
+{
+"id": "m21",
+"ad": "Calacatta altın",
+"grup": "Tezgah",
+"sinif": [
+"tezgah",
+"dolap"
+],
+"d": "kat/m21_d.webp",
+"n": "kat/m21_n.webp",
+"w": 2.4,
+"h": 1.2,
+"r": 0.08,
+"ns": 0.7
+},
+{
+"id": "m22",
+"ad": "Siyah mermer",
+"grup": "Tezgah",
+"sinif": [
+"tezgah",
+"dolap"
+],
+"d": "kat/m22_d.webp",
+"n": "kat/m22_n.webp",
+"w": 2.4,
+"h": 1.2,
+"r": 0.08,
+"ns": 0.7
+},
+{
+"id": "m23",
+"ad": "Bej traverten",
+"grup": "Tezgah",
+"sinif": [
+"tezgah",
+"dolap"
+],
+"d": "kat/m23_d.webp",
+"n": "kat/m23_n.webp",
+"w": 2.4,
+"h": 1.2,
+"r": 0.3,
+"ns": 0.7
+},
+{
+"id": "m24",
+"ad": "Gri kuvars",
+"grup": "Tezgah",
+"sinif": [
+"tezgah",
+"dolap"
+],
+"d": "kat/m24_d.webp",
+"n": "kat/m24_n.webp",
+"w": 2.4,
+"h": 1.2,
+"r": 0.22,
+"ns": 0.7
+},
+{
+"id": "m25",
+"ad": "Beyaz kuvars",
+"grup": "Tezgah",
+"sinif": [
+"tezgah",
+"dolap"
+],
+"d": "kat/m25_d.webp",
+"n": "kat/m25_n.webp",
+"w": 2.4,
+"h": 1.2,
+"r": 0.16,
+"ns": 0.7
+},
+{
+"id": "m26",
+"ad": "Masif meşe",
+"grup": "Tezgah",
+"sinif": [
+"tezgah",
+"dolap"
+],
+"d": "kat/m26_d.webp",
+"n": "kat/m26_n.webp",
+"w": 1.83,
+"h": 1.83,
+"r": 0.4,
+"ns": 0.4,
+"rot": 90
+},
+{
+"id": "ke6e0d4rou",
+"ad": "Kırık beyaz keten",
+"grup": "Keten",
+"sinif": [
+"kumas"
+],
+"d": "kat/k_rough_linen_d.webp",
+"n": "kat/k_rough_linen_n.webp",
+"w": 0.27,
+"h": 0.27,
+"r": 0.95,
+"ns": 0.8,
+"c": "#e6e0d4"
+},
+{
+"id": "kc9b99frou",
+"ad": "Bej keten",
+"grup": "Keten",
+"sinif": [
+"kumas"
+],
+"d": "kat/k_rough_linen_d.webp",
+"n": "kat/k_rough_linen_n.webp",
+"w": 0.27,
+"h": 0.27,
+"r": 0.95,
+"ns": 0.8,
+"c": "#c9b99f"
+},
+{
+"id": "kb9b8b4rou",
+"ad": "Açık gri keten",
+"grup": "Keten",
+"sinif": [
+"kumas"
+],
+"d": "kat/k_rough_linen_d.webp",
+"n": "kat/k_rough_linen_n.webp",
+"w": 0.27,
+"h": 0.27,
+"r": 0.95,
+"ns": 0.8,
+"c": "#b9b8b4"
+},
+{
+"id": "k5a5b5erou",
+"ad": "Koyu gri keten",
+"grup": "Keten",
+"sinif": [
+"kumas"
+],
+"d": "kat/k_rough_linen_d.webp",
+"n": "kat/k_rough_linen_n.webp",
+"w": 0.27,
+"h": 0.27,
+"r": 0.95,
+"ns": 0.8,
+"c": "#5a5b5e"
+},
+{
+"id": "k8b957crou",
+"ad": "Adaçayı keten",
+"grup": "Keten",
+"sinif": [
+"kumas"
+],
+"d": "kat/k_rough_linen_d.webp",
+"n": "kat/k_rough_linen_n.webp",
+"w": 0.27,
+"h": 0.27,
+"r": 0.95,
+"ns": 0.8,
+"c": "#8b957c"
+},
+{
+"id": "k2f3d55rou",
+"ad": "Lacivert keten",
+"grup": "Keten",
+"sinif": [
+"kumas"
+],
+"d": "kat/k_rough_linen_d.webp",
+"n": "kat/k_rough_linen_n.webp",
+"w": 0.27,
+"h": 0.27,
+"r": 0.95,
+"ns": 0.8,
+"c": "#2f3d55"
+},
+{
+"id": "kebe4d6cur",
+"ad": "Krem bukle",
+"grup": "Bukle",
+"sinif": [
+"kumas"
+],
+"d": "kat/k_curly_teddy_natural_d.webp",
+"n": "kat/k_curly_teddy_natural_n.webp",
+"w": 0.24,
+"h": 0.24,
+"r": 0.95,
+"ns": 0.8,
+"c": "#ebe4d6"
+},
+{
+"id": "kcdbfa8cur",
+"ad": "Kum bukle",
+"grup": "Bukle",
+"sinif": [
+"kumas"
+],
+"d": "kat/k_curly_teddy_natural_d.webp",
+"n": "kat/k_curly_teddy_natural_n.webp",
+"w": 0.24,
+"h": 0.24,
+"r": 0.95,
+"ns": 0.8,
+"c": "#cdbfa8"
+},
+{
+"id": "ka5a4a1cur",
+"ad": "Gri bukle",
+"grup": "Bukle",
+"sinif": [
+"kumas"
+],
+"d": "kat/k_curly_teddy_natural_d.webp",
+"n": "kat/k_curly_teddy_natural_n.webp",
+"w": 0.24,
+"h": 0.24,
+"r": 0.95,
+"ns": 0.8,
+"c": "#a5a4a1"
+},
+{
+"id": "k1f5b4bvel",
+"ad": "Zümrüt kadife",
+"grup": "Kadife",
+"sinif": [
+"kumas"
+],
+"d": "kat/k_velour_velvet_d.webp",
+"n": "kat/k_velour_velvet_n.webp",
+"w": 0.28,
+"h": 0.28,
+"r": 0.7,
+"ns": 0.8,
+"c": "#1f5b4b",
+"sh": 0.8
+},
+{
+"id": "k1f4c5cvel",
+"ad": "Petrol kadife",
+"grup": "Kadife",
+"sinif": [
+"kumas"
+],
+"d": "kat/k_velour_velvet_d.webp",
+"n": "kat/k_velour_velvet_n.webp",
+"w": 0.28,
+"h": 0.28,
+"r": 0.7,
+"ns": 0.8,
+"c": "#1f4c5c",
+"sh": 0.8
+},
+{
+"id": "kb98a35vel",
+"ad": "Hardal kadife",
+"grup": "Kadife",
+"sinif": [
+"kumas"
+],
+"d": "kat/k_velour_velvet_d.webp",
+"n": "kat/k_velour_velvet_n.webp",
+"w": 0.28,
+"h": 0.28,
+"r": 0.7,
+"ns": 0.8,
+"c": "#b98a35",
+"sh": 0.8
+},
+{
+"id": "kc79f94vel",
+"ad": "Pudra kadife",
+"grup": "Kadife",
+"sinif": [
+"kumas"
+],
+"d": "kat/k_velour_velvet_d.webp",
+"n": "kat/k_velour_velvet_n.webp",
+"w": 0.28,
+"h": 0.28,
+"r": 0.7,
+"ns": 0.8,
+"c": "#c79f94",
+"sh": 0.8
+},
+{
+"id": "k3a3b3fvel",
+"ad": "Antrasit kadife",
+"grup": "Kadife",
+"sinif": [
+"kumas"
+],
+"d": "kat/k_velour_velvet_d.webp",
+"n": "kat/k_velour_velvet_n.webp",
+"w": 0.28,
+"h": 0.28,
+"r": 0.7,
+"ns": 0.8,
+"c": "#3a3b3f",
+"sh": 0.8
+},
+{
+"id": "ka87343rib",
+"ad": "Karamel fitilli kadife",
+"grup": "Fitilli kadife",
+"sinif": [
+"kumas"
+],
+"d": "kat/k_ribbed_corduroy_d.webp",
+"n": "kat/k_ribbed_corduroy_n.webp",
+"w": 0.27,
+"h": 0.27,
+"r": 0.95,
+"ns": 0.8,
+"c": "#a87343",
+"sh": 0.8
+},
+{
+"id": "kddd2bfrib",
+"ad": "Krem fitilli kadife",
+"grup": "Fitilli kadife",
+"sinif": [
+"kumas"
+],
+"d": "kat/k_ribbed_corduroy_d.webp",
+"n": "kat/k_ribbed_corduroy_n.webp",
+"w": 0.27,
+"h": 0.27,
+"r": 0.95,
+"ns": 0.8,
+"c": "#ddd2bf",
+"sh": 0.8
+},
+{
+"id": "k9a5f36lea",
+"ad": "Taba deri",
+"grup": "Deri",
+"sinif": [
+"kumas"
+],
+"d": "kat/k_leather_white_d.webp",
+"n": "kat/k_leather_white_n.webp",
+"w": 0.3,
+"h": 0.3,
+"r": 0.42,
+"ns": 0.8,
+"c": "#9a5f36"
+},
+{
+"id": "k232324lea",
+"ad": "Siyah deri",
+"grup": "Deri",
+"sinif": [
+"kumas"
+],
+"d": "kat/k_leather_white_d.webp",
+"n": "kat/k_leather_white_n.webp",
+"w": 0.3,
+"h": 0.3,
+"r": 0.42,
+"ns": 0.8,
+"c": "#232324"
+},
+{
+"id": "kdccfbalea",
+"ad": "Krem deri deri",
+"grup": "Deri",
+"sinif": [
+"kumas"
+],
+"d": "kat/k_leather_white_d.webp",
+"n": "kat/k_leather_white_n.webp",
+"w": 0.3,
+"h": 0.3,
+"r": 0.42,
+"ns": 0.8,
+"c": "#dccfba"
+},
+{
+"id": "he8e0d2",
+"ad": "Krem",
+"grup": "Halı",
+"sinif": [
+"hali"
+],
+"d": "kat/k_hali_d.webp",
+"n": "kat/k_hali_n.webp",
+"w": 0.33,
+"h": 0.33,
+"r": 1.0,
+"ns": 1.0,
+"c": "#e8e0d2"
+},
+{
+"id": "hcbbda5",
+"ad": "Kum",
+"grup": "Halı",
+"sinif": [
+"hali"
+],
+"d": "kat/k_hali_d.webp",
+"n": "kat/k_hali_n.webp",
+"w": 0.33,
+"h": 0.33,
+"r": 1.0,
+"ns": 1.0,
+"c": "#cbbda5"
+},
+{
+"id": "ha9a8a5",
+"ad": "Gri",
+"grup": "Halı",
+"sinif": [
+"hali"
+],
+"d": "kat/k_hali_d.webp",
+"n": "kat/k_hali_n.webp",
+"w": 0.33,
+"h": 0.33,
+"r": 1.0,
+"ns": 1.0,
+"c": "#a9a8a5"
+},
+{
+"id": "h4b4c4f",
+"ad": "Antrasit",
+"grup": "Halı",
+"sinif": [
+"hali"
+],
+"d": "kat/k_hali_d.webp",
+"n": "kat/k_hali_n.webp",
+"w": 0.33,
+"h": 0.33,
+"r": 1.0,
+"ns": 1.0,
+"c": "#4b4c4f"
+},
+{
+"id": "ha8644b",
+"ad": "Kiremit",
+"grup": "Halı",
+"sinif": [
+"hali"
+],
+"d": "kat/k_hali_d.webp",
+"n": "kat/k_hali_n.webp",
+"w": 0.33,
+"h": 0.33,
+"r": 1.0,
+"ns": 1.0,
+"c": "#a8644b"
+},
+{
+"id": "h7d7f66",
+"ad": "Haki",
+"grup": "Halı",
+"sinif": [
+"hali"
+],
+"d": "kat/k_hali_d.webp",
+"n": "kat/k_hali_n.webp",
+"w": 0.33,
+"h": 0.33,
+"r": 1.0,
+"ns": 1.0,
+"c": "#7d7f66"
+},
+{
+"id": "a1d1d1e",
+"ad": "Mat siyah",
+"grup": "Metal",
+"sinif": [
+"ayak"
+],
+"c": "#1d1d1e",
+"r": 0.42,
+"m": 0.3
+},
+{
+"id": "ac9cbcd",
+"ad": "Krom",
+"grup": "Metal",
+"sinif": [
+"ayak"
+],
+"c": "#c9cbcd",
+"r": 0.16,
+"m": 1
+},
+{
+"id": "ab18a4d",
+"ad": "Pirinç",
+"grup": "Metal",
+"sinif": [
+"ayak"
+],
+"c": "#b18a4d",
+"r": 0.28,
+"m": 1
+},
+{
+"id": "aa8694a",
+"ad": "Bakır",
+"grup": "Metal",
+"sinif": [
+"ayak"
+],
+"c": "#a8694a",
+"r": 0.3,
+"m": 1
+},
+{
+"id": "refece4",
+"ad": "Kırık beyaz",
+"grup": "Boya",
+"sinif": [
+"duvar",
+"boya"
+],
+"c": "#efece4",
+"r": 0.6
+},
+{
+"id": "re8dcc6",
+"ad": "Sıcak krem",
+"grup": "Boya",
+"sinif": [
+"duvar",
+"boya"
+],
+"c": "#e8dcc6",
+"r": 0.6
+},
+{
+"id": "rd4d4d1",
+"ad": "Açık gri",
+"grup": "Boya",
+"sinif": [
+"duvar",
+"boya"
+],
+"c": "#d4d4d1",
+"r": 0.6
+},
+{
+"id": "rcdbda6",
+"ad": "Bej",
+"grup": "Boya",
+"sinif": [
+"duvar",
+"boya"
+],
+"c": "#cdbda6",
+"r": 0.6
+},
+{
+"id": "ra9b39b",
+"ad": "Adaçayı",
+"grup": "Boya",
+"sinif": [
+"duvar",
+"boya"
+],
+"c": "#a9b39b",
+"r": 0.6
+},
+{
+"id": "rdcc3b8",
+"ad": "Pudra",
+"grup": "Boya",
+"sinif": [
+"duvar",
+"boya"
+],
+"c": "#dcc3b8",
+"r": 0.6
+},
+{
+"id": "r2f5560",
+"ad": "Petrol",
+"grup": "Boya",
+"sinif": [
+"duvar",
+"boya"
+],
+"c": "#2f5560",
+"r": 0.6
+},
+{
+"id": "rb56f50",
+"ad": "Kiremit",
+"grup": "Boya",
+"sinif": [
+"duvar",
+"boya"
+],
+"c": "#b56f50",
+"r": 0.6
+},
+{
+"id": "r54565a",
+"ad": "Koyu gri",
+"grup": "Boya",
+"sinif": [
+"duvar",
+"boya"
+],
+"c": "#54565a",
+"r": 0.6
+},
+{
+"id": "refeeea",
+"ad": "Beyaz",
+"grup": "Mat kapak",
+"sinif": [
+"dolap"
+],
+"c": "#efeeea",
+"r": 0.5
+},
+{
+"id": "rcfc3b2",
+"ad": "Kaşmir",
+"grup": "Mat kapak",
+"sinif": [
+"dolap"
+],
+"c": "#cfc3b2",
+"r": 0.5
+},
+{
+"id": "r9d9083",
+"ad": "Vizon",
+"grup": "Mat kapak",
+"sinif": [
+"dolap"
+],
+"c": "#9d9083",
+"r": 0.5
+},
+{
+"id": "r8f9c86",
+"ad": "Adaçayı",
+"grup": "Mat kapak",
+"sinif": [
+"dolap"
+],
+"c": "#8f9c86",
+"r": 0.5
+},
+{
+"id": "r3b3d40",
+"ad": "Antrasit",
+"grup": "Mat kapak",
+"sinif": [
+"dolap"
+],
+"c": "#3b3d40",
+"r": 0.5
+},
+{
+"id": "r263850",
+"ad": "Lacivert",
+"grup": "Mat kapak",
+"sinif": [
+"dolap"
+],
+"c": "#263850",
+"r": 0.5
+},
+{
+"id": "rf3f3f1",
+"ad": "Parlak beyaz",
+"grup": "Parlak kapak",
+"sinif": [
+"dolap"
+],
+"c": "#f3f3f1",
+"r": 0.06,
+"cc": 0.8
+},
+{
+"id": "rebe2d0",
+"ad": "Parlak krem",
+"grup": "Parlak kapak",
+"sinif": [
+"dolap"
+],
+"c": "#ebe2d0",
+"r": 0.06,
+"cc": 0.8
+},
+{
+"id": "r343639",
+"ad": "Parlak antrasit",
+"grup": "Parlak kapak",
+"sinif": [
+"dolap"
+],
+"c": "#343639",
+"r": 0.06,
+"cc": 0.8
+}
+],
+"urun": [
+{
+"ao": 1,
+"id": "takim_mutfak1",
+"ad": "Mutfak: kaşmir, kulpsuz",
+"grup": "Hazır takım",
+"f": "urun/takim_mutfak1.glb",
+"olcu": [
+4.04,
+1.525,
+2.2
+],
+"parca": {
+"kapak": {
+"ad": "Alt kapak",
+"sinif": "dolap",
+"mal": "rcfc3b2"
+},
+"ustkapak": {
+"ad": "Üst kapak",
+"sinif": "dolap",
+"mal": "refeeea"
+},
+"tezgah": {
+"ad": "Tezgah",
+"sinif": "tezgah",
+"mal": "m20"
+},
+"ara": {
+"ad": "Tezgah arası",
+"sinif": "duvar",
+"mal": "m20"
+},
+"ayak": {
+"ad": "Kulp",
+"sinif": "ayak",
+"mal": "a1d1d1e"
+}
+},
+"not": "Ölçüler fotoğraflardan çıkarıldı. Sipariş vermeden önce dolapçı yerinde ölçsün.",
+"takim": {
+"gizle": [
+"^Mutfak_(Ust|Alt|Bati|Davlumbaz|Tezgah|Evye|Cekmeceli|Ocak|Dogalgaz|Duvar_Civisi)"
+],
+"yer": [
+3.58,
+0.6425,
+0.0
+]
+},
+"resim": "urun/takim_mutfak1.webp"
+},
+{
+"ao": 1,
+"id": "takim_mutfak2",
+"ad": "Mutfak: ahşap ve beyaz",
+"grup": "Hazır takım",
+"f": "urun/takim_mutfak2.glb",
+"olcu": [
+4.04,
+1.525,
+2.2
+],
+"parca": {
+"kapak": {
+"ad": "Alt kapak",
+"sinif": "dolap",
+"mal": "m19"
+},
+"ustkapak": {
+"ad": "Üst kapak",
+"sinif": "dolap",
+"mal": "refeeea"
+},
+"tezgah": {
+"ad": "Tezgah",
+"sinif": "tezgah",
+"mal": "m24"
+},
+"ara": {
+"ad": "Tezgah arası",
+"sinif": "duvar",
+"mal": "m07"
+},
+"ayak": {
+"ad": "Kulp",
+"sinif": "ayak",
+"mal": "a1d1d1e"
+}
+},
+"not": "Ölçüler fotoğraflardan çıkarıldı. Sipariş vermeden önce dolapçı yerinde ölçsün.",
+"takim": {
+"gizle": [
+"^Mutfak_(Ust|Alt|Bati|Davlumbaz|Tezgah|Evye|Cekmeceli|Ocak|Dogalgaz|Duvar_Civisi)"
+],
+"yer": [
+3.58,
+0.6425,
+0.0
+]
+},
+"resim": "urun/takim_mutfak2.webp"
+},
+{
+"ao": 1,
+"id": "takim_mutfak3",
+"ad": "Mutfak: çerçeveli, adaçayı",
+"grup": "Hazır takım",
+"f": "urun/takim_mutfak3.glb",
+"olcu": [
+4.04,
+1.525,
+2.3
+],
+"parca": {
+"kapak": {
+"ad": "Alt kapak",
+"sinif": "dolap",
+"mal": "r8f9c86"
+},
+"ustkapak": {
+"ad": "Üst kapak",
+"sinif": "dolap",
+"mal": "r8f9c86"
+},
+"tezgah": {
+"ad": "Tezgah",
+"sinif": "tezgah",
+"mal": "m26"
+},
+"ara": {
+"ad": "Tezgah arası",
+"sinif": "duvar",
+"mal": "m10"
+},
+"ayak": {
+"ad": "Kulp",
+"sinif": "ayak",
+"mal": "ab18a4d"
+}
+},
+"not": "Ölçüler fotoğraflardan çıkarıldı. Sipariş vermeden önce dolapçı yerinde ölçsün.",
+"takim": {
+"gizle": [
+"^Mutfak_(Ust|Alt|Bati|Davlumbaz|Tezgah|Evye|Cekmeceli|Ocak|Dogalgaz|Duvar_Civisi)"
+],
+"yer": [
+3.58,
+0.6425,
+0.0
+]
+},
+"resim": "urun/takim_mutfak3.webp"
+},
+{
+"ao": 1,
+"id": "takim_banyo1",
+"ad": "Banyo: siyah metal ve ahşap",
+"grup": "Hazır takım",
+"f": "urun/takim_banyo1.glb",
+"olcu": [
+2.42,
+2.014,
+2.06
+],
+"parca": {
+"kapak": {
+"ad": "Dolap",
+"sinif": "dolap",
+"mal": "m19"
+},
+"ayak": {
+"ad": "Metal rengi",
+"sinif": "ayak",
+"mal": "a1d1d1e"
+}
+},
+"not": "Ölçüler fotoğraflardan çıkarıldı. Sipariş vermeden önce dolapçı yerinde ölçsün.",
+"takim": {
+"gizle": [
+"^Banyo_(Klozet|Lavabo|Ayna|Kose_Raflari|Petek|Kor_Boru|Duvar_Askisi|Dus|Sabunluk|Yer_Suzgeci|Fayans_Delikleri)"
+],
+"yer": [
+0.59,
+8.237,
+0.0
+]
+},
+"resim": "urun/takim_banyo1.webp"
+},
+{
+"ao": 1,
+"g": [
+3.325,
+1.979
+],
+"id": "koltuk3",
+"ad": "Üçlü koltuk 230",
+"grup": "Oturma",
+"f": "urun/koltuk3.glb",
+"olcu": [
+2.325,
+0.979,
+0.886
+],
+"parca": {
+"kumas": {
+"ad": "Kumaş",
+"sinif": "kumas",
+"mal": "kb9b8b4rou"
+},
+"kumas2": {
+"ad": "Yastık",
+"sinif": "kumas",
+"mal": "ke6e0d4rou"
+},
+"ayak": {
+"ad": "Ayak / kulp",
+"sinif": "ayak",
+"mal": "a1d1d1e"
+}
+},
+"resim": "urun/koltuk3.webp"
+},
+{
+"ao": 1,
+"g": [
+2.777,
+1.978
+],
+"id": "koltuk2",
+"ad": "İkili koltuk 175",
+"grup": "Oturma",
+"f": "urun/koltuk2.glb",
+"olcu": [
+1.777,
+0.978,
+0.886
+],
+"parca": {
+"kumas": {
+"ad": "Kumaş",
+"sinif": "kumas",
+"mal": "kb9b8b4rou"
+},
+"kumas2": {
+"ad": "Yastık",
+"sinif": "kumas",
+"mal": "ke6e0d4rou"
+},
+"ayak": {
+"ad": "Ayak / kulp",
+"sinif": "ayak",
+"mal": "a1d1d1e"
+}
+},
+"resim": "urun/koltuk2.webp"
+},
+{
+"ao": 1,
+"g": [
+3.925,
+2.679
+],
+"id": "kose_sag",
+"ad": "Köşe koltuk 290×165",
+"grup": "Oturma",
+"f": "urun/kose_sag.glb",
+"olcu": [
+2.925,
+1.679,
+0.886
+],
+"parca": {
+"kumas": {
+"ad": "Kumaş",
+"sinif": "kumas",
+"mal": "kebe4d6cur"
+},
+"kumas2": {
+"ad": "Yastık",
+"sinif": "kumas",
+"mal": "kcdbfa8cur"
+},
+"ayak": {
+"ad": "Ayak / kulp",
+"sinif": "ayak",
+"mal": "a1d1d1e"
+}
+},
+"resim": "urun/kose_sag.webp"
+},
+{
+"ao": 1,
+"g": [
+1.796,
+1.863
+],
+"id": "berjer",
+"ad": "Berjer",
+"grup": "Oturma",
+"f": "urun/berjer.glb",
+"olcu": [
+0.796,
+0.863,
+0.824
+],
+"parca": {
+"kumas": {
+"ad": "Kumaş",
+"sinif": "kumas",
+"mal": "k1f5b4bvel"
+},
+"kumas2": {
+"ad": "Yastık",
+"sinif": "kumas",
+"mal": "ke6e0d4rou"
+},
+"ahsap": {
+"ad": "Ahşap",
+"sinif": "dolap",
+"mal": "m19"
+}
+},
+"resim": "urun/berjer.webp"
+},
+{
+"ao": 1,
+"g": [
+1.52,
+1.52
+],
+"id": "puf",
+"ad": "Puf",
+"grup": "Oturma",
+"f": "urun/puf.glb",
+"olcu": [
+0.52,
+0.52,
+0.402
+],
+"parca": {
+"kumas": {
+"ad": "Kumaş",
+"sinif": "kumas",
+"mal": "kcdbfa8cur"
+}
+},
+"resim": "urun/puf.webp"
+},
+{
+"ao": 1,
+"g": [
+1.469,
+1.533
+],
+"id": "sandalye",
+"ad": "Yemek sandalyesi",
+"grup": "Oturma",
+"f": "urun/sandalye.glb",
+"olcu": [
+0.469,
+0.533,
+0.876
+],
+"parca": {
+"kumas": {
+"ad": "Kumaş",
+"sinif": "kumas",
+"mal": "kc9b99frou"
+},
+"ayak": {
+"ad": "Ayak / kulp",
+"sinif": "ayak",
+"mal": "a1d1d1e"
+}
+},
+"resim": "urun/sandalye.webp"
+},
+{
+"ao": 1,
+"g": [
+2.6,
+1.9
+],
+"id": "masa160",
+"ad": "Yemek masası 160×90",
+"grup": "Masa ve sehpa",
+"f": "urun/masa160.glb",
+"olcu": [
+1.6,
+0.9,
+0.752
+],
+"parca": {
+"ahsap": {
+"ad": "Ahşap",
+"sinif": "dolap",
+"mal": "m19"
+},
+"ayak": {
+"ad": "Ayak / kulp",
+"sinif": "ayak",
+"mal": "a1d1d1e"
+}
+},
+"resim": "urun/masa160.webp"
+},
+{
+"ao": 1,
+"g": [
+2.2,
+1.75
+],
+"id": "masa120",
+"ad": "Mutfak masası 120×75",
+"grup": "Masa ve sehpa",
+"f": "urun/masa120.glb",
+"olcu": [
+1.2,
+0.75,
+0.752
+],
+"parca": {
+"ahsap": {
+"ad": "Ahşap",
+"sinif": "dolap",
+"mal": "m19"
+},
+"ayak": {
+"ad": "Ayak / kulp",
+"sinif": "ayak",
+"mal": "a1d1d1e"
+}
+},
+"resim": "urun/masa120.webp"
+},
+{
+"ao": 1,
+"g": [
+2.1,
+1.6
+],
+"id": "sehpa110",
+"ad": "Orta sehpa 110×60",
+"grup": "Masa ve sehpa",
+"f": "urun/sehpa110.glb",
+"olcu": [
+1.1,
+0.6,
+0.385
+],
+"parca": {
+"tezgah": {
+"ad": "Üst tabla",
+"sinif": "tezgah",
+"mal": "m21"
+},
+"ahsap": {
+"ad": "Ahşap",
+"sinif": "dolap",
+"mal": "m19"
+},
+"ayak": {
+"ad": "Ayak / kulp",
+"sinif": "ayak",
+"mal": "a1d1d1e"
+}
+},
+"resim": "urun/sehpa110.webp"
+},
+{
+"ao": 1,
+"g": [
+2.8,
+1.413
+],
+"id": "tvunite",
+"ad": "TV ünitesi 180",
+"grup": "Salon dolapları",
+"f": "urun/tvunite.glb",
+"olcu": [
+1.8,
+0.413,
+0.5
+],
+"parca": {
+"kapak": {
+"ad": "Kapak",
+"sinif": "dolap",
+"mal": "m19"
+},
+"ayak": {
+"ad": "Ayak / kulp",
+"sinif": "ayak",
+"mal": "a1d1d1e"
+}
+},
+"resim": "urun/tvunite.webp"
+},
+{
+"ao": 1,
+"g": [
+2.23,
+1.049
+],
+"id": "tv55",
+"ad": "Televizyon 55 inç",
+"grup": "Salon dolapları",
+"f": "urun/tv55.glb",
+"olcu": [
+1.23,
+0.049,
+0.71
+],
+"yuk": 1.0,
+"resim": "urun/tv55.webp"
+},
+{
+"ao": 1,
+"g": [
+2.45,
+1.049
+],
+"id": "tv65",
+"ad": "Televizyon 65 inç",
+"grup": "Salon dolapları",
+"f": "urun/tv65.glb",
+"olcu": [
+1.45,
+0.049,
+0.83
+],
+"yuk": 0.95,
+"resim": "urun/tv65.webp"
+},
+{
+"ao": 1,
+"g": [
+1.8,
+1.3
+],
+"id": "kitaplik",
+"ad": "Kitaplık 80×190",
+"grup": "Salon dolapları",
+"f": "urun/kitaplik.glb",
+"olcu": [
+0.8,
+0.3,
+1.9
+],
+"parca": {
+"kapak": {
+"ad": "Kapak",
+"sinif": "dolap",
+"mal": "m19"
+}
+},
+"resim": "urun/kitaplik.webp"
+},
+{
+"ao": 1,
+"g": [
+2.76,
+3.179
+],
+"id": "yatak160",
+"ad": "Çift kişilik yatak 160×200",
+"grup": "Yatak odası",
+"f": "urun/yatak160.glb",
+"olcu": [
+1.76,
+2.179,
+1.121
+],
+"parca": {
+"kumas": {
+"ad": "Kumaş",
+"sinif": "kumas",
+"mal": "kc9b99frou"
+},
+"kumas2": {
+"ad": "Yastık",
+"sinif": "kumas",
+"mal": "kb9b8b4rou"
+}
+},
+"resim": "urun/yatak160.webp"
+},
+{
+"ao": 1,
+"g": [
+2.96,
+3.179
+],
+"id": "yatak180",
+"ad": "Çift kişilik yatak 180×200",
+"grup": "Yatak odası",
+"f": "urun/yatak180.glb",
+"olcu": [
+1.96,
+2.179,
+1.121
+],
+"parca": {
+"kumas": {
+"ad": "Kumaş",
+"sinif": "kumas",
+"mal": "k5a5b5erou"
+},
+"kumas2": {
+"ad": "Yastık",
+"sinif": "kumas",
+"mal": "ke6e0d4rou"
+}
+},
+"resim": "urun/yatak180.webp"
+},
+{
+"ao": 1,
+"g": [
+2.059,
+3.184
+],
+"id": "yatak90",
+"ad": "Tek kişilik yatak 90×200",
+"grup": "Yatak odası",
+"f": "urun/yatak90.glb",
+"olcu": [
+1.059,
+2.184,
+1.121
+],
+"parca": {
+"kumas": {
+"ad": "Kumaş",
+"sinif": "kumas",
+"mal": "k8b957crou"
+},
+"kumas2": {
+"ad": "Yastık",
+"sinif": "kumas",
+"mal": "ke6e0d4rou"
+}
+},
+"resim": "urun/yatak90.webp"
+},
+{
+"ao": 1,
+"g": [
+1.47,
+1.406
+],
+"id": "komodin",
+"ad": "Komodin 47",
+"grup": "Yatak odası",
+"f": "urun/komodin.glb",
+"olcu": [
+0.47,
+0.406,
+0.5
+],
+"parca": {
+"kapak": {
+"ad": "Kapak",
+"sinif": "dolap",
+"mal": "m19"
+},
+"ayak": {
+"ad": "Ayak / kulp",
+"sinif": "ayak",
+"mal": "a1d1d1e"
+}
+},
+"resim": "urun/komodin.webp"
+},
+{
+"ao": 1,
+"g": [
+2.2,
+1.472
+],
+"id": "sifonyer",
+"ad": "Şifonyer 120",
+"grup": "Yatak odası",
+"f": "urun/sifonyer.glb",
+"olcu": [
+1.2,
+0.472,
+0.82
+],
+"parca": {
+"kapak": {
+"ad": "Kapak",
+"sinif": "dolap",
+"mal": "m19"
+},
+"ayak": {
+"ad": "Ayak / kulp",
+"sinif": "ayak",
+"mal": "a1d1d1e"
+}
+},
+"resim": "urun/sifonyer.webp"
+},
+{
+"ao": 1,
+"g": [
+2.536,
+1.612
+],
+"id": "dolap150",
+"ad": "Gardırop 3 kapaklı 150",
+"grup": "Yatak odası",
+"f": "urun/dolap150.glb",
+"olcu": [
+1.536,
+0.612,
+2.218
+],
+"parca": {
+"kapak": {
+"ad": "Kapak",
+"sinif": "dolap",
+"mal": "rcfc3b2"
+},
+"ayak": {
+"ad": "Ayak / kulp",
+"sinif": "ayak",
+"mal": "a1d1d1e"
+}
+},
+"resim": "urun/dolap150.webp"
+},
+{
+"ao": 1,
+"g": [
+3.036,
+1.612
+],
+"id": "dolap200",
+"ad": "Gardırop 4 kapaklı 200, çerçeveli",
+"grup": "Yatak odası",
+"f": "urun/dolap200.glb",
+"olcu": [
+2.036,
+0.612,
+2.318
+],
+"parca": {
+"kapak": {
+"ad": "Kapak",
+"sinif": "dolap",
+"mal": "refeeea"
+},
+"ayak": {
+"ad": "Ayak / kulp",
+"sinif": "ayak",
+"mal": "a1d1d1e"
+}
+},
+"resim": "urun/dolap200.webp"
+},
+{
+"ao": 1,
+"g": [
+3.436,
+1.645
+],
+"id": "surgulu240",
+"ad": "Sürgülü gardırop 240, aynalı",
+"grup": "Yatak odası",
+"f": "urun/surgulu240.glb",
+"olcu": [
+2.436,
+0.645,
+2.318
+],
+"parca": {
+"kapak": {
+"ad": "Kapak",
+"sinif": "dolap",
+"mal": "m19"
+},
+"ayak": {
+"ad": "Ayak / kulp",
+"sinif": "ayak",
+"mal": "a1d1d1e"
+}
+},
+"resim": "urun/surgulu240.webp"
+},
+{
+"ao": 1,
+"id": "hali230",
+"ad": "Halı 160×230",
+"grup": "Halı ve perde",
+"f": "urun/hali230.glb",
+"olcu": [
+2.302,
+1.603,
+0.021
+],
+"parca": {
+"hali": {
+"ad": "Halı",
+"sinif": "hali",
+"mal": "he8e0d2"
+}
+},
+"resim": "urun/hali230.webp"
+},
+{
+"ao": 1,
+"id": "hali300",
+"ad": "Halı 200×300",
+"grup": "Halı ve perde",
+"f": "urun/hali300.glb",
+"olcu": [
+3.005,
+2.002,
+0.021
+],
+"parca": {
+"hali": {
+"ad": "Halı",
+"sinif": "hali",
+"mal": "hcbbda5"
+}
+},
+"resim": "urun/hali300.webp"
+},
+{
+"ao": 1,
+"id": "perde240",
+"ad": "Perde ve tül 240",
+"grup": "Halı ve perde",
+"f": "urun/perde240.glb",
+"olcu": [
+2.5,
+0.14,
+2.498
+],
+"parca": {
+"perde": {
+"ad": "Fon perde",
+"sinif": "kumas",
+"mal": "kc9b99frou"
+}
+},
+"resim": "urun/perde240.webp"
+},
+{
+"ao": 1,
+"id": "perde170",
+"ad": "Perde ve tül 170",
+"grup": "Halı ve perde",
+"f": "urun/perde170.glb",
+"olcu": [
+1.8,
+0.14,
+2.498
+],
+"parca": {
+"perde": {
+"ad": "Fon perde",
+"sinif": "kumas",
+"mal": "kb9b8b4rou"
+}
+},
+"resim": "urun/perde170.webp"
+},
+{
+"ao": 1,
+"g": [
+1.38,
+1.38
+],
+"id": "lambader",
+"ad": "Ayaklı lamba",
+"grup": "Aydınlatma",
+"f": "urun/lambader.glb",
+"olcu": [
+0.38,
+0.38,
+1.62
+],
+"parca": {
+"kumas2": {
+"ad": "Şapka",
+"sinif": "kumas",
+"mal": "ke6e0d4rou"
+},
+"ayak": {
+"ad": "Ayak / kulp",
+"sinif": "ayak",
+"mal": "a1d1d1e"
+}
+},
+"resim": "urun/lambader.webp"
+},
+{
+"ao": 1,
+"id": "sarkit",
+"ad": "Sarkıt lamba",
+"grup": "Aydınlatma",
+"f": "urun/sarkit.glb",
+"olcu": [
+0.44,
+0.44,
+1.2
+],
+"parca": {
+"ayak": {
+"ad": "Ayak / kulp",
+"sinif": "ayak",
+"mal": "a1d1d1e"
+}
+},
+"tavan": 1,
+"resim": "urun/sarkit.webp"
+},
+{
+"ao": 1,
+"g": [
+1.6,
+1.647
+],
+"id": "alt60",
+"ad": "Alt dolap 60",
+"grup": "Mutfak dolabı",
+"f": "urun/alt60.glb",
+"olcu": [
+0.6,
+0.647,
+0.91
+],
+"parca": {
+"kapak": {
+"ad": "Kapak",
+"sinif": "dolap",
+"mal": "rcfc3b2"
+},
+"tezgah": {
+"ad": "Tezgah",
+"sinif": "tezgah",
+"mal": "m20"
+},
+"ayak": {
+"ad": "Ayak / kulp",
+"sinif": "ayak",
+"mal": "a1d1d1e"
+}
+},
+"resim": "urun/alt60.webp"
+},
+{
+"ao": 1,
+"g": [
+1.8,
+1.647
+],
+"id": "alt80",
+"ad": "Alt dolap 80, çift kapak",
+"grup": "Mutfak dolabı",
+"f": "urun/alt80.glb",
+"olcu": [
+0.8,
+0.647,
+0.91
+],
+"parca": {
+"kapak": {
+"ad": "Kapak",
+"sinif": "dolap",
+"mal": "rcfc3b2"
+},
+"tezgah": {
+"ad": "Tezgah",
+"sinif": "tezgah",
+"mal": "m20"
+},
+"ayak": {
+"ad": "Ayak / kulp",
+"sinif": "ayak",
+"mal": "a1d1d1e"
+}
+},
+"resim": "urun/alt80.webp"
+},
+{
+"ao": 1,
+"g": [
+1.6,
+1.647
+],
+"id": "cek60",
+"ad": "Çekmeceli dolap 60",
+"grup": "Mutfak dolabı",
+"f": "urun/cek60.glb",
+"olcu": [
+0.6,
+0.647,
+0.91
+],
+"parca": {
+"kapak": {
+"ad": "Kapak",
+"sinif": "dolap",
+"mal": "rcfc3b2"
+},
+"tezgah": {
+"ad": "Tezgah",
+"sinif": "tezgah",
+"mal": "m20"
+},
+"ayak": {
+"ad": "Ayak / kulp",
+"sinif": "ayak",
+"mal": "a1d1d1e"
+}
+},
+"resim": "urun/cek60.webp"
+},
+{
+"ao": 1,
+"g": [
+1.9,
+1.647
+],
+"id": "cek90",
+"ad": "Çekmeceli dolap 90",
+"grup": "Mutfak dolabı",
+"f": "urun/cek90.glb",
+"olcu": [
+0.9,
+0.647,
+0.91
+],
+"parca": {
+"kapak": {
+"ad": "Kapak",
+"sinif": "dolap",
+"mal": "rcfc3b2"
+},
+"tezgah": {
+"ad": "Tezgah",
+"sinif": "tezgah",
+"mal": "m20"
+},
+"ayak": {
+"ad": "Ayak / kulp",
+"sinif": "ayak",
+"mal": "a1d1d1e"
+}
+},
+"resim": "urun/cek90.webp"
+},
+{
+"ao": 1,
+"g": [
+1.8,
+1.647
+],
+"id": "evye80",
+"ad": "Evyeli dolap 80",
+"grup": "Mutfak dolabı",
+"f": "urun/evye80.glb",
+"olcu": [
+0.8,
+0.647,
+1.261
+],
+"parca": {
+"kapak": {
+"ad": "Kapak",
+"sinif": "dolap",
+"mal": "rcfc3b2"
+},
+"tezgah": {
+"ad": "Tezgah",
+"sinif": "tezgah",
+"mal": "m20"
+},
+"ayak": {
+"ad": "Ayak / kulp",
+"sinif": "ayak",
+"mal": "a1d1d1e"
+}
+},
+"resim": "urun/evye80.webp"
+},
+{
+"ao": 1,
+"g": [
+1.6,
+1.663
+],
+"id": "ocak60",
+"ad": "Ankastre ocak ve fırın 60",
+"grup": "Mutfak dolabı",
+"f": "urun/ocak60.glb",
+"olcu": [
+0.6,
+0.663,
+0.917
+],
+"parca": {
+"kapak": {
+"ad": "Kapak",
+"sinif": "dolap",
+"mal": "rcfc3b2"
+},
+"tezgah": {
+"ad": "Tezgah",
+"sinif": "tezgah",
+"mal": "m20"
+}
+},
+"resim": "urun/ocak60.webp"
+},
+{
+"ao": 1,
+"id": "ust60",
+"ad": "Üst dolap 60",
+"grup": "Mutfak dolabı",
+"f": "urun/ust60.glb",
+"olcu": [
+0.6,
+0.359,
+0.724
+],
+"parca": {
+"ustkapak": {
+"ad": "Kapak",
+"sinif": "dolap",
+"mal": "refeeea"
+}
+},
+"yuk": 1.45,
+"resim": "urun/ust60.webp"
+},
+{
+"ao": 1,
+"id": "ust80",
+"ad": "Üst dolap 80",
+"grup": "Mutfak dolabı",
+"f": "urun/ust80.glb",
+"olcu": [
+0.8,
+0.359,
+0.724
+],
+"parca": {
+"ustkapak": {
+"ad": "Kapak",
+"sinif": "dolap",
+"mal": "refeeea"
+}
+},
+"yuk": 1.45,
+"resim": "urun/ust80.webp"
+},
+{
+"ao": 1,
+"g": [
+1.6,
+1.632
+],
+"id": "kiler60",
+"ad": "Boy dolap 60",
+"grup": "Mutfak dolabı",
+"f": "urun/kiler60.glb",
+"olcu": [
+0.6,
+0.632,
+2.2
+],
+"parca": {
+"kapak": {
+"ad": "Kapak",
+"sinif": "dolap",
+"mal": "rcfc3b2"
+},
+"ayak": {
+"ad": "Ayak / kulp",
+"sinif": "ayak",
+"mal": "a1d1d1e"
+}
+},
+"resim": "urun/kiler60.webp"
+},
+{
+"ao": 1,
+"g": [
+1.6,
+1.648
+],
+"id": "firinkule",
+"ad": "Boy dolap, fırın ve mikrodalga",
+"grup": "Mutfak dolabı",
+"f": "urun/firinkule.glb",
+"olcu": [
+0.6,
+0.648,
+2.2
+],
+"parca": {
+"kapak": {
+"ad": "Kapak",
+"sinif": "dolap",
+"mal": "rcfc3b2"
+},
+"ayak": {
+"ad": "Ayak / kulp",
+"sinif": "ayak",
+"mal": "a1d1d1e"
+}
+},
+"resim": "urun/firinkule.webp"
+},
+{
+"ao": 1,
+"g": [
+2.84,
+1.902
+],
+"id": "ada180",
+"ad": "Mutfak adası 180×90",
+"grup": "Mutfak dolabı",
+"f": "urun/ada180.glb",
+"olcu": [
+1.84,
+0.902,
+0.91
+],
+"parca": {
+"kapak": {
+"ad": "Kapak",
+"sinif": "dolap",
+"mal": "m19"
+},
+"tezgah": {
+"ad": "Tezgah",
+"sinif": "tezgah",
+"mal": "m20"
+},
+"ayak": {
+"ad": "Ayak / kulp",
+"sinif": "ayak",
+"mal": "a1d1d1e"
+}
+},
+"resim": "urun/ada180.webp"
+},
+{
+"ao": 1,
+"id": "davlumbaz",
+"ad": "Davlumbaz 60",
+"grup": "Beyaz eşya",
+"f": "urun/davlumbaz.glb",
+"olcu": [
+0.6,
+0.502,
+0.752
+],
+"yuk": 1.6,
+"resim": "urun/davlumbaz.webp"
+},
+{
+"ao": 1,
+"g": [
+1.7,
+1.709
+],
+"id": "buz70",
+"ad": "Buzdolabı 70, inoks",
+"grup": "Beyaz eşya",
+"f": "urun/buz70.glb",
+"olcu": [
+0.7,
+0.709,
+1.86
+],
+"resim": "urun/buz70.webp"
+},
+{
+"ao": 1,
+"g": [
+1.6,
+1.699
+],
+"id": "buz60",
+"ad": "Buzdolabı 60, beyaz",
+"grup": "Beyaz eşya",
+"f": "urun/buz60.glb",
+"olcu": [
+0.6,
+0.699,
+1.86
+],
+"resim": "urun/buz60.webp"
+},
+{
+"ao": 1,
+"g": [
+1.91,
+1.72
+],
+"id": "buz90",
+"ad": "Gardırop tipi buzdolabı 91",
+"grup": "Beyaz eşya",
+"f": "urun/buz90.glb",
+"olcu": [
+0.91,
+0.72,
+1.85
+],
+"resim": "urun/buz90.webp"
+},
+{
+"ao": 1,
+"g": [
+1.6,
+1.602
+],
+"id": "camasir",
+"ad": "Çamaşır makinesi 60",
+"grup": "Beyaz eşya",
+"f": "urun/camasir.glb",
+"olcu": [
+0.6,
+0.602,
+0.838
+],
+"resim": "urun/camasir.webp"
+},
+{
+"ao": 1,
+"g": [
+1.81,
+1.465
+],
+"id": "lavabo80",
+"ad": "Banyo dolabı ve lavabo 80",
+"grup": "Banyo",
+"f": "urun/lavabo80.glb",
+"olcu": [
+0.81,
+0.465,
+0.591
+],
+"parca": {
+"kapak": {
+"ad": "Kapak",
+"sinif": "dolap",
+"mal": "m19"
+},
+"ayak": {
+"ad": "Batarya",
+"sinif": "ayak",
+"mal": "ac9cbcd"
+}
+},
+"yuk": 0.42,
+"resim": "urun/lavabo80.webp"
+},
+{
+"ao": 1,
+"g": [
+1.61,
+1.425
+],
+"id": "lavabo60",
+"ad": "Banyo dolabı ve lavabo 60",
+"grup": "Banyo",
+"f": "urun/lavabo60.glb",
+"olcu": [
+0.61,
+0.425,
+0.591
+],
+"parca": {
+"kapak": {
+"ad": "Kapak",
+"sinif": "dolap",
+"mal": "rcfc3b2"
+},
+"ayak": {
+"ad": "Batarya",
+"sinif": "ayak",
+"mal": "ac9cbcd"
+}
+},
+"yuk": 0.42,
+"resim": "urun/lavabo60.webp"
+},
+{
+"ao": 1,
+"id": "ayna80",
+"ad": "Işıklı ayna 80×90",
+"grup": "Banyo",
+"f": "urun/ayna80.glb",
+"olcu": [
+0.8,
+0.026,
+0.9
+],
+"yuk": 1.05,
+"resim": "urun/ayna80.webp"
+},
+{
+"ao": 1,
+"g": [
+1.365,
+1.54
+],
+"id": "klozet",
+"ad": "Asma klozet",
+"grup": "Banyo",
+"f": "urun/klozet.glb",
+"olcu": [
+0.365,
+0.54,
+1.02
+],
+"yuk": 0.06,
+"resim": "urun/klozet.webp"
+},
+{
+"ao": 1,
+"g": [
+1.903,
+1.904
+],
+"id": "dus90",
+"ad": "Duşakabin 90×90",
+"grup": "Banyo",
+"f": "urun/dus90.glb",
+"olcu": [
+0.903,
+0.904,
+2.06
+],
+"parca": {
+"ayak": {
+"ad": "Metal rengi",
+"sinif": "ayak",
+"mal": "a1d1d1e"
+}
+},
+"resim": "urun/dus90.webp"
+},
+{
+"ao": 1,
+"g": [
+2.203,
+1.804
+],
+"id": "dus120",
+"ad": "Duşakabin 120×80",
+"grup": "Banyo",
+"f": "urun/dus120.glb",
+"olcu": [
+1.203,
+0.804,
+2.06
+],
+"parca": {
+"ayak": {
+"ad": "Metal rengi",
+"sinif": "ayak",
+"mal": "ac9cbcd"
+}
+},
+"resim": "urun/dus120.webp"
+},
+{
+"ao": 1,
+"g": [
+2.7,
+1.75
+],
+"id": "kuvet170",
+"ad": "Küvet 170×75",
+"grup": "Banyo",
+"f": "urun/kuvet170.glb",
+"olcu": [
+1.7,
+0.75,
+0.713
+],
+"parca": {
+"ayak": {
+"ad": "Batarya",
+"sinif": "ayak",
+"mal": "ac9cbcd"
+}
+},
+"resim": "urun/kuvet170.webp"
+},
+{
+"ao": 1,
+"id": "havlupan",
+"ad": "Havlupan 50×120",
+"grup": "Banyo",
+"f": "urun/havlupan.glb",
+"olcu": [
+0.528,
+0.064,
+1.2
+],
+"parca": {
+"ayak": {
+"ad": "Renk",
+"sinif": "ayak",
+"mal": "a1d1d1e"
+}
+},
+"yuk": 0.75,
+"resim": "urun/havlupan.webp"
+},
+{
+"g": [
+1.976,
+1.976
+],
+"id": "yuvarlak_sehpa",
+"ad": "Yuvarlak mermer sehpa",
+"grup": "Masa ve sehpa",
+"f": "urun/yuvarlak_sehpa.glb",
+"olcu": [
+0.976,
+0.976,
+0.368
+],
+"ham": 1,
+"resim": "urun/yuvarlak_sehpa.webp"
+},
+{
+"g": [
+1.807,
+1.952
+],
+"id": "lounge",
+"ad": "Deri dinlenme koltuğu",
+"grup": "Oturma",
+"f": "urun/lounge.glb",
+"olcu": [
+0.807,
+0.952,
+0.935
+],
+"ham": 1,
+"resim": "urun/lounge.webp"
+},
+{
+"g": [
+2.83,
+1.39
+],
+"id": "konsol",
+"ad": "Ceviz konsol",
+"grup": "Salon dolapları",
+"f": "urun/konsol.glb",
+"olcu": [
+1.83,
+0.39,
+0.51
+],
+"ham": 1,
+"resim": "urun/konsol.webp"
+},
+{
+"g": [
+1.682,
+1.645
+],
+"id": "bitki_buyuk",
+"ad": "Büyük saksı bitkisi",
+"grup": "Süs",
+"f": "urun/bitki_buyuk.glb",
+"olcu": [
+0.682,
+0.645,
+1.55
+],
+"ham": 1,
+"resim": "urun/bitki_buyuk.webp"
+},
+{
+"g": [
+1.168,
+1.185
+],
+"id": "bitki",
+"ad": "Küçük saksı bitkisi",
+"grup": "Süs",
+"f": "urun/bitki.glb",
+"olcu": [
+0.168,
+0.185,
+0.267
+],
+"ham": 1,
+"resim": "urun/bitki.webp"
+},
+{
+"g": [
+1.587,
+1.634
+],
+"id": "bitki2",
+"ad": "Saksı bitkisi",
+"grup": "Süs",
+"f": "urun/bitki2.glb",
+"olcu": [
+0.587,
+0.634,
+1.35
+],
+"ham": 1,
+"resim": "urun/bitki2.webp"
+},
+{
+"g": [
+1.112,
+1.112
+],
+"id": "vazo",
+"ad": "Seramik vazo",
+"grup": "Süs",
+"f": "urun/vazo.glb",
+"olcu": [
+0.112,
+0.112,
+0.414
+],
+"ham": 1,
+"resim": "urun/vazo.webp"
+},
+{
+"id": "tablo",
+"ad": "Tablo 60×84",
+"grup": "Süs",
+"f": "urun/tablo.glb",
+"olcu": [
+0.594,
+0.016,
+0.841
+],
+"ham": 1,
+"yuk": 1.1,
+"resim": "urun/tablo.webp"
+}
+],
+"sabit": {
+"govde": {
+"c": "#eceae5",
+"r": 0.5
+},
+"ayak": {
+"c": "#1d1d1e",
+"r": 0.4,
+"m": 0.3
+},
+"ahsap": {
+"c": "#b88f5c",
+"r": 0.4
+},
+"kumas2": {
+"c": "#e6e0d4",
+"r": 0.95
+},
+"metal": {
+"c": "#c9cbcd",
+"r": 0.16,
+"m": 1
+},
+"siyahmetal": {
+"c": "#1d1d1e",
+"r": 0.42,
+"m": 0.3
+},
+"celik": {
+"c": "#b4b6b8",
+"r": 0.33,
+"m": 1
+},
+"siyah": {
+"c": "#0b0b0c",
+"r": 0.07,
+"cc": 1
+},
+"plastik": {
+"c": "#e9e9e7",
+"r": 0.35
+},
+"cam": {
+"c": "#ffffff",
+"r": 0.02,
+"glass": 1
+},
+"ayna": {
+"c": "#e4e7e8",
+"r": 0.015,
+"m": 1
+},
+"seramik": {
+"c": "#f3f3f0",
+"r": 0.06,
+"cc": 1
+},
+"beyaz": {
+"c": "#eceae5",
+"r": 0.85
+},
+"ekran": {
+"c": "#060607",
+"r": 0.1,
+"cc": 1
+},
+"isik": {
+"c": "#ffe2b8",
+"r": 0.5,
+"e": 1
+},
+"tul": {
+"c": "#f6f4ef",
+"r": 0.9,
+"tul": 1
+}
+}
+}

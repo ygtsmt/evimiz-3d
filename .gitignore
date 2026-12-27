@@ -1,0 +1,25 @@
+.venv/
+.DS_Store
+__pycache__/
+node_modules/
+.env*
+*.blend1
+# bu bilgisayara ozel: ortak listenin adresi
+gezinti/yerel.js
+yayin/ad.txt
+yayin/.vercel/
+# uretilenler (scripts/yayinla.py)
+yayin/public/
+yayin/py/scripts/link.py
+yayin/py/gezinti/
+# evin gercek fotograflari ve fotograf analizleri: repo herkese acik
+data/analiz/*
+!data/analiz/plan_walk.json
+# cok buyuk ara dosyalar (yeniden uretilir)
+data/isik_ham/
+data/urun_ham/
+data/urun_kayit/*.npy
+renders/
+yedek/
+test/cikti/*
+!test/cikti/.gitkeep

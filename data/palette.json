@@ -1,0 +1,336 @@
+{
+ "wall_paint": {
+  "color": "#e9e8e6",
+  "rough": 0.62,
+  "bump": 0.0003,
+  "bump_scale": 140,
+  "var": 0.012
+ },
+ "ceiling_paint": {
+  "color": "#ecebe9",
+  "rough": 0.75,
+  "bump": 0.0004,
+  "bump_scale": 110,
+  "var": 0.012
+ },
+ "gypsum": {
+  "color": "#efeeec",
+  "rough": 0.6
+ },
+ "exterior": {
+  "color": "#cfc6b8",
+  "rough": 0.85,
+  "bump": 0.001,
+  "bump_scale": 60
+ },
+ "wall_top": {
+  "color": "#3a3a3c",
+  "rough": 0.8
+ },
+ "reveal": {
+  "color": "#e6e4e1",
+  "rough": 0.65,
+  "bump": 0.0003,
+  "bump_scale": 140
+ },
+ "laminate": {
+  "kind": "wood",
+  "tex": "laminate_floor",
+  "target": "#c1955f",
+  "size": 2.4,
+  "rough": [
+   0.22,
+   0.38
+  ],
+  "contrast": 0.62,
+  "nor": 0.15
+ },
+ "door_oak": {
+  "kind": "wood",
+  "tex": "oak_veneer_01",
+  "target": "#c08638",
+  "size": 1.6,
+  "rough": [
+   0.25,
+   0.42
+  ],
+  "coat": 0.3,
+  "contrast": 1.25
+ },
+ "door_frame": {
+  "color": "#5a332d",
+  "rough": 0.33,
+  "coat": 0.35,
+  "var": 0.05,
+  "bump": 0.0003,
+  "bump_scale": 50
+ },
+ "wc_door_red": {
+  "color": "#7a3a2e",
+  "rough": 0.3,
+  "coat": 0.4,
+  "var": 0.05,
+  "bump": 0.0003,
+  "bump_scale": 40
+ },
+ "mahogany": {
+  "kind": "wood",
+  "tex": "oak_veneer_01",
+  "target": "#653629",
+  "size": 1.6,
+  "rough": [
+   0.25,
+   0.42
+  ],
+  "coat": 0.2,
+  "contrast": 0.8
+ },
+ "cab_frame": {
+  "kind": "wood",
+  "rot": 90,
+  "tex": "cherry_veneer",
+  "target": "#8e5138",
+  "size": 1.4,
+  "rough": [
+   0.25,
+   0.4
+  ],
+  "coat": 0.25,
+  "contrast": 1.3
+ },
+ "cab_panel": {
+  "color": "#e3e4e6",
+  "rough": 0.28,
+  "coat": 0.2
+ },
+ "cab_carcass": {
+  "kind": "wood",
+  "rot": 90,
+  "tex": "cherry_veneer",
+  "target": "#d6bd99",
+  "size": 1.4,
+  "rough": [
+   0.35,
+   0.5
+  ],
+  "contrast": 1.1
+ },
+ "vestiyer_wood": {
+  "kind": "wood",
+  "rot": 90,
+  "tex": "cherry_veneer",
+  "target": "#cb966a",
+  "size": 1.4,
+  "rough": [
+   0.3,
+   0.45
+  ],
+  "contrast": 1.2
+ },
+ "vestiyer_cream": {
+  "color": "#dad5c3",
+  "rough": 0.42
+ },
+ "steel_door_wood": {
+  "kind": "wood",
+  "rot": 90,
+  "tex": "black_walnut_veneer_01",
+  "target": "#54402f",
+  "size": 1.2,
+  "rough": [
+   0.35,
+   0.5
+  ],
+  "contrast": 1.8
+ },
+ "steel_door_frame": {
+  "color": "#241a17",
+  "rough": 0.35,
+  "metal": 0.3,
+  "bump": 0.0002,
+  "bump_scale": 600
+ },
+ "pvc_white": {
+  "color": "#eceae4",
+  "rough": 0.3
+ },
+ "pvc_cream": {
+  "color": "#e4dcc0",
+  "rough": 0.35
+ },
+ "radiator_white": {
+  "color": "#efefec",
+  "rough": 0.25,
+  "coat": 0.3
+ },
+ "boiler_white": {
+  "color": "#f0f1f2",
+  "rough": 0.22,
+  "coat": 0.4
+ },
+ "ceramic": {
+  "color": "#f1f0ee",
+  "rough": 0.07,
+  "coat": 0.6
+ },
+ "ceramic_beige": {
+  "color": "#d3c4b2",
+  "rough": 0.1,
+  "coat": 0.5
+ },
+ "chrome": {
+  "color": "#d9dcdf",
+  "rough": 0.08,
+  "metal": 1.0
+ },
+ "steel": {
+  "color": "#b9bcc0",
+  "rough": 0.28,
+  "metal": 1.0
+ },
+ "brass": {
+  "color": "#b08d45",
+  "rough": 0.32,
+  "metal": 1.0
+ },
+ "nickel": {
+  "color": "#c3b8a6",
+  "rough": 0.3,
+  "metal": 1.0
+ },
+ "black_paint": {
+  "color": "#17181a",
+  "rough": 0.35,
+  "coat": 0.2
+ },
+ "black_plastic": {
+  "color": "#1b1b1d",
+  "rough": 0.45
+ },
+ "yellow_plastic": {
+  "color": "#d9a521",
+  "rough": 0.4
+ },
+ "rubber": {
+  "color": "#202022",
+  "rough": 0.7
+ },
+ "foil_silver": {
+  "color": "#bfc2c4",
+  "rough": 0.3,
+  "metal": 0.9,
+  "bump": 0.002,
+  "bump_scale": 90
+ },
+ "conduit_grey": {
+  "color": "#9aa3a8",
+  "rough": 0.45,
+  "metal": 0.4
+ },
+ "mirror": {
+  "color": "#f2f4f5",
+  "rough": 0.01,
+  "metal": 1.0
+ },
+ "glass_clear": {
+  "kind": "glass"
+ },
+ "glass_frosted": {
+  "kind": "glass",
+  "rough": 0.35,
+  "tint": "#eef1f1",
+  "bump": 0.0012,
+  "bump_scale": 160
+ },
+ "glass_satin": {
+  "kind": "glass",
+  "rough": 0.55,
+  "tint": "#e4e7e6"
+ },
+ "counter_marble": {
+  "kind": "tile"
+ },
+ "sill_marble": {
+  "kind": "tile"
+ },
+ "skirting_beige": {
+  "color": "#c4bbb1",
+  "rough": 0.2,
+  "coat": 0.2,
+  "var": 0.03
+ },
+ "skirting_wood": {
+  "kind": "wood",
+  "tex": "laminate_floor",
+  "target": "#ccaf93",
+  "size": 2.4,
+  "rough": [
+   0.3,
+   0.45
+  ],
+  "contrast": 0.6
+ },
+ "threshold_brass": {
+  "color": "#d8b45a",
+  "rough": 0.3,
+  "metal": 0.9
+ },
+ "tile_blue": {
+  "kind": "tile"
+ },
+ "tile_white": {
+  "kind": "tile"
+ },
+ "border_blue": {
+  "kind": "tile"
+ },
+ "floor_blue": {
+  "kind": "tile"
+ },
+ "floor_beige": {
+  "kind": "tile"
+ },
+ "kit_beige": {
+  "kind": "tile"
+ },
+ "kit_white": {
+  "kind": "tile"
+ },
+ "border_kitchen": {
+  "kind": "tile"
+ },
+ "lamp_warm": {
+  "color": "#fff1dc",
+  "rough": 0.5,
+  "emit": 12.0
+ },
+ "lamp_white": {
+  "color": "#f4f7ff",
+  "rough": 0.5,
+  "emit": 12.0
+ },
+ "door_oak_light": {
+  "kind": "wood",
+  "tex": "oak_veneer_01",
+  "target": "#b88850",
+  "size": 1.6,
+  "rough": [
+   0.25,
+   0.42
+  ],
+  "coat": 0.15,
+  "contrast": 1.25
+ },
+ "door_oak_worn": {
+  "kind": "wood",
+  "tex": "oak_veneer_01",
+  "target": "#94653b",
+  "size": 1.6,
+  "rough": [
+   0.4,
+   0.6
+  ],
+  "coat": 0.05,
+  "contrast": 1.25
+ }
+}

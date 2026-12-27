@@ -1,0 +1,42 @@
+{
+ "tile_blue": {
+  "w": 1.2,
+  "h": 1.008
+ },
+ "tile_white": {
+  "w": 1.2,
+  "h": 1.26
+ },
+ "floor_blue": {
+  "w": 1.344,
+  "h": 1.344
+ },
+ "floor_beige": {
+  "w": 1.344,
+  "h": 1.344
+ },
+ "kit_beige": {
+  "w": 1.2,
+  "h": 1.0
+ },
+ "kit_white": {
+  "w": 1.2,
+  "h": 1.25
+ },
+ "border_blue": {
+  "w": 0.2,
+  "h": 0.077
+ },
+ "border_kitchen": {
+  "w": 0.2,
+  "h": 0.07
+ },
+ "counter_marble": {
+  "w": 2.4,
+  "h": 1.2
+ },
+ "sill_marble": {
+  "w": 2.0,
+  "h": 0.5
+ }
+}

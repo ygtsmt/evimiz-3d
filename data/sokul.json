@@ -1,0 +1,73 @@
+{
+"mutfak": {
+"Mutfak_Ust_Dolap_Davlumbaz_Ustu": 4.514,
+"Mutfak_Ust_Dolap_Beyaz_1": 4.514,
+"Mutfak_Ust_Dolap_Buzlu_Camli": 5.176,
+"Mutfak_Ust_Dolap_Beyaz_2": 4.692,
+"Mutfak_Ust_Dolap_Buzdolabi_Ustu": 2.243,
+"Mutfak_Ust_Dolap_Tac_Evye": 2.389,
+"Mutfak_Ust_Dolap_Isik_Bandi_Evye": 0.22,
+"Mutfak_Davlumbaz": 0.772,
+"Mutfak_Bati_Ust_Dolap": 5.735,
+"Mutfak_Bati_Ust_Acik_Raf": 1.132,
+"Mutfak_Bati_Ust_Dolap_Tac": 0.939,
+"Mutfak_Bati_Ust_Dolap_Isik_Bandi": 0.109,
+"Mutfak_Tezgah": 5.078,
+"Mutfak_Tezgah_Supurgeligi": 0.488,
+"Mutfak_Bulasik_Gideri": 0.011,
+"Mutfak_Evye": 0.526,
+"Mutfak_Evye_Bataryasi": 0.067,
+"Mutfak_Alt_Dolap_Evye": 6.656,
+"Mutfak_Cekmeceli_Dolap": 3.933,
+"Mutfak_Ocak_Boslugu_Yan_Panel": 0.786,
+"Mutfak_Bati_Alt_Dolap": 5.709,
+"Mutfak_Bati_Alt_Acik_Raf": 1.023,
+"Mutfak_Dogalgaz_Hatti": 0.927,
+"Mutfak_Duvar_Civisi": 0.0
+},
+"banyo": {
+"Banyo_Klozet": 2.099,
+"Banyo_Klozet_Su_Baglantisi": 0.049,
+"Banyo_Lavabo": 1.404,
+"Banyo_Lavabo_Bataryasi": 0.059,
+"Banyo_Ayna": 0.701,
+"Banyo_Kose_Raflari": 0.434,
+"Banyo_Petek": 1.079,
+"Banyo_Kor_Boru": 0.008,
+"Banyo_Duvar_Askisi": 0.006,
+"Banyo_Fayans_Delikleri": 0.0,
+"Banyo_Dus_Teknesi": 2.38,
+"Banyo_Yer_Suzgeci": 0.059,
+"Banyo_Dus_Bataryasi": 0.181,
+"Banyo_Dus_Askisi": 0.015,
+"Banyo_Sabunluk": 0.126
+},
+"wc": {
+"WC_Hela_Tasi": 0.434,
+"WC_Hela_Vanasi": 0.053,
+"WC_Taharet_Muslugu": 0.021,
+"WC_Kagitlik": 0.023,
+"WC_Lavabo": 0.346,
+"WC_Lavabo_Muslugu": 0.018,
+"WC_Ayna": 0.667
+},
+"hol": {
+"Hol_Vestiyer_Alt": 7.911,
+"Hol_Vestiyer_Boy_Dolap": 7.571,
+"Hol_Vestiyer_Askilik": 4.113
+},
+"salon": {
+"Salon_Perdelik_Dogu_Kuzey": 3.38
+},
+"oda1": {
+"Oda1_Perdelik_Bati": 0.638,
+"Oda1_Perdelik_Kuzey": 1.071
+},
+"oda2": {
+"Oda2_Perdelik": 1.105
+},
+"oda3": {
+"Oda3_Perdelik": 1.03,
+"Oda3_Kolon_Civileri": 0.0
+}
+}

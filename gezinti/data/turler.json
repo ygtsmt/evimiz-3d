@@ -1,0 +1,1576 @@
+[
+{
+"id": "koltuk3",
+"ad": "Üçlü koltuk",
+"kalip": "koltuk3",
+"olcu": [
+225,
+95,
+86
+],
+"ara": [
+"schlafsofa",
+"3-sitzer",
+"uclu koltuk",
+"uclu kanepe",
+"3'?lu koltuk",
+"3 lu koltuk",
+"3 kisilik koltuk",
+"3 kisilik kanepe",
+"kanepe",
+"cekyat",
+"yatakli koltuk",
+"yatakli kanepe",
+"koltuk",
+"koltuklar",
+"sofa",
+"couch",
+"3 seat sofa",
+"sofa bed",
+"sleeper sofa",
+"koltuk takimi",
+"uclu",
+"3'lu",
+"3 lu",
+"3 seat"
+],
+"uzun": "wd",
+"sinir": {
+"h": 0.42
+},
+"zayif": [
+"uclu",
+"3'lu",
+"3 lu",
+"3 seat"
+]
+},
+{
+"id": "koltuk2",
+"ad": "İkili koltuk",
+"kalip": "koltuk2",
+"olcu": [
+170,
+95,
+86
+],
+"ara": [
+"2-sitzer",
+"ikili koltuk",
+"ikili kanepe",
+"2'?li koltuk",
+"2 li koltuk",
+"2 kisilik koltuk",
+"2 kisilik kanepe",
+"loveseat",
+"2 seat sofa",
+"ikili",
+"2 seat"
+],
+"uzun": "wd",
+"sinir": {
+"h": 0.42
+},
+"zayif": [
+"ikili",
+"2 seat"
+]
+},
+{
+"id": "kose",
+"ad": "Köşe koltuk",
+"kalip": "kose_sag",
+"olcu": [
+285,
+170,
+86
+],
+"ara": [
+"ecksofa",
+"kose koltuk",
+"kose takimi",
+"kose koltuk takimi",
+"l koltuk",
+"kose kanepe",
+"corner sofa",
+"sectional",
+"sectional sofa",
+"kose"
+],
+"uzun": "wd",
+"sinir": {
+"w": 0.56,
+"h": 0.42
+},
+"zayif": [
+"kose"
+]
+},
+{
+"id": "berjer",
+"ad": "Berjer",
+"kalip": "berjer",
+"olcu": [
+78,
+84,
+92
+],
+"ara": [
+"sessel",
+"berjer",
+"berjer koltuk",
+"berjer koltugu",
+"tekli koltuk",
+"tekli kanepe",
+"armchair",
+"accent chair",
+"tub chair",
+"kanat koltuk",
+"tv koltugu",
+"baba koltugu",
+"okuma koltugu",
+"wing chair",
+"tekli"
+],
+"uzun": "wd",
+"sinir": {
+"h": 0.5
+},
+"zayif": [
+"tekli"
+]
+},
+{
+"id": "dinlenme",
+"ad": "Dinlenme koltuğu",
+"kalip": "lounge",
+"olcu": [
+80,
+92,
+95
+],
+"ara": [
+"dinlenme koltugu",
+"dinlenme koltuk",
+"sallanan koltuk",
+"sallanan sandalye",
+"lounge chair",
+"recliner",
+"sezlong",
+"josefin",
+"rocking chair"
+],
+"uzun": "wd",
+"renksiz": 1
+},
+{
+"id": "puf",
+"ad": "Puf",
+"kalip": "puf",
+"olcu": [
+55,
+55,
+42
+],
+"ara": [
+"puf",
+"puff",
+"puf koltuk",
+"pouf",
+"pouffe",
+"ottoman",
+"footstool",
+"bank puf",
+"yatak ucu puf",
+"yatak ucu bench"
+],
+"uzun": "wd",
+"esnek": 1.2,
+"izin": "minder|oturma"
+},
+{
+"id": "bank",
+"ad": "Bank",
+"kalip": "b:bank",
+"olcu": [
+110,
+42,
+46
+],
+"ara": [
+"bank",
+"bench",
+"storage bench",
+"antre banki",
+"depolamali bank",
+"bahce banki",
+"yatak ucu banki"
+],
+"uzun": "w",
+"izin": "oturma"
+},
+{
+"id": "sandalye",
+"ad": "Sandalye",
+"kalip": "sandalye",
+"olcu": [
+47,
+53,
+86
+],
+"ara": [
+"stuhl",
+"stuhle",
+"sandalye",
+"yemek sandalyesi",
+"chair",
+"dining chair",
+"side chair"
+],
+"uzun": "h",
+"sinir": {
+"h": 0.5
+}
+},
+{
+"id": "ofis",
+"ad": "Çalışma koltuğu",
+"kalip": "b:ofis",
+"olcu": [
+64,
+64,
+112
+],
+"ara": [
+"burostuhl",
+"calisma koltugu",
+"ofis koltugu",
+"oyuncu koltugu",
+"ofis sandalyesi",
+"calisma sandalyesi",
+"bilgisayar koltugu",
+"office chair",
+"desk chair",
+"gaming chair",
+"swivel desk chair",
+"mudur koltugu",
+"yonetici koltugu",
+"yonetici koltuk"
+],
+"uzun": "h",
+"esit": 1
+},
+{
+"id": "bar",
+"ad": "Bar sandalyesi",
+"kalip": "b:bar",
+"olcu": [
+43,
+47,
+102
+],
+"ara": [
+"barhocker",
+"bar sandalyesi",
+"bar taburesi",
+"bar stool",
+"tabure",
+"stool",
+"counter stool"
+],
+"uzun": "h"
+},
+{
+"id": "masa",
+"ad": "Yemek masası",
+"kalip": "masa160",
+"olcu": [
+160,
+90,
+75
+],
+"ara": [
+"esstisch",
+"yemek masasi",
+"masa takimi",
+"yemek masa",
+"acilir masa",
+"acilabilir masa",
+"dining table",
+"masa",
+"table",
+"extendable table"
+],
+"uzun": "wd",
+"sinir": {
+"h": 0.45
+}
+},
+{
+"id": "mutfakmasa",
+"ad": "Mutfak masası",
+"kalip": "masa120",
+"olcu": [
+120,
+75,
+75
+],
+"ara": [
+"mutfak masasi",
+"mutfak masa",
+"katlanir masa",
+"kirma masa",
+"balkon masasi",
+"bahce masasi"
+],
+"uzun": "wd",
+"sinir": {
+"h": 0.45
+}
+},
+{
+"id": "calisma",
+"ad": "Çalışma masası",
+"kalip": "masa120",
+"olcu": [
+120,
+60,
+75
+],
+"ara": [
+"schreibtisch",
+"calisma masasi",
+"bilgisayar masasi",
+"ofis masasi",
+"ogrenci masasi",
+"oyuncu masasi",
+"laptop masasi",
+"desk",
+"computer desk"
+],
+"uzun": "wd",
+"sinir": {
+"h": 0.65
+}
+},
+{
+"id": "makyaj",
+"ad": "Makyaj masası",
+"kalip": "b:makyaj",
+"olcu": [
+100,
+42,
+135
+],
+"ara": [
+"makyaj masasi",
+"makyaj masa",
+"tuvalet masasi",
+"dressing table",
+"vanity table",
+"vanity desk",
+"makyaj unitesi"
+],
+"uzun": "wh",
+"izin": "cekmece"
+},
+{
+"id": "yuvarlakmasa",
+"ad": "Yuvarlak masa",
+"kalip": "b:yuvarlakmasa",
+"olcu": [
+110,
+110,
+75
+],
+"ara": [
+"yuvarlak masa",
+"yuvarlak yemek masasi",
+"yuvarlak mutfak masasi",
+"round table",
+"round dining table"
+],
+"uzun": "wd",
+"esit": 1,
+"sinir": {
+"h": 0.45
+}
+},
+{
+"id": "sehpa",
+"ad": "Orta sehpa",
+"kalip": "sehpa110",
+"olcu": [
+105,
+60,
+40
+],
+"ara": [
+"couchtisch",
+"orta sehpa",
+"orta sehpasi",
+"sehpa",
+"coffee table"
+],
+"uzun": "wd",
+"esnek": 1.2
+},
+{
+"id": "yansehpa",
+"ad": "Yan sehpa",
+"kalip": "sehpa110",
+"olcu": [
+48,
+48,
+52
+],
+"ara": [
+"beistelltisch",
+"yan sehpa",
+"koltuk sehpasi",
+"kanepe sehpasi",
+"zigon sehpa",
+"zigon",
+"side table",
+"end table",
+"nest of tables",
+"c sehpa",
+"servis sehpasi"
+],
+"uzun": "wd",
+"esnek": 1.4
+},
+{
+"id": "yuvarlaksehpa",
+"ad": "Yuvarlak sehpa",
+"kalip": "b:yuvarlakmasa",
+"olcu": [
+80,
+80,
+40
+],
+"ara": [
+"yuvarlak sehpa",
+"yuvarlak orta sehpa",
+"round coffee table"
+],
+"uzun": "wd",
+"esnek": 1.2,
+"esit": 1
+},
+{
+"id": "tvunite",
+"ad": "TV ünitesi",
+"kalip": "tvunite",
+"olcu": [
+180,
+40,
+50
+],
+"ara": [
+"lowboard",
+"tv-schrank",
+"tv-mobel",
+"tv storage combination",
+"tv storage",
+"tv unitesi",
+"tv unite",
+"tv alt unite",
+"tv alt unitesi",
+"tv sehpasi",
+"televizyon unitesi",
+"televizyon sehpasi",
+"tv dolabi",
+"tv bench",
+"tv stand",
+"tv unit",
+"tv konsolu",
+"tv banki",
+"tv cabinet",
+"media unit"
+],
+"uzun": "w",
+"flat": 1,
+"izin": "cekmece|raf"
+},
+{
+"id": "tv",
+"ad": "Televizyon",
+"kalip": "tv55",
+"olcu": [
+123,
+5,
+71
+],
+"ara": [
+"televizyon",
+"smart tv",
+"led tv",
+"oled tv",
+"qled tv",
+"uhd tv",
+"google tv",
+"android tv",
+"led televizyon",
+"television",
+"tv",
+"oled",
+"qled"
+],
+"ekran": 1,
+"yerden": 100,
+"flat": 1,
+"iki": "wh",
+"renksiz": 1,
+"izin": "ekran",
+"zayif": [
+"tv",
+"oled",
+"qled"
+]
+},
+{
+"id": "kitaplik",
+"ad": "Kitaplık",
+"kalip": "kitaplik",
+"olcu": [
+80,
+30,
+190
+],
+"ara": [
+"bucherregal",
+"kitaplik",
+"kitapligi",
+"kitapliklar",
+"bookcase",
+"bookshelf",
+"raf unitesi",
+"raf sistemi",
+"acik raf",
+"shelving unit",
+"shelf unit",
+"raf dolabi"
+],
+"uzun": "hw",
+"flat": 1,
+"iki": "wh",
+"izin": "raf|shelf|shel"
+},
+{
+"id": "raf",
+"ad": "Duvar rafı",
+"kalip": "b:raf",
+"olcu": [
+80,
+22,
+4
+],
+"ara": [
+"duvar rafi",
+"duvar raf",
+"wall shelf",
+"asma raf",
+"ahsap raf",
+"dekoratif raf",
+"ucan raf",
+"floating shelf",
+"raf",
+"shelf"
+],
+"yerden": 140,
+"uzun": "w",
+"esnek": 1.6,
+"sinir": {
+"h": 3
+},
+"izin": "raf|shelf|shel",
+"zayif": [
+"raf",
+"shelf"
+]
+},
+{
+"id": "yatak",
+"ad": "Çift kişilik yatak",
+"kalip": "yatak160",
+"olcu": [
+172,
+214,
+112
+],
+"ara": [
+"bett",
+"boxspringbett",
+"polsterbett",
+"cift kisilik yatak",
+"baza baslik",
+"baza ve baslik",
+"baza set",
+"baza\\b.*\\bbaslik",
+"baslikli baza",
+"baza",
+"karyola",
+"bed frame",
+"yatak",
+"double bed",
+"king size bed",
+"cift kisilik baza",
+"bed",
+"ottoman bed",
+"storage bed",
+"divan bed",
+"yatakli baza",
+"cift kisilik"
+],
+"yatak": 1,
+"uzun": "d",
+"esnek": 0.9,
+"zayif": [
+"cift kisilik"
+]
+},
+{
+"id": "tekyatak",
+"ad": "Tek kişilik yatak",
+"kalip": "yatak90",
+"olcu": [
+102,
+214,
+108
+],
+"ara": [
+"tek kisilik yatak",
+"tek kisilik baza",
+"genc yatagi",
+"genc karyola",
+"genc karyolasi",
+"cocuk yatagi",
+"cocuk karyolasi",
+"montessori yatak",
+"montessori",
+"single bed",
+"daybed",
+"yavrulu yatak",
+"yavrulu karyola",
+"bebek yatagi",
+"besik",
+"tek kisilik"
+],
+"yatak": 1,
+"uzun": "d",
+"esnek": 0.9,
+"zayif": [
+"tek kisilik"
+]
+},
+{
+"id": "baslik",
+"ad": "Yatak başlığı",
+"kalip": "b:baslik",
+"olcu": [
+165,
+9,
+120
+],
+"ara": [
+"yatak basligi",
+"baslik",
+"basligi",
+"headboard",
+"bed head"
+],
+"uzun": "w",
+"iki": "wh",
+"flat": 1,
+"esnek": 1.2,
+"izin": "yatak"
+},
+{
+"id": "komodin",
+"ad": "Komodin",
+"kalip": "komodin",
+"olcu": [
+47,
+40,
+50
+],
+"ara": [
+"nachttisch",
+"komodin",
+"bedside table",
+"nightstand",
+"night stand",
+"bedside cabinet",
+"bedside chest"
+],
+"uzun": "w",
+"flat": 1,
+"izin": "cekmece|drawer"
+},
+{
+"id": "sifonyer",
+"ad": "Şifonyer",
+"kalip": "sifonyer",
+"olcu": [
+110,
+46,
+84
+],
+"ara": [
+"kommode",
+"sifonyer",
+"cekmeceli dolap",
+"chest of drawers",
+"dresser",
+"cekmeceli unite",
+"bufe",
+"sideboard",
+"cok amacli dolap",
+"drawer chest"
+],
+"uzun": "w",
+"flat": 1,
+"iki": "wh",
+"izin": "cekmece|drawer"
+},
+{
+"id": "ayakkabilik",
+"ad": "Ayakkabılık",
+"kalip": "sifonyer",
+"olcu": [
+75,
+34,
+110
+],
+"ara": [
+"schuhschrank",
+"ayakkabilik",
+"ayakkabiligi",
+"ayakkabi dolabi",
+"shoe cabinet",
+"shoe rack",
+"shoe storage"
+],
+"uzun": "hw",
+"flat": 1,
+"iki": "wh",
+"izin": "raf|shelf"
+},
+{
+"id": "konsol",
+"ad": "Konsol",
+"kalip": "sifonyer",
+"olcu": [
+140,
+40,
+80
+],
+"ara": [
+"konsol",
+"dresuar",
+"console table",
+"sidebord",
+"console"
+],
+"uzun": "w",
+"flat": 1,
+"izin": "cekmece|raf"
+},
+{
+"id": "dolap",
+"ad": "Gardırop",
+"kalip": "dolap150",
+"olcu": [
+150,
+60,
+210
+],
+"ara": [
+"kleiderschrank",
+"gardirop",
+"gardiroplar",
+"gardrop",
+"gardolap",
+"giysi dolabi",
+"elbise dolabi",
+"kapili dolap",
+"kapakli dolap",
+"wardrobe",
+"dolap",
+"dolabi",
+"dolaplar",
+"cabinet",
+"vitrin",
+"portmanto",
+"vestiyer",
+"kiler",
+"cupboard"
+],
+"uzun": "hw",
+"flat": 1,
+"iki": "wh",
+"izin": "raf|cekmece",
+"zayif": [
+"kiler",
+"cupboard"
+]
+},
+{
+"id": "surgulu",
+"ad": "Sürgülü gardırop",
+"kalip": "surgulu240",
+"olcu": [
+220,
+64,
+215
+],
+"ara": [
+"surgulu gardirop",
+"surgulu gardrop",
+"surgulu dolap",
+"surgulu kapakli gardirop",
+"surgulu kapili gardirop",
+"sliding wardrobe",
+"raydolap",
+"ray dolap"
+],
+"uzun": "w",
+"flat": 1,
+"iki": "wh",
+"izin": "raf|cekmece"
+},
+{
+"id": "hali",
+"ad": "Halı",
+"kalip": "hali230",
+"olcu": [
+230,
+160,
+1.5
+],
+"ara": [
+"teppich",
+"hali",
+"kilim",
+"rug",
+"carpet",
+"paspas",
+"halilar",
+"post hali",
+"yolluk",
+"runner"
+],
+"cevir": 1,
+"uzun": "wd",
+"esnek": 1.3,
+"izin": "hav|pile|kalinli|thickness",
+"zayif": [
+"yolluk",
+"runner"
+]
+},
+{
+"id": "perde",
+"ad": "Perde",
+"kalip": "perde240",
+"olcu": [
+240,
+14,
+250
+],
+"ara": [
+"vorhang",
+"perde",
+"tul perde",
+"fon perde",
+"fon perdesi",
+"curtain",
+"curtains",
+"stor perde",
+"zebra perde",
+"guneslik",
+"tul",
+"stor",
+"fon"
+],
+"uzun": "h",
+"iki": "wh",
+"sinir": {
+"d": 0.6
+},
+"zayif": [
+"tul",
+"stor",
+"fon"
+]
+},
+{
+"id": "lambader",
+"ad": "Ayaklı lamba",
+"kalip": "lambader",
+"olcu": [
+40,
+40,
+160
+],
+"ara": [
+"stehleuchte",
+"stehlampe",
+"lambader",
+"ayakli lamba",
+"yer lambasi",
+"floor lamp",
+"standing lamp"
+],
+"uzun": "h",
+"iki": "wh",
+"esit": 1
+},
+{
+"id": "masalamba",
+"ad": "Masa lambası",
+"kalip": "b:masalamba",
+"olcu": [
+28,
+28,
+46
+],
+"ara": [
+"tischleuchte",
+"tischlampe",
+"masa lambasi",
+"masa lamba",
+"abajur",
+"table lamp",
+"desk lamp",
+"gece lambasi",
+"bedside lamp"
+],
+"uzun": "h",
+"iki": "wh",
+"esnek": 1.2,
+"esit": 1,
+"ustune": 1
+},
+{
+"id": "sarkit",
+"ad": "Sarkıt lamba",
+"kalip": "sarkit",
+"olcu": [
+42,
+42,
+110
+],
+"ara": [
+"pendelleuchte",
+"deckenleuchte",
+"sarkit",
+"avize",
+"pendant",
+"pendant light",
+"pendant lamp",
+"tavan lambasi",
+"plafonyer",
+"chandelier",
+"ceiling light",
+"ceiling lamp",
+"aydinlatma",
+"lamba",
+"lamp",
+"light"
+],
+"uzun": "h",
+"iki": "wh",
+"tavan": 1,
+"esnek": 1.4,
+"esit": 1,
+"zayif": [
+"aydinlatma",
+"lamba",
+"lamp",
+"light"
+]
+},
+{
+"id": "buzdolabi",
+"ad": "Buzdolabı",
+"kalip": "buz70",
+"olcu": [
+70,
+70,
+186
+],
+"ara": [
+"kuhlschrank",
+"buzdolabi",
+"buzdolap",
+"kombi tipi buzdolabi",
+"refrigerator",
+"fridge",
+"fridge freezer",
+"derin dondurucu",
+"mini buzdolabi",
+"no frost",
+"nofrost"
+],
+"uzun": "h",
+"flat": 1,
+"sinir": {
+"w": 0.6,
+"d": 0.6,
+"h": 1
+},
+"iki": "wh",
+"izin": "kapasite",
+"zayif": [
+"no frost",
+"nofrost"
+]
+},
+{
+"id": "gardiropbuz",
+"ad": "Gardırop tipi buzdolabı",
+"kalip": "buz90",
+"olcu": [
+91,
+72,
+180
+],
+"ara": [
+"gardirop tipi buzdolabi",
+"gardrop tipi buzdolabi",
+"gardirop tipi no frost buzdolabi",
+"side by side buzdolabi",
+"french door buzdolabi",
+"side by side",
+"french door"
+],
+"uzun": "h",
+"flat": 1,
+"esnek": 0.6,
+"iki": "wh",
+"zayif": [
+"side by side",
+"french door"
+]
+},
+{
+"id": "camasir",
+"ad": "Çamaşır makinesi",
+"kalip": "camasir",
+"olcu": [
+60,
+60,
+85
+],
+"ara": [
+"waschmaschine",
+"camasir makinesi",
+"camasir makine",
+"kurutma makinesi",
+"camasir kurutma makinesi",
+"kurutmali camasir makinesi",
+"washing machine",
+"tumble dryer",
+"bulasik makinesi",
+"dishwasher",
+"washer dryer"
+],
+"uzun": "h",
+"flat": 1,
+"esnek": 0.6,
+"iki": "wh",
+"izin": "kapasite"
+},
+{
+"id": "firin",
+"ad": "Fırın",
+"kalip": "b:firin",
+"olcu": [
+60,
+57,
+60
+],
+"ara": [
+"firin",
+"ankastre firin",
+"oven",
+"ankastre set",
+"built in oven"
+],
+"flat": 1,
+"esnek": 0.8,
+"iki": "wh",
+"izin": "ic"
+},
+{
+"id": "ocak",
+"ad": "Ocak",
+"kalip": "b:ocak",
+"olcu": [
+60,
+52,
+5
+],
+"ara": [
+"ankastre ocak",
+"set ustu ocak",
+"hob",
+"cooktop",
+"induksiyonlu ocak",
+"cam ocak",
+"ocak"
+],
+"yerden": 88,
+"gomme": 1,
+"esnek": 0.9,
+"sinir": {
+"h": 1.6
+},
+"ustune": 1,
+"zayif": [
+"ocak"
+]
+},
+{
+"id": "mikro",
+"ad": "Mikrodalga",
+"kalip": "b:firin",
+"olcu": [
+50,
+38,
+29
+],
+"ara": [
+"mikrodalga",
+"mikrodalga firin",
+"microwave",
+"microwave oven",
+"ankastre mikrodalga"
+],
+"flat": 1,
+"yerden": 91,
+"iki": "wh",
+"esnek": 0.8,
+"ustune": 1
+},
+{
+"id": "davlumbaz",
+"ad": "Davlumbaz",
+"kalip": "davlumbaz",
+"olcu": [
+60,
+50,
+75
+],
+"ara": [
+"cooker hoods",
+"vent hood",
+"under cabinet hood",
+"hood",
+"davlumbaz",
+"aspirator",
+"cooker hood",
+"range hood",
+"duvar tipi davlumbaz"
+],
+"yerden": 160,
+"esnek": 1.2,
+"sinir": {
+"h": 1.6
+}
+},
+{
+"id": "klima",
+"ad": "Klima",
+"kalip": "b:klima",
+"olcu": [
+85,
+21,
+30
+],
+"ara": [
+"klima",
+"split klima",
+"duvar tipi klima",
+"air conditioner",
+"inverter klima"
+],
+"flat": 1,
+"yerden": 210,
+"iki": "wh",
+"esnek": 0.9
+},
+{
+"id": "aynadolap",
+"ad": "Aynalı banyo dolabı",
+"kalip": "b:aynadolap",
+"olcu": [
+80,
+15,
+70
+],
+"ara": [
+"spiegelschrank",
+"aynali dolap",
+"ayna dolabi",
+"aynali ust dolap",
+"banyo ust dolabi",
+"mirror cabinet",
+"mirrored cabinet"
+],
+"yerden": 125,
+"uzun": "w",
+"iki": "wh",
+"flat": 1,
+"izin": "raf"
+},
+{
+"id": "lavabo",
+"ad": "Banyo dolabı ve lavabo",
+"kalip": "lavabo80",
+"olcu": [
+80,
+46,
+59
+],
+"ara": [
+"banyo dolabi",
+"banyo alt dolabi",
+"lavabo dolabi",
+"lavabolu dolap",
+"lavabo ve dolap",
+"dolapli lavabo",
+"vanity",
+"vanity unit",
+"banyo mobilyasi",
+"hilton",
+"hilton lavabo dolabi"
+],
+"uzun": "w",
+"yerden": 42,
+"flat": 1,
+"izin": "cekmece"
+},
+{
+"id": "lavabocanak",
+"ad": "Lavabo",
+"kalip": "b:lavabo",
+"olcu": [
+60,
+42,
+14
+],
+"ara": [
+"lavabo",
+"canak lavabo",
+"tezgah ustu lavabo",
+"tezgahustu lavabo",
+"etajerli lavabo",
+"asma lavabo",
+"mobilya uyumlu lavabo",
+"washbasin",
+"wash basin",
+"basin",
+"sink"
+],
+"uzun": "w",
+"yerden": 82,
+"ustune": 1,
+"sinir": {
+"h": 1.3
+}
+},
+{
+"id": "ayna",
+"ad": "Ayna",
+"kalip": "b:ayna",
+"olcu": [
+70,
+3,
+90
+],
+"ara": [
+"spiegel",
+"wandspiegel",
+"ayna",
+"mirror",
+"duvar aynasi",
+"konsol aynasi",
+"dresuar aynasi",
+"banyo aynasi"
+],
+"iki": "wh",
+"yerden": 95,
+"uzun": "h",
+"esnek": 1.4
+},
+{
+"id": "boyayna",
+"ad": "Boy aynası",
+"kalip": "b:ayna",
+"olcu": [
+60,
+3,
+165
+],
+"ara": [
+"standspiegel",
+"boy aynasi",
+"boy ayna",
+"ayakli boy aynasi",
+"full length mirror",
+"standing mirror",
+"floor mirror"
+],
+"iki": "wh",
+"yerden": 5,
+"uzun": "h"
+},
+{
+"id": "klozet",
+"ad": "Klozet",
+"kalip": "b:klozet",
+"olcu": [
+36,
+54,
+40
+],
+"ara": [
+"klozet",
+"asma klozet",
+"yerden klozet",
+"toilet",
+"toilet bowl",
+"klozet seti",
+"wc"
+],
+"yerden": 6,
+"uzun": "d",
+"esnek": 1.1,
+"sinir": {
+"h": 0.8
+},
+"zayif": [
+"wc"
+]
+},
+{
+"id": "dusakabin",
+"ad": "Duşakabin",
+"kalip": "dus90",
+"olcu": [
+90,
+90,
+200
+],
+"ara": [
+"dusakabin",
+"dus kabini",
+"kabin",
+"shower enclosure",
+"shower cabin",
+"dus kapisi",
+"shower"
+],
+"uzun": "h",
+"sinir": {
+"h": 0.5
+},
+"zayif": [
+"shower"
+]
+},
+{
+"id": "dusteknesi",
+"ad": "Duş teknesi",
+"kalip": "b:tekne",
+"olcu": [
+90,
+90,
+6
+],
+"ara": [
+"dus teknesi",
+"dus tekne",
+"shower tray",
+"dus zemini"
+],
+"uzun": "wd",
+"sinir": {
+"h": 1.6
+}
+},
+{
+"id": "kuvet",
+"ad": "Küvet",
+"kalip": "kuvet170",
+"olcu": [
+170,
+75,
+60
+],
+"ara": [
+"kuvet",
+"bathtub",
+"jakuzi",
+"bath tub"
+],
+"uzun": "w",
+"renksiz": 1
+},
+{
+"id": "havlupan",
+"ad": "Havlupan",
+"kalip": "havlupan",
+"olcu": [
+50,
+7,
+120
+],
+"ara": [
+"towel rail",
+"heated towel rail",
+"towel rail radiator",
+"havlupan",
+"havlu radyator",
+"havlu radyatoru",
+"towel warmer",
+"towel radiator"
+],
+"iki": "wh",
+"yerden": 60,
+"uzun": "h"
+},
+{
+"id": "bitki",
+"ad": "Saksı bitkisi",
+"kalip": "bitki_buyuk",
+"olcu": [
+60,
+60,
+140
+],
+"ara": [
+"yapay agac",
+"yapay bitki",
+"saksi bitkisi",
+"yapay cicek",
+"artificial plant",
+"artificial tree",
+"monstera",
+"ficus",
+"areka",
+"palmiye",
+"kaktus",
+"orkide",
+"sukulent",
+"bonsai",
+"lavanta",
+"bitki",
+"agac",
+"agaci",
+"plant",
+"cicek",
+"saksi",
+"tree"
+],
+"uzun": "h",
+"esnek": 1.6,
+"esit": 1,
+"renksiz": 1,
+"zayif": [
+"monstera",
+"ficus",
+"areka",
+"palmiye",
+"kaktus",
+"orkide",
+"sukulent",
+"bonsai",
+"lavanta",
+"bitki",
+"agac",
+"agaci",
+"plant",
+"cicek",
+"saksi",
+"tree"
+]
+},
+{
+"id": "vazo",
+"ad": "Vazo",
+"kalip": "b:vazo",
+"olcu": [
+14,
+14,
+32
+],
+"ara": [
+"vazo",
+"vase",
+"dekoratif vazo"
+],
+"uzun": "h",
+"esnek": 1.4,
+"esit": 1,
+"ustune": 1
+},
+{
+"id": "tablo",
+"ad": "Tablo",
+"kalip": "tablo",
+"olcu": [
+60,
+2,
+84
+],
+"ara": [
+"tablo",
+"kanvas tablo",
+"cerceveli tablo",
+"canvas tablo",
+"duvar tablosu",
+"wall art",
+"cam tablo",
+"kanvas",
+"poster",
+"cerceve",
+"canvas",
+"duvar dekoru",
+"picture",
+"frame"
+],
+"iki": "wh",
+"yerden": 120,
+"uzun": "wh",
+"flat": 1,
+"esnek": 1.4,
+"renksiz": 1,
+"zayif": [
+"kanvas",
+"poster",
+"cerceve",
+"canvas",
+"duvar dekoru",
+"picture",
+"frame"
+]
+},
+{
+"id": "kutu",
+"ad": "Diğer",
+"kalip": "b:kutu",
+"olcu": [
+80,
+45,
+80
+],
+"ara": [
+"kutu"
+],
+"esnek": 2.2
+}
+]
