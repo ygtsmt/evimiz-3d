@@ -1,5 +1,5 @@
 {
- "_not": "Yenileme (27 Aralik 2026). Evin acilista gorunen hali budur; 'Tadilatsiz hali' eski hali gosterir. 'eski': yerine yenisi konan Blender birimleri (yenide gizlenir). Yeni birimlerin adi '_Yeni' ile biter (scripts/yenileme.py). 'parke': parke dosenen yuzeyler (birim|malzeme) ve tarif. 'kapi': yedi ic kapinin hali (gezinti/kapi.js). kapi_pervaz: kapi kasasi/pervaz eni (m); mutfakta raf kapiya 5,6 cm, 7 cm'lik pervaz rafa giriyordu. Olculer fotograftan tahmindir: siparisten once metreyle olc.",
+ "_not": "Yenileme (27 Aralik 2026). Evin acilista gorunen hali budur; 'Tadilatsiz hali' eski hali gosterir. 'eski': yerine yenisi konan Blender birimleri (yenide gizlenir). Yeni birimlerin adi '_Yeni' ile biter (scripts/yenileme.py). 'parke': parke dosenen yuzeyler (birim|malzeme) ve tarif. Pencereler: antrasit, uc esit bolme, orta kanat acilir (banyo/wc tek kanat); mutfak penceresi balkon kapisiyla tek kasa, degismedi. 'kapi': yedi ic kapinin hali (gezinti/kapi.js). kapi_pervaz: kapi kasasi/pervaz eni (m); mutfakta raf kapiya 5,6 cm, 7 cm'lik pervaz rafa giriyordu. Olculer fotograftan tahmindir: siparisten once metreyle olc.",
  "kapi_pervaz": 0.055,
  "eski": [
   "Salon_Supurgelik",
@@ -20,7 +20,20 @@
   "Kapi_Salon_Esik",
   "Kapi_Mutfak_Esik",
   "Kapi_Banyo_Esik",
-  "Kapi_Wc_Esik"
+  "Kapi_Wc_Esik",
+  "Pencere_salon_N",
+  "Pencere_salon_N_Kanat",
+  "Pencere_salon_E",
+  "Pencere_salon_E_Kanat",
+  "Pencere_oda1",
+  "Pencere_oda1_Kanat",
+  "Pencere_oda2",
+  "Pencere_oda2_Kanat",
+  "Pencere_oda3",
+  "Pencere_oda3_Kanat",
+  "Banyo_Pencere_Kuzey",
+  "Banyo_Pencere_Aydinlik",
+  "WC_Pencere_Aydinlik"
  ],
  "parke": {
   "yuzey": [

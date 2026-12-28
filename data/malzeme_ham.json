@@ -1811,6 +1811,20 @@
 "sss": 0.0,
 "var": 0.15
 },
+"pencere_kol_koyu": {
+"kind": "flat",
+"color": "#2a2b2d",
+"rough": 0.3,
+"metal": 0.7,
+"coat": 0.0,
+"trans": 0.0,
+"ior": 1.45,
+"emit": 0.0,
+"bump": 0.0,
+"bump_scale": 60,
+"sss": 0.0,
+"var": 0.0
+},
 "petek_damga": {
 "kind": "flat",
 "color": "#cfccc0",
@@ -1955,6 +1969,20 @@
 "kind": "flat",
 "color": "#101011",
 "rough": 0.8,
+"metal": 0.0,
+"coat": 0.0,
+"trans": 0.0,
+"ior": 1.45,
+"emit": 0.0,
+"bump": 0.0,
+"bump_scale": 60,
+"sss": 0.0,
+"var": 0.0
+},
+"pvc_antrasit": {
+"kind": "flat",
+"color": "#3b3d40",
+"rough": 0.42,
 "metal": 0.0,
 "coat": 0.0,
 "trans": 0.0,

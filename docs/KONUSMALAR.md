@@ -336,4 +336,5 @@ Süreç
 - Ev sahibi: "Gece ışığına gerek yok." Işık yalnız gündüz pişirildi, gece düğmesi gizlendi.
 - Karar: eski parçalar silinmedi, "Tadilatsız hali" eski evi göstermeye devam etsin diye. Eski evin duvar ışığı yeni hale göre (fark küçük).
 - Karar: kasa eni 5,5 cm. Mutfakta raf ve tezgah kapı açıklığına 5,6 cm; 7 cm'lik pervaz rafa 1,4 cm giriyordu.
+- 28 Aralık: birlikte gezdikten sonra örnek fotoğrafla: "pencereleri 3 parça yap, örnek attığım görselin 3'lüsü, ortası açılan". Antrasit, ince köşeli profil, üstte bölme yok, kol kanadın kenarında dikey. Yapıldı (salon iki pencere, üç oda). Banyo ve tuvaletin 43-46 cm'lik pencereleri üçe bölünmedi, tek kanat oldu. Mutfak penceresi balkon kapısıyla tek kasa (balkon kapısına dokunulmayacaktı) ve doğalgaz menfezini taşıyor: değişmedi.
 - Parke dokusu katalogda yoktu: Poly Haven'ın serbest lisanslı (CC0) meşe kaplamasından vizon tonda, 19 × 129 cm tahtalarla üretildi ("Vizon meşe 19×129").

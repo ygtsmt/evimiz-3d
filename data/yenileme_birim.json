@@ -1,5 +1,7 @@
 {
 "yeni": [
+"Banyo_Pencere_Aydinlik_Yeni",
+"Banyo_Pencere_Kuzey_Yeni",
 "Hol_Kartonpiyer_Yeni",
 "Hol_Supurgelik_Yeni",
 "Kapi_Banyo_Gecis_Citasi_Yeni",
@@ -12,8 +14,14 @@
 "Oda2_Supurgelik_Yeni",
 "Oda3_Kartonpiyer_Yeni",
 "Oda3_Supurgelik_Yeni",
+"Pencere_oda1_Yeni",
+"Pencere_oda2_Yeni",
+"Pencere_oda3_Yeni",
+"Pencere_salon_E_Yeni",
+"Pencere_salon_N_Yeni",
 "Salon_Kartonpiyer_Yeni",
 "Salon_Supurgelik_Yeni",
+"WC_Pencere_Aydinlik_Yeni",
 "Zemin_banyo_Esik_Banyo_Yeni",
 "Zemin_hol_Esik_Mutfak_Yeni",
 "Zemin_koridor_Esik_Banyo_Yeni",
@@ -26,6 +34,8 @@
 "Zemin_wc_Esik_Wc_Yeni"
 ],
 "eski": [
+"Banyo_Pencere_Aydinlik",
+"Banyo_Pencere_Kuzey",
 "Hol_Supurgelik",
 "Kapi_Banyo_Esik",
 "Kapi_Mutfak_Esik",
@@ -42,8 +52,19 @@
 "Oda2_Supurgelik",
 "Oda3_Perdelik",
 "Oda3_Supurgelik",
+"Pencere_oda1",
+"Pencere_oda1_Kanat",
+"Pencere_oda2",
+"Pencere_oda2_Kanat",
+"Pencere_oda3",
+"Pencere_oda3_Kanat",
+"Pencere_salon_E",
+"Pencere_salon_E_Kanat",
+"Pencere_salon_N",
+"Pencere_salon_N_Kanat",
 "Salon_Kartonpiyer_Bati_Guney",
 "Salon_Perdelik_Dogu_Kuzey",
-"Salon_Supurgelik"
+"Salon_Supurgelik",
+"WC_Pencere_Aydinlik"
 ]
 }

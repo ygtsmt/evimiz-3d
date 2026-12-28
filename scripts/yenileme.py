@@ -1,4 +1,5 @@
-"""Yenileme (27 Aralik 2026): beyaz duz supurgelik, sade ic bukey kartonpiyer, parkenin kapidan kesintisiz gectigi esikler, parke-fayans gecis citasi.
+"""Yenileme (27-28 Aralik 2026): beyaz duz supurgelik, sade ic bukey kartonpiyer, parkenin kapidan kesintisiz gectigi esikler, parke-fayans gecis citasi,
+antrasit uc esit parcali pencereler (orta kanat acilir, vasistas yok); banyo ve tuvaletin kucuk pencereleri tek kanat.
 Eski parcalar silinmez: sayfa ya yenileri ya eskileri gosterir ("Tadilatsiz hali"). Yeni birimlerin adi '_Yeni' ile biter, eskiler data/yenileme.json 'eski'.
 Parkenin kendisi, kapilar ve parke dosenen yuzeyler: data/yenileme.json (sayfa uygular). Olculer fotograftan tahmindir.
 """
@@ -9,6 +10,7 @@ from pathlib import Path
 import lib as _L
 from lib import *
 
+import banyo_wc
 import hol
 import odalar
 from mutfak import Eksen
@@ -25,6 +27,8 @@ def _mats():
     mat("supurgelik_beyaz", "#efeee9", .36)
     mat("kartonpiyer_beyaz", "#f0efeb", .55)
     mat("cita_gumus", "#d3d4d3", .30, metal=.85)
+    mat("pvc_antrasit", "#3b3d40", .42)                  # pencere profili (sayfadan rengi degisir)
+    mat("pencere_kol_koyu", "#2a2b2d", .30, metal=.7)
 
 
 # ---------------------------------------------------------------- kesitler (d: duvardan odaya, z)
@@ -196,8 +200,62 @@ def esikler(h):
             sweep(f"Kapi_{ad}_Gecis_Citasi_Yeni", [dunya(.001, -bd), dunya(w - .001, -bd)], prof, "cita_gumus", smooth=True)
 
 
+# ---------------------------------------------------------------- pencereler
+def modern_pencere(ad, w, H, s, n=3, ac=1, cam="glass_clear", F=.058, M=.072, K=.066, d=.070):
+    """Ince, koseli profilli pencere. Yerel: x 0..w aciklik, z 0..H denizlikten, y=-s kasanin oda yuzu, d kasa derinligi.
+    n esit dikey bolme; ac: acilir bolmenin sirasi (digerleri sabit). Acilir kanat kasadan biraz geride, kol kanadin kenarinda, dikey."""
+    yf, yb, P = -s, -s - d, "pvc_antrasit"
+    x0, x1, z0, z1 = .0015, w - .0015, .0045, H - .0015
+    frame(ad + "_kasa", x0, z0, x1, z1, F, yb, yf, P, .0015)
+    xa, xb = x0 + F, x1 - F; bw = (xb - xa - (n - 1) * M) / n
+    for i in range(1, n):
+        u = xa + i * bw + (i - 1) * M
+        box(f"{ad}_dikme{i}", u, yb + .004, z0 + F - .001, u + M, yf, z1 - F + .001, P, .0015)
+
+    def camli(nm, a, c, b, e, yon, ck=.016):          # cam citasi + cam; yon: citanin oda yuzu
+        frame(nm + "_cita", a, c, b, e, ck, yon - .014, yon - .002, P, .0012)
+        box(nm + "_cam", a + ck - .003, yon - .030, c + ck - .003, b - ck + .003, yon - .026, e - ck + .003, cam, 0)
+    for i in range(n):
+        a = xa + i * (bw + M); b = a + bw; c, e = z0 + F, z1 - F
+        if i != ac:
+            camli(f"{ad}_sabit{i}", a, c, b, e, yf)
+            continue
+        g, yk = .003, yf - .006                          # kanat ile kasa arasi, kanadin oda yuzu
+        frame(f"{ad}_kanat", a + g, c + g, b - g, e - g, K, yk - .058, yk, P, .0015)
+        camli(f"{ad}_kanat", a + g + K, c + g + K, b - g - K, e - g - K, yk)
+        # kol: kanadin kenarinda (sabit bolmeye bakan dikmesinde), asagi bakan ince koyu kol
+        xk, zk = b - g - K / 2, min(.55, (c + e) / 2)
+        plate(ad + "_kol_ayna", rrect(xk - .0135, zk - .040, xk + .0135, zk + .040, .006), yk, yk + .008, "pencere_kol_koyu", .002, 2)
+        cyl(ad + "_kol_mil", (xk, yk + .007, zk + .012), .0095, .022, "pencere_kol_koyu", "y", 24, .0015)
+        tube(ad + "_kol", [(xk, yk + .024, zk + .012), (xk, yk + .033, zk), (xk, yk + .033, zk - .115)], .0062, "pencere_kol_koyu", bend=.012)
+        for j, z in enumerate((c + .09, e - .09)):        # mentese tarafinda ince menteseler
+            box(f"{ad}_mentese{j}", a + g - .002, yk - .002, z - .035, a + g + .006, yk + .004, z + .035, P, .001)
+
+
+def pencereler(h):
+    """Evin cok bolmeli pencereleri -> uc esit bolme, orta kanat acilir. Mutfak penceresi balkon kapisiyla tek kasa ve ocak menfezi tasiyor: degismedi."""
+    for oid in ("W_salon_N", "W_salon_E", "W_oda1", "W_oda2", "W_oda3"):
+        o = odalar.bul(h, "windows", oid); wall = odalar.yon(h, o["room"], o); p, w = odalar.aciklik(o, wall)
+        with on_wall(p, wall, o["sill"]), group(oid.replace("W_", "Pencere_") + "_Yeni"):
+            modern_pencere(oid.replace("W_", "Pencere_") + "_Yeni", w, o["head"] - o["sill"], .095)
+    # banyo, tuvalet: 43-46 cm, uce bolunmez -> tek acilir kanat; fayans sove (eskisinin birimindeydi) yeniden kurulur
+    W = {x["id"]: x for x in h["windows"]}
+    for oid, ad, yon, uc, sb, ek in (("W_banyo_N", "Banyo_Pencere_Kuzey_Yeni", "N", 1, .088, "gece"), ("W_banyo_S", "Banyo_Pencere_Aydinlik_Yeni", "S", 0, .046, "naylon_siyah"),
+                                     ("W_wc", "WC_Pencere_Aydinlik_Yeni", "N", 1, .050, "naylon_gri")):
+        o = W[oid]; xs = sorted((o["p0"][0], o["p1"][0])); w, H = xs[1] - xs[0], o["head"] - o["sill"]
+        with on_wall((xs[uc], o["p0"][1]), yon, o["sill"]), group(ad):
+            banyo_wc.fayans_sove(ad, w, H, sb + (.03 if ek == "gece" else .034))
+            modern_pencere(ad, w, H, sb, 1, 0, "cam_gece" if ek == "gece" else "cam_buzlu_sicak", F=.042, K=.052, d=.058)
+            if ek == "gece":       # eskisi gibi: camin arkasi karanlik
+                plate(ad + "_cam_arkasi", [(.01, .01), (w - .01, .01), (w - .01, H - .01), (.01, H - .01)], -sb - .066, -sb - .062, "disari_koyu", 0)
+            else:                  # aydinlik bosluguna gerili naylon (pencereden bagimsiz, eskisindeki gibi)
+                with at(0, 0, 0, .001):
+                    banyo_wc.naylon(ad + "_naylon", w - .001, H - .002, -sb - .064, .0045, ek)
+
+
 def build(h):
     _mats()
     supurgelikler(h)
     kartonpiyerler(h)
     esikler(h)
+    pencereler(h)
