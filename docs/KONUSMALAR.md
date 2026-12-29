@@ -328,6 +328,12 @@ Süreç
 - Karar: sitede şifre olmadığı için kapı ve döşeme okuması birlikte günde 40 ile sınırlı.
 - Ders: parkede tahtayı aynalayarak uzatmak kaleydoskop gibi durdu → parçalar birbirine eritilir. Büyük mermer plakayı dikişsiz doku yapmak ek yerlerini bulandırdı → tek büyük karo sayılır.
 
+# Bölüm 6: balkon kapıları ve kapanan açıklıklar (29 Aralık)
+
+- İstek: "balkon kapısını yarım cam değil de tam cam yap". Sonra canlı sitede ekran görüntüsüyle: "salondaki balkon kapısı ve banyodaki direkt karşıdaki pencere duvar örülecek, onları kaldır, kapat. Banyoda kalan diğer pencere ve tuvaletteki pencerede menfez olacak."
+- Yapıldı: balkonlu oda ve mutfak balkon kapısı boydan cam antrasit; mutfaktaki aynı kasalı pencere 0,82 m olduğu için üçe bölünmedi, tek açılır kanat, doğalgaz menfezi camında. Salon balkon kapısı ve banyo kuzey penceresi kapandı; banyo aydınlık penceresi ve tuvalet penceresi kapandı, yerine menfez. Tadilatsız hali eski açıklıkları gösterir.
+- Not: yerleştirme kuralları (`ev.json kapi/pencere`) kapanan açıklıkları hâlâ boşluk sayıyor; eşya o duvara konurken çekinebilir.
+
 # Bölüm 5: gerçek marka katalogları (29 Aralık)
 
 - İstek: "kapı renklerini güzel bir katalogdan seçtirmeni istiyorum, gerçek kataloglardaki renk kodları gibi; pencereler için Fıratpen'in katalog renklerinden; aynı şekilde parkeler, fayanslar her şey için gerçekte kullanılan renkler, şekiller, türler."

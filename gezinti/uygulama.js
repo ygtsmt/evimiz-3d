@@ -298,7 +298,7 @@ function kapiBak(id) {
 }
 const soy = o => o.userData.asil.replace(/^kapi_(mese|cita|wc)_.*/, 'kapi_ahsap');   // her kapinin ahsabi ayri malzeme: hepsi ayni soydan
 const hedef = (o, kapsam) => {
-  const u = o.userData.b, dv = ['duvar', 'kiris'].includes(u.tur), isl = ISLAK.includes(u.oda); if (kapsam === 'bu') return S.yuzey.filter(a => a === o || !dv && (a.userData.b.birim === u.birim && soy(a) === soy(o) || u.tur === 'zemin' && a.userData.b.tur === 'zemin' && a.userData.b.oda === u.oda));
+  const u = o.userData.b, dv = ['duvar', 'kiris'].includes(u.tur), isl = ISLAK.includes(u.oda); if (kapsam === 'bu') return S.yuzey.filter(a => a === o || dv && a.userData.b.oda === u.oda && a.userData.asil === o.userData.asil && /_Kapama_/.test(a.userData.b.birim + u.birim) || !dv && (a.userData.b.birim === u.birim && soy(a) === soy(o) || u.tur === 'zemin' && a.userData.b.tur === 'zemin' && a.userData.b.oda === u.oda));
   return S.yuzey.filter(a => { const b = a.userData.b; if (kapsam === 'oda' && b.oda !== u.oda) return false; if (dv) return ['duvar', 'kiris'].includes(b.tur) && ISLAK.includes(b.oda) === isl && a.userData.asil !== 'reveal' || a === o; if (['zemin', 'tavan'].includes(u.tur)) return b.tur === u.tur && (u.tur === 'tavan' || (['banyo', 'wc'].includes(b.oda) === ['banyo', 'wc'].includes(u.oda))); return soy(a) === soy(o) && b.tur === u.tur; });
 };
 // duvar alt, bordur ve ust diye ayri parcalardir ve her birinin deseni kendi dibinden baslar; yeni kaplama yerden tavana tek sira gitsin

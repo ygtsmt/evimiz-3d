@@ -1,5 +1,5 @@
 {
- "_not": "Yenileme (27 Aralik 2026). Evin acilista gorunen hali budur; 'Tadilatsiz hali' eski hali gosterir. 'eski': yerine yenisi konan Blender birimleri (yenide gizlenir). Yeni birimlerin adi '_Yeni' ile biter (scripts/yenileme.py). 'parke': parke dosenen yuzeyler (birim|malzeme) ve tarif. Pencereler: antrasit, uc esit bolme, orta kanat acilir (banyo/wc tek kanat); mutfak penceresi balkon kapisiyla tek kasa, degismedi. 'kapi': yedi ic kapinin hali (gezinti/kapi.js). kapi_pervaz: kapi kasasi/pervaz eni (m); mutfakta raf kapiya 5,6 cm, 7 cm'lik pervaz rafa giriyordu. Olculer fotograftan tahmindir: siparisten once metreyle olc.",
+ "_not": "Yenileme (27 Aralik 2026). Evin acilista gorunen hali budur; 'Tadilatsiz hali' eski hali gosterir. 'eski': yerine yenisi konan Blender birimleri (yenide gizlenir). Yeni birimlerin adi '_Yeni' ile biter (scripts/yenileme.py). 'parke': parke dosenen yuzeyler (birim|malzeme) ve tarif. Pencereler: antrasit, uc esit bolme, orta kanat acilir (banyo/wc tek kanat); balkon kapilari boydan cam antrasit; mutfakta ayni kasadaki pencere tek acilir kanat (camda dogalgaz menfezi). 'kapi': yedi ic kapinin hali (gezinti/kapi.js). kapi_pervaz: kapi kasasi/pervaz eni (m); mutfakta raf kapiya 5,6 cm, 7 cm'lik pervaz rafa giriyordu. Olculer fotograftan tahmindir: siparisten once metreyle olc. 29 Aralik: salon balkon kapisi ve banyonun kuzey penceresi duvarla kapandi; banyonun aydinlik penceresi ve tuvalet penceresi kapandi, yerlerinde menfez (scripts/yenileme.py KAPANAN).",
  "kapi_pervaz": 0.055,
  "eski": [
   "Salon_Supurgelik",
@@ -33,7 +33,13 @@
   "Pencere_oda3_Kanat",
   "Banyo_Pencere_Kuzey",
   "Banyo_Pencere_Aydinlik",
-  "WC_Pencere_Aydinlik"
+  "WC_Pencere_Aydinlik",
+  "Balkon_Kapisi_salon",
+  "Balkon_Kapisi_oda1",
+  "Balkon_Kapisi_salon_Esik",
+  "Balkon_Kapisi_oda1_Esik",
+  "Mutfak_Balkon_Dogramasi",
+  "Balkon_Kapisi_salon_Kose_Profili"
  ],
  "parke": {
   "yuzey": [
@@ -51,7 +57,8 @@
    "Zemin_koridor_Esik_Banyo_Yeni|laminate",
    "Zemin_koridor_Esik_Wc_Yeni|laminate",
    "Balkon_Kapisi_salon_Esik|laminate",
-   "Balkon_Kapisi_oda1_Esik|laminate"
+   "Balkon_Kapisi_oda1_Esik|laminate",
+   "Balkon_Kapisi_oda1_Esik_Yeni|laminate"
   ],
   "tarif": {
    "id": "m27",
