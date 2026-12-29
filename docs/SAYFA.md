@@ -24,6 +24,11 @@ Units: metres. Plan/Blender coords `(x, y, z up)`; three = `(x, z, -y)`; helper 
 - `dosemepanel.js`: `foto` -> `oku` (`api/doseme`) -> `bulunan` -> `bitir` -> `ayar`; elle yol `isaret`. Zemin ve duvar paneline `parca()` ekler. `uygulama.js` içinde `DOS`, `dosP()`.
 - `dikKay(o)`: banyo ve mutfakta alt duvar, bordür, üst duvar ayrı parçadır; yeni kaplama yerden tavana tek sıra gitsin diye kaydırılır (katalogdaki fayanslar için de).
 
+### Lambalar ve prizler (29 Aralık akşamı)
+- Lamba: `S.lamba[oda]` (oturumluk). `yama()` iki uniform ekler: `lmL` (oda lamba haritası, `ev.json isik.lamba[oda_y|oda_e]`) ve `lmLk`; `lambaUygula(o)` yalnız o yüzeyin odasının lambası açıksa doldurur. Lambaya (tur `isik`) tıklama `lambaDegis(oda)`. Pozlama `pz.lamba` (lamba açıkken). Lamba camı `isima` ile parlar.
+- Priz: `priz.js` `prizKur()` -> `PRIZ`; yer `ev.json prizler`, seri `katalog.json priz`. Parçalar `S.yuzey` içinde (tur `priz`, ışık haritası arkasındaki duvarınki). Kayıt `durum.priz {s, r}`, `durum.prizTek {ad: {s, r}}`. Panel `prizPanel(ad)`.
+- Yeni doğrama birimlerinde (`..._Yeni`) dokulu renk `rot: 0` ile uygulanır: profiller boyuna sürülü, damar profil boyunca.
+
 ### Marka katalogları (29 Aralık)
 - `katalog.json` `malzeme` içinde `marka` alanlı girdiler: `{id, ad, grup, sinif, marka, kod, alt (panelde adın altındaki satır), yaklasik, c, r, d?, n?, w?, h?, rot?}`. Kaynak `data/katalog_kaynak.json`, üreten `scripts/katalog_marka.py`; `scripts/katalog.py` bunları silmez.
 - Yeni sınıflar: `dograma` (pencere ve balkon kapısı çerçevesine tıklayınca, `yuzeyPanel` `ek`), `kapi` (kapı paneli "Katalog renkleri" ve eski kapıyı boyarken).

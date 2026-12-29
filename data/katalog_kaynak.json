@@ -2307,6 +2307,1184 @@
      "not": "kod belirtilmemiş (renk sayfasında yalnızca isim ve koleksiyon var); hex = sayfadaki ekran swatch'ı (akzo-color-banner background-color); ton: açık mavi, 2026 yılın rengi"
     }
    ]
+  },
+  "priz": {
+   "kaynaklar": [
+    {
+     "url": "https://viko.panasonic.com/urunler/anahtar-priz/karre/karre",
+     "tarih": "2026-12-29",
+     "not": "Viko (Panasonic) Karre seri sayfası, Renk filtresi: Beyaz, Krem. viko.com.tr/ewtr.panasonic.com WebFetch'te sertifika hatası verdi; viko.panasonic.com normal TLS doğrulamalı curl ile okundu."
+    },
+    {
+     "url": "https://viko.panasonic.com/urunler/anahtar-priz/karre55",
+     "tarih": "2026-12-29",
+     "not": "Karre 55 seri sayfası: açıklama + Renk filtresi (14 renk)."
+    },
+    {
+     "url": "https://viko.panasonic.com/urunler/anahtar-priz/linnera",
+     "tarih": "2026-12-29",
+     "not": "Linnera seri sayfası: 'köşeli hatlar' açıklaması, Beyaz/Krem."
+    },
+    {
+     "url": "https://viko.panasonic.com/urunler/anahtar-priz/linnera-life",
+     "tarih": "2026-12-29",
+     "not": "Linnera Life seri sayfası: 7 renk."
+    },
+    {
+     "url": "https://www.se.com/tr/tr/product/EPH2970121/",
+     "tarih": "2026-12-29",
+     "not": "Asfora topraklı priz beyaz; renk varyantları ve kodları."
+    },
+    {
+     "url": "https://www.se.com/tr/tr/product/EPH5800121/",
+     "tarih": "2026-12-29",
+     "not": "Asfora tekli çerçeve beyaz; renk varyantları ve kodları."
+    },
+    {
+     "url": "https://www.se.com/tr/tr/product/EPH2900161/",
+     "tarih": "2026-12-29",
+     "not": "Asfora topraklı priz alüminyum."
+    },
+    {
+     "url": "https://www.se.com/lv/lv/about-us/newsroom/news/press-releases/jauna-un-moderna-dizaina-gaismas-sl%C4%93d%C5%BEu-un-kontaktligzdu-s%C4%93rija-%E2%80%93-sedna-design-un-elements-634813e8a72c1a4c6a09a100",
+     "tarih": "2026-12-29",
+     "not": "Schneider Letonya basın bülteni: Sedna Design 4 renk, Elements doku tarifi, kıvrık çerçeve kenarı."
+    },
+    {
+     "url": "https://www.se.com/lt/lt/product/SDD311801/sedna-design-elementsr%C4%97melis-1-profesionalus-baltas",
+     "tarih": "2026-12-29",
+     "not": "Schneider Litvanya Sedna Design & Elements 1'li çerçeve sayfası: tüm renk tonu seçenekleri."
+    },
+    {
+     "url": "https://www.legrand.com.tr/tk/katalog/ofis/anahtar-prizler/valena",
+     "tarih": "2026-12-29",
+     "not": "Legrand Türkiye Valena katalog listesi (157 ürün tarandı); çerçeve renkleri ürün adlarından."
+    },
+    {
+     "url": "https://www.legrand.com.tr/tk/katalog/urunler/valena-tekli-yatay-cerceve-beyaz-774451",
+     "tarih": "2026-12-29",
+     "not": "Valena tekli çerçeve beyaz: RAL 9003 (benzer), 82x82x11 mm, parlak. Bej (774351) RAL 1013, Alüminyum (770151) RAL 7040 sayfaları da okundu."
+    },
+    {
+     "url": "https://www.makel.com.tr/Download/files/2026-1-fiyat-listesi-v3_4933877896.pdf",
+     "tarih": "2026-12-29",
+     "not": "Makel 2026-1 fiyat listesi (resmi PDF). Defne (Manolya-Defne renk tablosu s.27), Lillium Natural Kare çerçeve renk tablosu, s.33 sıva üstü kasa renk tablosu (Defne/Lillium Natural Kare/Mimoza). makel.com.tr HTML sayfaları 403 verdi."
+    },
+    {
+     "url": "https://www.makel.com.tr/download/files/genel-fiyat-listesi-2018_4333257873.pdf",
+     "tarih": "2026-12-29",
+     "not": "Makel 2018-1 genel fiyat listesi (resmi PDF). Mimoza anahtar-priz bölümü (s.58-61) renk kodları ve kordon renkleri."
+    },
+    {
+     "url": "https://ekatalog.gunsanelectric.com/kategori/beyaz-krem-1",
+     "tarih": "2026-12-29",
+     "not": "Günsan resmi e-katalog, Çerçeve > Beyaz/Krem: Eqona Beyaz/Krem/Fildişi Beyazı, Visage Beyaz/Krem."
+    },
+    {
+     "url": "https://ekatalog.gunsanelectric.com/kategori/metalik",
+     "tarih": "2026-12-29",
+     "not": "Günsan e-katalog Çerçeve > Metalik s.1-2 (Eqona Mocha/Metalik Siyah/Metalik Bej/Füme/Gümüş)."
+    },
+    {
+     "url": "https://ekatalog.gunsanelectric.com/kategori/metalik?tp=2",
+     "tarih": "2026-12-29",
+     "not": "Metalik s.2."
+    },
+    {
+     "url": "https://ekatalog.gunsanelectric.com/kategori/noble-inox",
+     "tarih": "2026-12-29",
+     "not": "Eqona Noble Inox: Bronz/Siyah/Gümüş."
+    },
+    {
+     "url": "https://ekatalog.gunsanelectric.com/kategori/noble-pleksi",
+     "tarih": "2026-12-29",
+     "not": "Eqona Noble Pleksi: Siyah/Beyaz/Kese Kağıdı."
+    },
+    {
+     "url": "https://ekatalog.gunsanelectric.com/kategori/noble-ahsap",
+     "tarih": "2026-12-29",
+     "not": "Eqona Noble Ahşap: Kiraz/Bambu/Ceviz."
+    },
+    {
+     "url": "https://ekatalog.gunsanelectric.com/kategori/ambiance-1",
+     "tarih": "2026-12-29",
+     "not": "Visage Ambiance: Mocha/Metalik Siyah/Metalik Bej/Füme/Gümüş."
+    },
+    {
+     "url": "https://ekatalog.gunsanelectric.com/kategori/amazon-1",
+     "tarih": "2026-12-29",
+     "not": "Visage Amazon: Akçaağaç/Ceviz."
+    },
+    {
+     "url": "https://ekatalog.gunsanelectric.com/kategori/design-plastik",
+     "tarih": "2026-12-29",
+     "not": "Radius Design Plastik çerçeve gövde renkleri."
+    },
+    {
+     "url": "https://ekatalog.gunsanelectric.com/kategori/elements-dogal-tas",
+     "tarih": "2026-12-29",
+     "not": "Radius Elements Doğal Taş çerçeveler (aynı gövde renkleri + taş renkleri)."
+    },
+    {
+     "url": "https://online.gunsanelectric.com/urun/gunsan-eqona-beyaz-anahtar",
+     "tarih": "2026-12-29",
+     "not": "Günsan resmi online mağaza: Eqona Beyaz/Krem/Metalik Bej/Metalik Siyah/Füme seçenekleri, stok kodu."
+    }
+   ],
+   "seriler": [
+    {
+     "marka": "Viko",
+     "seri": "Karre",
+     "cerceve": "kare",
+     "bicim_tahmini": true,
+     "kaynak": "https://viko.panasonic.com/urunler/anahtar-priz/karre/karre",
+     "not": "Resmi sayfa çerçeve biçimini tarif etmiyor; seri adı ve bilinen tasarım dili (hafif yumuşatılmış köşeli kare) üzerinden tahmin. Renk listesi seri sayfasındaki Renk filtresi.",
+     "renkler": [
+      {
+       "ad": "Beyaz",
+       "kod": null,
+       "hex": "#f2f2ef",
+       "yaklasik": true,
+       "kaynak": "https://viko.panasonic.com/urunler/anahtar-priz/karre/karre",
+       "not": "kod belirtilmemiş"
+      },
+      {
+       "ad": "Krem",
+       "kod": null,
+       "hex": "#ece3cf",
+       "yaklasik": true,
+       "kaynak": "https://viko.panasonic.com/urunler/anahtar-priz/karre/karre",
+       "not": "kod belirtilmemiş"
+      }
+     ]
+    },
+    {
+     "marka": "Viko",
+     "seri": "Karre 55",
+     "cerceve": "ince",
+     "bicim_tahmini": false,
+     "kaynak": "https://viko.panasonic.com/urunler/anahtar-priz/karre55",
+     "not": "Türkiye'de 'Karre Plus' adıyla ayrı bir seri görünmüyor; Viko sitesindeki karşılığı Karre 55. Resmi açıklama: 'ince formu, genişletilmiş düğme/kapak alanı, zarif ve minimal çizgileri'. Renkler seri sayfasındaki Renk filtresinden; ahşap/metal tonların (Kiraz, Ceviz, Kayın, Gold, Krom, Saten) yalnızca çerçevelerde olması muhtemel, ürün bazında doğrulanmadı.",
+     "renkler": [
+      {
+       "ad": "Beyaz",
+       "kod": null,
+       "hex": "#f2f2ef",
+       "yaklasik": true,
+       "kaynak": "https://viko.panasonic.com/urunler/anahtar-priz/karre55",
+       "not": "kod belirtilmemiş"
+      },
+      {
+       "ad": "Krem",
+       "kod": null,
+       "hex": "#ece3cf",
+       "yaklasik": true,
+       "kaynak": "https://viko.panasonic.com/urunler/anahtar-priz/karre55",
+       "not": "kod belirtilmemiş"
+      },
+      {
+       "ad": "Gümüş",
+       "kod": null,
+       "hex": "#b8b9bb",
+       "yaklasik": true,
+       "kaynak": "https://viko.panasonic.com/urunler/anahtar-priz/karre55",
+       "not": "kod belirtilmemiş"
+      },
+      {
+       "ad": "Siyah",
+       "kod": null,
+       "hex": "#1b1b1c",
+       "yaklasik": true,
+       "kaynak": "https://viko.panasonic.com/urunler/anahtar-priz/karre55",
+       "not": "kod belirtilmemiş"
+      },
+      {
+       "ad": "Füme",
+       "kod": null,
+       "hex": "#5a5b5e",
+       "yaklasik": true,
+       "kaynak": "https://viko.panasonic.com/urunler/anahtar-priz/karre55",
+       "not": "kod belirtilmemiş"
+      },
+      {
+       "ad": "Metalik Beyaz",
+       "kod": null,
+       "hex": "#e9e9e6",
+       "yaklasik": true,
+       "kaynak": "https://viko.panasonic.com/urunler/anahtar-priz/karre55",
+       "not": "kod belirtilmemiş"
+      },
+      {
+       "ad": "Saten",
+       "kod": null,
+       "hex": "#c9c6bf",
+       "yaklasik": true,
+       "kaynak": "https://viko.panasonic.com/urunler/anahtar-priz/karre55",
+       "not": "kod belirtilmemiş"
+      },
+      {
+       "ad": "Bronz",
+       "kod": null,
+       "hex": "#8c6a46",
+       "yaklasik": true,
+       "kaynak": "https://viko.panasonic.com/urunler/anahtar-priz/karre55",
+       "not": "kod belirtilmemiş"
+      },
+      {
+       "ad": "Antrasit",
+       "kod": null,
+       "hex": "#3c3d40",
+       "yaklasik": true,
+       "kaynak": "https://viko.panasonic.com/urunler/anahtar-priz/karre55",
+       "not": "kod belirtilmemiş"
+      },
+      {
+       "ad": "Kiraz",
+       "kod": null,
+       "hex": "#8a4b32",
+       "yaklasik": true,
+       "kaynak": "https://viko.panasonic.com/urunler/anahtar-priz/karre55",
+       "not": "kod belirtilmemiş; ahşap tonu"
+      },
+      {
+       "ad": "Ceviz",
+       "kod": null,
+       "hex": "#5e3f2a",
+       "yaklasik": true,
+       "kaynak": "https://viko.panasonic.com/urunler/anahtar-priz/karre55",
+       "not": "kod belirtilmemiş; ahşap tonu"
+      },
+      {
+       "ad": "Kayın",
+       "kod": null,
+       "hex": "#d2a978",
+       "yaklasik": true,
+       "kaynak": "https://viko.panasonic.com/urunler/anahtar-priz/karre55",
+       "not": "kod belirtilmemiş; ahşap tonu"
+      },
+      {
+       "ad": "Gold",
+       "kod": null,
+       "hex": "#c9a55a",
+       "yaklasik": true,
+       "kaynak": "https://viko.panasonic.com/urunler/anahtar-priz/karre55",
+       "not": "kod belirtilmemiş"
+      },
+      {
+       "ad": "Krom",
+       "kod": null,
+       "hex": "#c7c9cc",
+       "yaklasik": true,
+       "kaynak": "https://viko.panasonic.com/urunler/anahtar-priz/karre55",
+       "not": "kod belirtilmemiş"
+      }
+     ]
+    },
+    {
+     "marka": "Viko",
+     "seri": "Linnera",
+     "cerceve": "kare",
+     "bicim_tahmini": false,
+     "kaynak": "https://viko.panasonic.com/urunler/anahtar-priz/linnera",
+     "not": "Resmi açıklama: 'Köşeli Hatları Sevenlere Özel ... dekorasyonlarda köşeli hatlara öncelik verenler için tasarlandı.'",
+     "renkler": [
+      {
+       "ad": "Beyaz",
+       "kod": null,
+       "hex": "#f2f2ef",
+       "yaklasik": true,
+       "kaynak": "https://viko.panasonic.com/urunler/anahtar-priz/linnera",
+       "not": "kod belirtilmemiş"
+      },
+      {
+       "ad": "Krem",
+       "kod": null,
+       "hex": "#ece3cf",
+       "yaklasik": true,
+       "kaynak": "https://viko.panasonic.com/urunler/anahtar-priz/linnera",
+       "not": "kod belirtilmemiş"
+      }
+     ]
+    },
+    {
+     "marka": "Viko",
+     "seri": "Linnera Life",
+     "cerceve": "kare",
+     "bicim_tahmini": true,
+     "kaynak": "https://viko.panasonic.com/urunler/anahtar-priz/linnera-life",
+     "not": "Sayfa biçimi tarif etmiyor; Linnera ailesinin 'köşeli hatlar' dili üzerinden tahmin.",
+     "renkler": [
+      {
+       "ad": "Granit Gri",
+       "kod": null,
+       "hex": "#7d7f80",
+       "yaklasik": true,
+       "kaynak": "https://viko.panasonic.com/urunler/anahtar-priz/linnera-life",
+       "not": "kod belirtilmemiş"
+      },
+      {
+       "ad": "Sedef Beyazı",
+       "kod": null,
+       "hex": "#efece4",
+       "yaklasik": true,
+       "kaynak": "https://viko.panasonic.com/urunler/anahtar-priz/linnera-life",
+       "not": "kod belirtilmemiş"
+      },
+      {
+       "ad": "Antrasit",
+       "kod": null,
+       "hex": "#3c3d40",
+       "yaklasik": true,
+       "kaynak": "https://viko.panasonic.com/urunler/anahtar-priz/linnera-life",
+       "not": "kod belirtilmemiş"
+      },
+      {
+       "ad": "Gece Siyahı",
+       "kod": null,
+       "hex": "#161618",
+       "yaklasik": true,
+       "kaynak": "https://viko.panasonic.com/urunler/anahtar-priz/linnera-life",
+       "not": "kod belirtilmemiş"
+      },
+      {
+       "ad": "Metalik Beyaz",
+       "kod": null,
+       "hex": "#e9e9e6",
+       "yaklasik": true,
+       "kaynak": "https://viko.panasonic.com/urunler/anahtar-priz/linnera-life",
+       "not": "kod belirtilmemiş"
+      },
+      {
+       "ad": "Gümüş",
+       "kod": null,
+       "hex": "#b8b9bb",
+       "yaklasik": true,
+       "kaynak": "https://viko.panasonic.com/urunler/anahtar-priz/linnera-life",
+       "not": "kod belirtilmemiş"
+      },
+      {
+       "ad": "Bronz",
+       "kod": null,
+       "hex": "#8c6a46",
+       "yaklasik": true,
+       "kaynak": "https://viko.panasonic.com/urunler/anahtar-priz/linnera-life",
+       "not": "kod belirtilmemiş"
+      }
+     ]
+    },
+    {
+     "marka": "Schneider Electric",
+     "seri": "Asfora",
+     "cerceve": "yuvarlak",
+     "bicim_tahmini": true,
+     "kaynak": "https://www.se.com/tr/tr/product/EPH2970121/",
+     "not": "se.com/tr ürün sayfaları çerçeve biçimini tarif etmiyor; bilinen tasarım dili (yumuşak köşeli kare) üzerinden tahmin. 6 renk, topraklı priz ve tekli çerçeve sayfalarının varyant listelerinde görüldü. Ürün kodlarının son 3 hanesi renkle eşleşiyor gibi (121 beyaz, 123 krem, 161 alüminyum, 162 çelik, 169 bronz, 171 antrasit) ama sitede renk kodu olarak belirtilmiyor.",
+     "renkler": [
+      {
+       "ad": "Beyaz",
+       "kod": null,
+       "hex": "#f2f2ef",
+       "yaklasik": true,
+       "kaynak": "https://www.se.com/tr/tr/product/EPH2970121/",
+       "not": "kod belirtilmemiş; örnek ürün: topraklı priz EPH2970121, tekli çerçeve EPH5800121"
+      },
+      {
+       "ad": "Krem",
+       "kod": null,
+       "hex": "#ece3cf",
+       "yaklasik": true,
+       "kaynak": "https://www.se.com/tr/tr/product/EPH2970121/",
+       "not": "kod belirtilmemiş; örnek ürün: topraklı priz EPH2970123, tekli çerçeve EPH5800123"
+      },
+      {
+       "ad": "Alüminyum",
+       "kod": null,
+       "hex": "#b8b9bb",
+       "yaklasik": true,
+       "kaynak": "https://www.se.com/tr/tr/product/EPH2900161/",
+       "not": "kod belirtilmemiş; örnek ürün: topraklı priz EPH2900161, tekli çerçeve EPH5800161"
+      },
+      {
+       "ad": "Çelik",
+       "kod": null,
+       "hex": "#8f9296",
+       "yaklasik": true,
+       "kaynak": "https://www.se.com/tr/tr/product/EPH2970121/",
+       "not": "kod belirtilmemiş; örnek ürün: topraklı priz EPH2900162, tekli çerçeve EPH5800162"
+      },
+      {
+       "ad": "Bronz",
+       "kod": null,
+       "hex": "#7f6146",
+       "yaklasik": true,
+       "kaynak": "https://www.se.com/tr/tr/product/EPH2970121/",
+       "not": "kod belirtilmemiş; örnek ürün: topraklı priz EPH2900169, tekli çerçeve EPH5800169"
+      },
+      {
+       "ad": "Antrasit",
+       "kod": null,
+       "hex": "#3c3d40",
+       "yaklasik": true,
+       "kaynak": "https://www.se.com/tr/tr/product/EPH2970121/",
+       "not": "kod belirtilmemiş; örnek ürün: topraklı priz EPH2900171, tekli çerçeve EPH5800171"
+      }
+     ]
+    },
+    {
+     "marka": "Schneider Electric",
+     "seri": "Sedna Design",
+     "cerceve": "yuvarlak",
+     "bicim_tahmini": true,
+     "kaynak": "https://www.se.com/lv/lv/about-us/newsroom/news/press-releases/jauna-un-moderna-dizaina-gaismas-sl%C4%93d%C5%BEu-un-kontaktligzdu-s%C4%93rija-%E2%80%93-sedna-design-un-elements-634813e8a72c1a4c6a09a100",
+     "not": "se.com/tr'de Sedna bulunamadı (TR ürün sayfası istekleri 'Tüm Ürünler'e düşüyor); Türkiye'de resmi olarak satıldığı doğrulanamadı. Renkler Schneider Letonya basın bülteninden ('baltā, bēšā, antracīta un alumīnija'); Türkçe adlar çeviri, resmi TR adı değil. Bülten: çerçeve kenarları 'duvara doğru kıvrık'; biçim sınıfı tahmin.",
+     "renkler": [
+      {
+       "ad": "Beyaz",
+       "kod": null,
+       "hex": "#f2f2ef",
+       "yaklasik": true,
+       "kaynak": "https://www.se.com/lv/lv/about-us/newsroom/news/press-releases/jauna-un-moderna-dizaina-gaismas-sl%C4%93d%C5%BEu-un-kontaktligzdu-s%C4%93rija-%E2%80%93-sedna-design-un-elements-634813e8a72c1a4c6a09a100",
+       "not": "kod belirtilmemiş; örnek ürün: 1'li çerçeve SDD311801 (se.com/lt)"
+      },
+      {
+       "ad": "Bej",
+       "kod": null,
+       "hex": "#e4d8c0",
+       "yaklasik": true,
+       "kaynak": "https://www.se.com/lv/lv/about-us/newsroom/news/press-releases/jauna-un-moderna-dizaina-gaismas-sl%C4%93d%C5%BEu-un-kontaktligzdu-s%C4%93rija-%E2%80%93-sedna-design-un-elements-634813e8a72c1a4c6a09a100",
+       "not": "kod belirtilmemiş"
+      },
+      {
+       "ad": "Antrasit",
+       "kod": null,
+       "hex": "#3c3d40",
+       "yaklasik": true,
+       "kaynak": "https://www.se.com/lv/lv/about-us/newsroom/news/press-releases/jauna-un-moderna-dizaina-gaismas-sl%C4%93d%C5%BEu-un-kontaktligzdu-s%C4%93rija-%E2%80%93-sedna-design-un-elements-634813e8a72c1a4c6a09a100",
+       "not": "kod belirtilmemiş"
+      },
+      {
+       "ad": "Alüminyum",
+       "kod": null,
+       "hex": "#b8b9bb",
+       "yaklasik": true,
+       "kaynak": "https://www.se.com/lv/lv/about-us/newsroom/news/press-releases/jauna-un-moderna-dizaina-gaismas-sl%C4%93d%C5%BEu-un-kontaktligzdu-s%C4%93rija-%E2%80%93-sedna-design-un-elements-634813e8a72c1a4c6a09a100",
+       "not": "kod belirtilmemiş; örnek ürün: 1'li çerçeve SDD313801 (se.com/lt)"
+      }
+     ]
+    },
+    {
+     "marka": "Schneider Electric",
+     "seri": "Sedna Elements",
+     "cerceve": "yuvarlak",
+     "bicim_tahmini": true,
+     "kaynak": "https://www.se.com/lt/lt/product/SDD311801/sedna-design-elementsr%C4%97melis-1-profesionalus-baltas",
+     "not": "Türkiye'de satıldığı doğrulanamadı. Renk/doku adları se.com/lt çerçeve sayfasındaki renk tonu seçeneklerinden (Litvanca), Design renkleri çıkarıldı; Türkçe adlar çeviri. Letonya bülteni: 'düz ve kavisli formların karışımı', ahşap/beton/metal/cam taklidi.",
+     "renkler": [
+      {
+       "ad": "Huş Ağacı",
+       "kod": null,
+       "hex": "#d9c4a0",
+       "yaklasik": true,
+       "kaynak": "https://www.se.com/lt/lt/product/SDD311801/sedna-design-elementsr%C4%97melis-1-profesionalus-baltas",
+       "not": "kod belirtilmemiş; orijinal: 'Beržo medienos'"
+      },
+      {
+       "ad": "Wenge Ahşap",
+       "kod": null,
+       "hex": "#4a3426",
+       "yaklasik": true,
+       "kaynak": "https://www.se.com/lt/lt/product/SDD311801/sedna-design-elementsr%C4%97melis-1-profesionalus-baltas",
+       "not": "kod belirtilmemiş; orijinal: 'Mediena venge'; örnek ürün SDD381801U"
+      },
+      {
+       "ad": "Füme Cam",
+       "kod": null,
+       "hex": "#4a4844",
+       "yaklasik": true,
+       "kaynak": "https://www.se.com/lt/lt/product/SDD311801/sedna-design-elementsr%C4%97melis-1-profesionalus-baltas",
+       "not": "kod belirtilmemiş; orijinal: 'Dūminis stiklas'"
+      },
+      {
+       "ad": "Koyu Cam",
+       "kod": null,
+       "hex": "#1f2022",
+       "yaklasik": true,
+       "kaynak": "https://www.se.com/lt/lt/product/SDD311801/sedna-design-elementsr%C4%97melis-1-profesionalus-baltas",
+       "not": "kod belirtilmemiş; orijinal: 'Tamsus stiklas'"
+      },
+      {
+       "ad": "Şeffaf Cam",
+       "kod": null,
+       "hex": "#e6ebea",
+       "yaklasik": true,
+       "kaynak": "https://www.se.com/lt/lt/product/SDD311801/sedna-design-elementsr%C4%97melis-1-profesionalus-baltas",
+       "not": "kod belirtilmemiş; orijinal: 'Skaidrus stiklas'; örnek ürün SDD360801"
+      },
+      {
+       "ad": "Gri Taş",
+       "kod": null,
+       "hex": "#8a8a86",
+       "yaklasik": true,
+       "kaynak": "https://www.se.com/lt/lt/product/SDD311801/sedna-design-elementsr%C4%97melis-1-profesionalus-baltas",
+       "not": "kod belirtilmemiş; orijinal: 'Pilkas akmuo'"
+      },
+      {
+       "ad": "Kumtaşı",
+       "kod": null,
+       "hex": "#c9b28f",
+       "yaklasik": true,
+       "kaynak": "https://www.se.com/lt/lt/product/SDD311801/sedna-design-elementsr%C4%97melis-1-profesionalus-baltas",
+       "not": "kod belirtilmemiş; orijinal: 'Smiltainis'"
+      },
+      {
+       "ad": "Fırçalanmış Alüminyum",
+       "kod": null,
+       "hex": "#a9abad",
+       "yaklasik": true,
+       "kaynak": "https://www.se.com/lt/lt/product/SDD311801/sedna-design-elementsr%C4%97melis-1-profesionalus-baltas",
+       "not": "kod belirtilmemiş; orijinal: 'Šlifuotas aliuminis'"
+      },
+      {
+       "ad": "Fırçalanmış Titanyum",
+       "kod": null,
+       "hex": "#7b7a78",
+       "yaklasik": true,
+       "kaynak": "https://www.se.com/lt/lt/product/SDD311801/sedna-design-elementsr%C4%97melis-1-profesionalus-baltas",
+       "not": "kod belirtilmemiş; orijinal: 'Šlifuoto titano'"
+      }
+     ]
+    },
+    {
+     "marka": "Legrand",
+     "seri": "Valena",
+     "cerceve": "yuvarlak",
+     "bicim_tahmini": true,
+     "kaynak": "https://www.legrand.com.tr/tk/katalog/ofis/anahtar-prizler/valena",
+     "not": "legrand.com.tr'de yalnızca klasik Valena var; Valena Life / Valena Allure Türkiye sitesinde listelenmiyor. Çerçeve ölçüsü 82x82x11 mm, parlak yüzey, plastik. Sitede biçim tarifi yok; yumuşak köşeli kare (tahmin). Kodlar sitedeki 'RAL numarası (benzer)' alanı.",
+     "renkler": [
+      {
+       "ad": "Beyaz",
+       "kod": "RAL 9003",
+       "hex": "#f1f1ee",
+       "yaklasik": true,
+       "kaynak": "https://www.legrand.com.tr/tk/katalog/urunler/valena-tekli-yatay-cerceve-beyaz-774451",
+       "not": "RAL numarası (benzer); örnek: tekli çerçeve 774451"
+      },
+      {
+       "ad": "Bej",
+       "kod": "RAL 1013",
+       "hex": "#e3d9c6",
+       "yaklasik": true,
+       "kaynak": "https://www.legrand.com.tr/tk/katalog/urunler/valena-tekli-yatay-cerceve-bej-774351",
+       "not": "RAL numarası (benzer); örnek: tekli çerçeve 774351"
+      },
+      {
+       "ad": "Alüminyum",
+       "kod": "RAL 7040",
+       "hex": "#9da1aa",
+       "yaklasik": true,
+       "kaynak": "https://www.legrand.com.tr/tk/katalog/urunler/valena-tekli-yatay-cerceve-aluminyum-770151",
+       "not": "RAL numarası (benzer); örnek: tekli çerçeve 770151"
+      },
+      {
+       "ad": "Beyaz/Gümüş bantlı",
+       "kod": "RAL 9003",
+       "hex": "#f1f1ee",
+       "yaklasik": true,
+       "kaynak": "https://www.legrand.com.tr/tk/katalog/urunler/valena-tekli-yatay-cerceve-beyazgumus-bantli-770491",
+       "not": "Yalnızca çerçeve; beyaz gövde + gümüş dekor bandı; örnek 770491"
+      },
+      {
+       "ad": "Bej/Altın bantlı",
+       "kod": "RAL 1013",
+       "hex": "#e3d9c6",
+       "yaklasik": true,
+       "kaynak": "https://www.legrand.com.tr/tk/katalog/urunler/valena-tekli-yatay-cerceve-bejaltin-bantli-774151",
+       "not": "Yalnızca çerçeve; bej gövde + altın dekor bandı; örnek 774151"
+      },
+      {
+       "ad": "Alüminyum/Gümüş bantlı",
+       "kod": "RAL 7040",
+       "hex": "#9da1aa",
+       "yaklasik": true,
+       "kaynak": "https://www.legrand.com.tr/tk/katalog/urunler/valena-tekli-yatay-cerceve-aluminyumgumus-bantli-770351",
+       "not": "Yalnızca çerçeve; alüminyum gövde + gümüş dekor bandı; örnek 770351"
+      },
+      {
+       "ad": "Kristal bantlı",
+       "kod": "RAL 9003",
+       "hex": "#f1f1ee",
+       "yaklasik": true,
+       "kaynak": "https://www.legrand.com.tr/tk/katalog/urunler/valena-tekli-yatay-cerceve-kristal-bantli-774461",
+       "not": "Yalnızca çerçeve; gövde rengi 'Beyaz' + kristal (şeffaf) dekor bandı; örnek 774461"
+      }
+     ]
+    },
+    {
+     "marka": "Makel",
+     "seri": "Defne",
+     "cerceve": "yuvarlak",
+     "bicim_tahmini": true,
+     "kaynak": "https://www.makel.com.tr/Download/files/2026-1-fiyat-listesi-v3_4933877896.pdf",
+     "not": "Renk kodları ürün kodundaki 'xxx' yerine yazılır (örn. 43 xxx 001). Tablo Manolya ile ortak; Klasik Füme/Klasik Siyah'ın Defne çerçevede bulunduğu ayrıca doğrulanamadı. Makel HTML sayfaları 403 verdi, çerçeve biçimi görülemedi.",
+     "renkler": [
+      {
+       "ad": "Beyaz",
+       "kod": "001",
+       "hex": "#f5f5f2",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/Download/files/2026-1-fiyat-listesi-v3_4933877896.pdf",
+       "not": "Manolya-Defne ortak renk tablosu (2026-1 fiyat listesi s.27); Defne çerçeve fiyat sütunları Beyaz-Krem / Siyah-E.Füme / Renkli"
+      },
+      {
+       "ad": "Krem",
+       "kod": "010",
+       "hex": "#ece3cf",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/Download/files/2026-1-fiyat-listesi-v3_4933877896.pdf",
+       "not": "Manolya-Defne ortak renk tablosu (2026-1 fiyat listesi s.27); Defne çerçeve fiyat sütunları Beyaz-Krem / Siyah-E.Füme / Renkli"
+      },
+      {
+       "ad": "Metalik Gümüş",
+       "kod": "065",
+       "hex": "#b9bcbf",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/Download/files/2026-1-fiyat-listesi-v3_4933877896.pdf",
+       "not": "Manolya-Defne ortak renk tablosu (2026-1 fiyat listesi s.27); Defne çerçeve fiyat sütunları Beyaz-Krem / Siyah-E.Füme / Renkli"
+      },
+      {
+       "ad": "Dore",
+       "kod": "057",
+       "hex": "#c9a86a",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/Download/files/2026-1-fiyat-listesi-v3_4933877896.pdf",
+       "not": "Manolya-Defne ortak renk tablosu (2026-1 fiyat listesi s.27); Defne çerçeve fiyat sütunları Beyaz-Krem / Siyah-E.Füme / Renkli"
+      },
+      {
+       "ad": "Yeşil",
+       "kod": "052",
+       "hex": "#8a8574",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/Download/files/2026-1-fiyat-listesi-v3_4933877896.pdf",
+       "not": "Manolya-Defne ortak renk tablosu (2026-1 fiyat listesi s.27); Defne çerçeve fiyat sütunları Beyaz-Krem / Siyah-E.Füme / Renkli; katalog görselinde gri-yeşil/haki tonda"
+      },
+      {
+       "ad": "Füme",
+       "kod": "050",
+       "hex": "#5a5a5c",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/Download/files/2026-1-fiyat-listesi-v3_4933877896.pdf",
+       "not": "Manolya-Defne ortak renk tablosu (2026-1 fiyat listesi s.27); Defne çerçeve fiyat sütunları Beyaz-Krem / Siyah-E.Füme / Renkli"
+      },
+      {
+       "ad": "İnci",
+       "kod": "100",
+       "hex": "#f1ede4",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/Download/files/2026-1-fiyat-listesi-v3_4933877896.pdf",
+       "not": "Manolya-Defne ortak renk tablosu (2026-1 fiyat listesi s.27); Defne çerçeve fiyat sütunları Beyaz-Krem / Siyah-E.Füme / Renkli"
+      },
+      {
+       "ad": "Boyalı Siyah",
+       "kod": "054",
+       "hex": "#1f1f1f",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/Download/files/2026-1-fiyat-listesi-v3_4933877896.pdf",
+       "not": "Manolya-Defne ortak renk tablosu (2026-1 fiyat listesi s.27); Defne çerçeve fiyat sütunları Beyaz-Krem / Siyah-E.Füme / Renkli"
+      },
+      {
+       "ad": "E. Siyah",
+       "kod": "111",
+       "hex": "#151515",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/Download/files/2026-1-fiyat-listesi-v3_4933877896.pdf",
+       "not": "Manolya-Defne ortak renk tablosu (2026-1 fiyat listesi s.27); Defne çerçeve fiyat sütunları Beyaz-Krem / Siyah-E.Füme / Renkli"
+      },
+      {
+       "ad": "E. Füme",
+       "kod": "274",
+       "hex": "#3e3e40",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/Download/files/2026-1-fiyat-listesi-v3_4933877896.pdf",
+       "not": "Manolya-Defne ortak renk tablosu (2026-1 fiyat listesi s.27); Defne çerçeve fiyat sütunları Beyaz-Krem / Siyah-E.Füme / Renkli"
+      },
+      {
+       "ad": "Klasik Füme",
+       "kod": "276",
+       "hex": "#4a4a4c",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/Download/files/2026-1-fiyat-listesi-v3_4933877896.pdf",
+       "not": "Manolya-Defne ortak renk tablosu (2026-1 fiyat listesi s.27); Defne çerçeve fiyat sütunları Beyaz-Krem / Siyah-E.Füme / Renkli; Manolya'ya özgü olabilir"
+      },
+      {
+       "ad": "Klasik Siyah",
+       "kod": "275",
+       "hex": "#1a1a1a",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/Download/files/2026-1-fiyat-listesi-v3_4933877896.pdf",
+       "not": "Manolya-Defne ortak renk tablosu (2026-1 fiyat listesi s.27); Defne çerçeve fiyat sütunları Beyaz-Krem / Siyah-E.Füme / Renkli; Manolya'ya özgü olabilir"
+      },
+      {
+       "ad": "Antrasit",
+       "kod": "086",
+       "hex": "#3b3d40",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/Download/files/2026-1-fiyat-listesi-v3_4933877896.pdf",
+       "not": "Kod, 2026-1 listesi s.33 Sıva Üstü Defne Kasa renk tablosundan (Defne/Lillium Natural Kare 'xxx' sütunu)"
+      }
+     ]
+    },
+    {
+     "marka": "Makel",
+     "seri": "Mimoza",
+     "cerceve": "yuvarlak",
+     "bicim_tahmini": true,
+     "kaynak": "https://www.makel.com.tr/download/files/genel-fiyat-listesi-2018_4333257873.pdf",
+     "not": "2026-1 listesinde Mimoza anahtar-priz bölümü yok (yalnız sıva üstü kasa); renkler 2018 listesi Mimoza bölümünden. Kordonsuz: Beyaz/Krem; Kordonlu: Kök Meşe/Kök Ceviz/Antrasit/Metalik Gümüş. Ayrıca çerçeveye takılan renkli/boyalı/varak kordonlar (örn. 10321 Beyaz, 10329 Siyah, 10311 Varak Gold) var. Biçim, katalog ürün görsellerinden (yumuşak köşeli) tahmin.",
+     "renkler": [
+      {
+       "ad": "Beyaz",
+       "kod": "001",
+       "hex": "#f5f5f2",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/download/files/genel-fiyat-listesi-2018_4333257873.pdf",
+       "not": "Kordonsuz; tek haneli 'x' kodu 2"
+      },
+      {
+       "ad": "Krem",
+       "kod": "010",
+       "hex": "#ece3cf",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/download/files/genel-fiyat-listesi-2018_4333257873.pdf",
+       "not": "Kordonsuz; tek haneli 'x' kodu 3"
+      },
+      {
+       "ad": "Kök Meşe",
+       "kod": "037",
+       "hex": "#b8894f",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/download/files/genel-fiyat-listesi-2018_4333257873.pdf",
+       "not": "Kordonlu; tek haneli 'x' kodu 2"
+      },
+      {
+       "ad": "Kök Ceviz",
+       "kod": "038",
+       "hex": "#6e4a2e",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/download/files/genel-fiyat-listesi-2018_4333257873.pdf",
+       "not": "Kordonlu; tek haneli 'x' kodu 0"
+      },
+      {
+       "ad": "Antrasit",
+       "kod": "034",
+       "hex": "#3b3d40",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/download/files/genel-fiyat-listesi-2018_4333257873.pdf",
+       "not": "Kordonlu; tek haneli 'x' kodu 8"
+      },
+      {
+       "ad": "Metalik Gümüş",
+       "kod": "036",
+       "hex": "#b9bcbf",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/download/files/genel-fiyat-listesi-2018_4333257873.pdf",
+       "not": "Kordonlu; tek haneli 'x' kodu 6"
+      },
+      {
+       "ad": "Füme",
+       "kod": "56",
+       "hex": "#5a5a5c",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/Download/files/2026-1-fiyat-listesi-v3_4933877896.pdf",
+       "not": "Yalnız 2026-1 s.33 Sıva Üstü Mimoza Kasa tablosunda ('xx' kodu); aynı tabloda Beyaz 10, Krem 60, Yeşil 58, Antrasit 96, Metalik Gümüş 97"
+      },
+      {
+       "ad": "Yeşil",
+       "kod": "58",
+       "hex": "#8a8574",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/Download/files/2026-1-fiyat-listesi-v3_4933877896.pdf",
+       "not": "Yalnız 2026-1 s.33 Sıva Üstü Mimoza Kasa tablosunda ('xx' kodu)"
+      }
+     ]
+    },
+    {
+     "marka": "Makel",
+     "seri": "Lillium Natural Kare",
+     "cerceve": "kare",
+     "bicim_tahmini": false,
+     "kaynak": "https://www.makel.com.tr/Download/files/2026-1-fiyat-listesi-v3_4933877896.pdf",
+     "not": "Biçim seri adındaki 'Kare'den. Renkler 2026-1 listesi 'LILLIUM NATURAL KARE ÇERÇEVELER' tablosundan; modüller beyaz ve krem tuş/kapaklı.",
+     "renkler": [
+      {
+       "ad": "Beyaz",
+       "kod": "001",
+       "hex": "#f5f5f2",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/Download/files/2026-1-fiyat-listesi-v3_4933877896.pdf",
+       "not": ""
+      },
+      {
+       "ad": "Krem",
+       "kod": "010",
+       "hex": "#ece3cf",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/Download/files/2026-1-fiyat-listesi-v3_4933877896.pdf",
+       "not": ""
+      },
+      {
+       "ad": "Metalik Gümüş",
+       "kod": "065",
+       "hex": "#b9bcbf",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/Download/files/2026-1-fiyat-listesi-v3_4933877896.pdf",
+       "not": ""
+      },
+      {
+       "ad": "Dore",
+       "kod": "057",
+       "hex": "#c9a86a",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/Download/files/2026-1-fiyat-listesi-v3_4933877896.pdf",
+       "not": ""
+      },
+      {
+       "ad": "Yeşil",
+       "kod": "052",
+       "hex": "#8a8574",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/Download/files/2026-1-fiyat-listesi-v3_4933877896.pdf",
+       "not": ""
+      },
+      {
+       "ad": "Füme",
+       "kod": "050",
+       "hex": "#5a5a5c",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/Download/files/2026-1-fiyat-listesi-v3_4933877896.pdf",
+       "not": ""
+      },
+      {
+       "ad": "Boyalı Siyah",
+       "kod": "054",
+       "hex": "#1f1f1f",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/Download/files/2026-1-fiyat-listesi-v3_4933877896.pdf",
+       "not": ""
+      },
+      {
+       "ad": "E. Siyah",
+       "kod": "111",
+       "hex": "#151515",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/Download/files/2026-1-fiyat-listesi-v3_4933877896.pdf",
+       "not": ""
+      },
+      {
+       "ad": "İnci",
+       "kod": "100",
+       "hex": "#f1ede4",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/Download/files/2026-1-fiyat-listesi-v3_4933877896.pdf",
+       "not": ""
+      },
+      {
+       "ad": "E.Füme",
+       "kod": "274",
+       "hex": "#3e3e40",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/Download/files/2026-1-fiyat-listesi-v3_4933877896.pdf",
+       "not": ""
+      },
+      {
+       "ad": "Antrasit",
+       "kod": "086",
+       "hex": "#3b3d40",
+       "yaklasik": true,
+       "kaynak": "https://www.makel.com.tr/Download/files/2026-1-fiyat-listesi-v3_4933877896.pdf",
+       "not": "Yalnız Sıva Üstü Lillium Natural Kare Kasa tablosunda (s.33)"
+      }
+     ]
+    },
+    {
+     "marka": "Günsan",
+     "seri": "Eqona",
+     "cerceve": "kare",
+     "bicim_tahmini": true,
+     "kaynak": "https://ekatalog.gunsanelectric.com/kategori/beyaz-krem-1",
+     "not": "Resmi site www.gunsanelectric.com bot erişimine 403 verdi; veriler Günsan'ın resmi e-katalog (ekatalog.gunsanelectric.com) ve online mağaza (online.gunsanelectric.com) sayfalarındaki ürün başlıklarından. Alt gruplar: Beyaz/Krem, Metalik, Noble Inox, Noble Pleksi, Noble Ahşap. Resmi sitede (yalnız arama sonucu başlığında) Noble Corian 'Aurora' çerçeve de görüldü, sayfa okunamadığı için eklenmedi. Mekanizma URL'leri 'eqona-radius-neoline' (Radius/Neoline çerçeveleriyle ortak). Renk kodu verilmiyor; stok kodları (Beyaz 01401100-100101, Krem 01401200-100101) renk kodu olarak açıklanmamış.",
+     "renkler": [
+      {
+       "ad": "Beyaz",
+       "kod": null,
+       "hex": "#f6f6f4",
+       "yaklasik": true,
+       "kaynak": "https://ekatalog.gunsanelectric.com/kategori/beyaz-krem-1",
+       "not": "kod belirtilmemiş; Beyaz/Krem grubu"
+      },
+      {
+       "ad": "Krem",
+       "kod": null,
+       "hex": "#ece3cf",
+       "yaklasik": true,
+       "kaynak": "https://ekatalog.gunsanelectric.com/kategori/beyaz-krem-1",
+       "not": "kod belirtilmemiş; Beyaz/Krem grubu"
+      },
+      {
+       "ad": "Fildişi Beyazı",
+       "kod": null,
+       "hex": "#f3eee0",
+       "yaklasik": true,
+       "kaynak": "https://ekatalog.gunsanelectric.com/kategori/beyaz-krem-1",
+       "not": "kod belirtilmemiş; Beyaz/Krem grubu"
+      },
+      {
+       "ad": "Mocha",
+       "kod": null,
+       "hex": "#6b5444",
+       "yaklasik": true,
+       "kaynak": "https://ekatalog.gunsanelectric.com/kategori/metalik",
+       "not": "kod belirtilmemiş; Metalik grubu"
+      },
+      {
+       "ad": "Metalik Siyah",
+       "kod": null,
+       "hex": "#2a2a2c",
+       "yaklasik": true,
+       "kaynak": "https://ekatalog.gunsanelectric.com/kategori/metalik",
+       "not": "kod belirtilmemiş; Metalik grubu"
+      },
+      {
+       "ad": "Metalik Bej",
+       "kod": null,
+       "hex": "#c8b89a",
+       "yaklasik": true,
+       "kaynak": "https://ekatalog.gunsanelectric.com/kategori/metalik?tp=2",
+       "not": "kod belirtilmemiş; Metalik grubu"
+      },
+      {
+       "ad": "Füme",
+       "kod": null,
+       "hex": "#55575a",
+       "yaklasik": true,
+       "kaynak": "https://ekatalog.gunsanelectric.com/kategori/metalik?tp=2",
+       "not": "kod belirtilmemiş; Metalik grubu"
+      },
+      {
+       "ad": "Gümüş",
+       "kod": null,
+       "hex": "#bfc1c3",
+       "yaklasik": true,
+       "kaynak": "https://ekatalog.gunsanelectric.com/kategori/metalik?tp=2",
+       "not": "kod belirtilmemiş; Metalik grubu"
+      },
+      {
+       "ad": "Bronz",
+       "kod": null,
+       "hex": "#8c6a44",
+       "yaklasik": true,
+       "kaynak": "https://ekatalog.gunsanelectric.com/kategori/noble-inox",
+       "not": "kod belirtilmemiş; Noble Inox çerçeve"
+      },
+      {
+       "ad": "Siyah",
+       "kod": null,
+       "hex": "#1c1c1c",
+       "yaklasik": true,
+       "kaynak": "https://ekatalog.gunsanelectric.com/kategori/noble-inox",
+       "not": "kod belirtilmemiş; Noble Inox ve Noble Pleksi çerçeve"
+      },
+      {
+       "ad": "Gümüş (Inox)",
+       "kod": null,
+       "hex": "#c4c6c8",
+       "yaklasik": true,
+       "kaynak": "https://ekatalog.gunsanelectric.com/kategori/noble-inox",
+       "not": "kod belirtilmemiş; Noble Inox çerçeve; başlıkta 'Gümüş'"
+      },
+      {
+       "ad": "Beyaz (Pleksi)",
+       "kod": null,
+       "hex": "#fafafa",
+       "yaklasik": true,
+       "kaynak": "https://ekatalog.gunsanelectric.com/kategori/noble-pleksi",
+       "not": "kod belirtilmemiş; Noble Pleksi çerçeve; başlıkta 'Beyaz'"
+      },
+      {
+       "ad": "Kese Kağıdı",
+       "kod": null,
+       "hex": "#b9966a",
+       "yaklasik": true,
+       "kaynak": "https://ekatalog.gunsanelectric.com/kategori/noble-pleksi",
+       "not": "kod belirtilmemiş; Noble Pleksi çerçeve"
+      },
+      {
+       "ad": "Kiraz",
+       "kod": null,
+       "hex": "#9a5b3c",
+       "yaklasik": true,
+       "kaynak": "https://ekatalog.gunsanelectric.com/kategori/noble-ahsap",
+       "not": "kod belirtilmemiş; Noble Ahşap çerçeve"
+      },
+      {
+       "ad": "Bambu",
+       "kod": null,
+       "hex": "#d2b37e",
+       "yaklasik": true,
+       "kaynak": "https://ekatalog.gunsanelectric.com/kategori/noble-ahsap",
+       "not": "kod belirtilmemiş; Noble Ahşap çerçeve"
+      },
+      {
+       "ad": "Ceviz",
+       "kod": null,
+       "hex": "#5e4030",
+       "yaklasik": true,
+       "kaynak": "https://ekatalog.gunsanelectric.com/kategori/noble-ahsap",
+       "not": "kod belirtilmemiş; Noble Ahşap çerçeve"
+      }
+     ]
+    },
+    {
+     "marka": "Günsan",
+     "seri": "Visage",
+     "cerceve": "yuvarlak",
+     "bicim_tahmini": true,
+     "kaynak": "https://ekatalog.gunsanelectric.com/kategori/ambiance-1",
+     "not": "Alt gruplar: Beyaz/Krem, Ambiance (metalik), Amazon (ahşap). Renk kodu verilmiyor. Biçim resmi sayfada okunamadı (www.gunsanelectric.com 403).",
+     "renkler": [
+      {
+       "ad": "Beyaz",
+       "kod": null,
+       "hex": "#f6f6f4",
+       "yaklasik": true,
+       "kaynak": "https://ekatalog.gunsanelectric.com/kategori/beyaz-krem-1",
+       "not": "kod belirtilmemiş; Beyaz/Krem grubu"
+      },
+      {
+       "ad": "Krem",
+       "kod": null,
+       "hex": "#ece3cf",
+       "yaklasik": true,
+       "kaynak": "https://ekatalog.gunsanelectric.com/kategori/beyaz-krem-1",
+       "not": "kod belirtilmemiş; Beyaz/Krem grubu"
+      },
+      {
+       "ad": "Mocha",
+       "kod": null,
+       "hex": "#6b5444",
+       "yaklasik": true,
+       "kaynak": "https://ekatalog.gunsanelectric.com/kategori/ambiance-1",
+       "not": "kod belirtilmemiş; Ambiance"
+      },
+      {
+       "ad": "Metalik Siyah",
+       "kod": null,
+       "hex": "#2a2a2c",
+       "yaklasik": true,
+       "kaynak": "https://ekatalog.gunsanelectric.com/kategori/ambiance-1",
+       "not": "kod belirtilmemiş; Ambiance"
+      },
+      {
+       "ad": "Metalik Bej",
+       "kod": null,
+       "hex": "#c8b89a",
+       "yaklasik": true,
+       "kaynak": "https://ekatalog.gunsanelectric.com/kategori/ambiance-1",
+       "not": "kod belirtilmemiş; Ambiance"
+      },
+      {
+       "ad": "Füme",
+       "kod": null,
+       "hex": "#55575a",
+       "yaklasik": true,
+       "kaynak": "https://ekatalog.gunsanelectric.com/kategori/ambiance-1",
+       "not": "kod belirtilmemiş; Ambiance"
+      },
+      {
+       "ad": "Gümüş",
+       "kod": null,
+       "hex": "#bfc1c3",
+       "yaklasik": true,
+       "kaynak": "https://ekatalog.gunsanelectric.com/kategori/ambiance-1",
+       "not": "kod belirtilmemiş; Ambiance"
+      },
+      {
+       "ad": "Akçaağaç",
+       "kod": null,
+       "hex": "#d9b98a",
+       "yaklasik": true,
+       "kaynak": "https://ekatalog.gunsanelectric.com/kategori/amazon-1",
+       "not": "kod belirtilmemiş; Amazon (ahşap görünüm)"
+      },
+      {
+       "ad": "Ceviz",
+       "kod": null,
+       "hex": "#5e4030",
+       "yaklasik": true,
+       "kaynak": "https://ekatalog.gunsanelectric.com/kategori/amazon-1",
+       "not": "kod belirtilmemiş; Amazon (ahşap görünüm)"
+      }
+     ]
+    },
+    {
+     "marka": "Günsan",
+     "seri": "Radius",
+     "cerceve": "yuvarlak",
+     "bicim_tahmini": false,
+     "kaynak": "https://ekatalog.gunsanelectric.com/kategori/design-plastik",
+     "not": "Biçim seri adından ('Radius'). Eqona mekanizmalarıyla ortak çerçeve serisi. Renkler e-katalogda Design Plastik (desenli) ve Elements Doğal Taş (örn. 'Metalik Bej & Silver Gold') çerçeve başlıklarındaki gövde renkleri; düz Radius çerçeve listesi resmi sayfada doğrulanamadı.",
+     "renkler": [
+      {
+       "ad": "Fildişi Beyazı",
+       "kod": null,
+       "hex": "#f3eee0",
+       "yaklasik": true,
+       "kaynak": "https://ekatalog.gunsanelectric.com/kategori/design-plastik",
+       "not": "kod belirtilmemiş"
+      },
+      {
+       "ad": "Mocha",
+       "kod": null,
+       "hex": "#6b5444",
+       "yaklasik": true,
+       "kaynak": "https://ekatalog.gunsanelectric.com/kategori/design-plastik",
+       "not": "kod belirtilmemiş"
+      },
+      {
+       "ad": "Metalik Siyah",
+       "kod": null,
+       "hex": "#2a2a2c",
+       "yaklasik": true,
+       "kaynak": "https://ekatalog.gunsanelectric.com/kategori/design-plastik",
+       "not": "kod belirtilmemiş"
+      },
+      {
+       "ad": "Metalik Bej",
+       "kod": null,
+       "hex": "#c8b89a",
+       "yaklasik": true,
+       "kaynak": "https://ekatalog.gunsanelectric.com/kategori/design-plastik",
+       "not": "kod belirtilmemiş"
+      },
+      {
+       "ad": "Füme",
+       "kod": null,
+       "hex": "#55575a",
+       "yaklasik": true,
+       "kaynak": "https://ekatalog.gunsanelectric.com/kategori/design-plastik",
+       "not": "kod belirtilmemiş"
+      },
+      {
+       "ad": "Gümüş",
+       "kod": null,
+       "hex": "#bfc1c3",
+       "yaklasik": true,
+       "kaynak": "https://ekatalog.gunsanelectric.com/kategori/design-plastik",
+       "not": "kod belirtilmemiş"
+      }
+     ]
+    }
+   ]
   }
  }
 }

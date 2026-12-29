@@ -5534,5 +5534,946 @@
 "r": 0.9,
 "tul": 1
 }
+},
+"priz": [
+{
+"id": "genel",
+"marka": "Genel",
+"seri": "Sade",
+"cerceve": "kare",
+"renkler": [
+{
+"id": "beyaz",
+"ad": "Beyaz",
+"kod": null,
+"c": "#f2f2ef",
+"yaklasik": true
 }
+]
+},
+{
+"id": "viko_karre",
+"marka": "Viko",
+"seri": "Karre",
+"cerceve": "kare",
+"tahmin": true,
+"renkler": [
+{
+"id": "beyaz",
+"ad": "Beyaz",
+"kod": null,
+"c": "#f2f2ef",
+"yaklasik": true
+},
+{
+"id": "krem",
+"ad": "Krem",
+"kod": null,
+"c": "#ece3cf",
+"yaklasik": true
+}
+]
+},
+{
+"id": "viko_karre_55",
+"marka": "Viko",
+"seri": "Karre 55",
+"cerceve": "ince",
+"tahmin": false,
+"renkler": [
+{
+"id": "beyaz",
+"ad": "Beyaz",
+"kod": null,
+"c": "#f2f2ef",
+"yaklasik": true
+},
+{
+"id": "krem",
+"ad": "Krem",
+"kod": null,
+"c": "#ece3cf",
+"yaklasik": true
+},
+{
+"id": "gumus",
+"ad": "Gümüş",
+"kod": null,
+"c": "#b8b9bb",
+"yaklasik": true
+},
+{
+"id": "siyah",
+"ad": "Siyah",
+"kod": null,
+"c": "#1b1b1c",
+"yaklasik": true
+},
+{
+"id": "fume",
+"ad": "Füme",
+"kod": null,
+"c": "#5a5b5e",
+"yaklasik": true
+},
+{
+"id": "metalik_beyaz",
+"ad": "Metalik Beyaz",
+"kod": null,
+"c": "#e9e9e6",
+"yaklasik": true
+},
+{
+"id": "saten",
+"ad": "Saten",
+"kod": null,
+"c": "#c9c6bf",
+"yaklasik": true
+},
+{
+"id": "bronz",
+"ad": "Bronz",
+"kod": null,
+"c": "#8c6a46",
+"yaklasik": true
+},
+{
+"id": "antrasit",
+"ad": "Antrasit",
+"kod": null,
+"c": "#3c3d40",
+"yaklasik": true
+},
+{
+"id": "kiraz",
+"ad": "Kiraz",
+"kod": null,
+"c": "#8a4b32",
+"yaklasik": true
+},
+{
+"id": "ceviz",
+"ad": "Ceviz",
+"kod": null,
+"c": "#5e3f2a",
+"yaklasik": true
+},
+{
+"id": "kayin",
+"ad": "Kayın",
+"kod": null,
+"c": "#d2a978",
+"yaklasik": true
+},
+{
+"id": "gold",
+"ad": "Gold",
+"kod": null,
+"c": "#c9a55a",
+"yaklasik": true
+},
+{
+"id": "krom",
+"ad": "Krom",
+"kod": null,
+"c": "#c7c9cc",
+"yaklasik": true
+}
+]
+},
+{
+"id": "viko_linnera",
+"marka": "Viko",
+"seri": "Linnera",
+"cerceve": "kare",
+"tahmin": false,
+"renkler": [
+{
+"id": "beyaz",
+"ad": "Beyaz",
+"kod": null,
+"c": "#f2f2ef",
+"yaklasik": true
+},
+{
+"id": "krem",
+"ad": "Krem",
+"kod": null,
+"c": "#ece3cf",
+"yaklasik": true
+}
+]
+},
+{
+"id": "viko_linnera_life",
+"marka": "Viko",
+"seri": "Linnera Life",
+"cerceve": "kare",
+"tahmin": true,
+"renkler": [
+{
+"id": "granit_gri",
+"ad": "Granit Gri",
+"kod": null,
+"c": "#7d7f80",
+"yaklasik": true
+},
+{
+"id": "sedef_beyazi",
+"ad": "Sedef Beyazı",
+"kod": null,
+"c": "#efece4",
+"yaklasik": true
+},
+{
+"id": "antrasit",
+"ad": "Antrasit",
+"kod": null,
+"c": "#3c3d40",
+"yaklasik": true
+},
+{
+"id": "gece_siyahi",
+"ad": "Gece Siyahı",
+"kod": null,
+"c": "#161618",
+"yaklasik": true
+},
+{
+"id": "metalik_beyaz",
+"ad": "Metalik Beyaz",
+"kod": null,
+"c": "#e9e9e6",
+"yaklasik": true
+},
+{
+"id": "gumus",
+"ad": "Gümüş",
+"kod": null,
+"c": "#b8b9bb",
+"yaklasik": true
+},
+{
+"id": "bronz",
+"ad": "Bronz",
+"kod": null,
+"c": "#8c6a46",
+"yaklasik": true
+}
+]
+},
+{
+"id": "schneider_electric_asfora",
+"marka": "Schneider Electric",
+"seri": "Asfora",
+"cerceve": "yuvarlak",
+"tahmin": true,
+"renkler": [
+{
+"id": "beyaz",
+"ad": "Beyaz",
+"kod": null,
+"c": "#f2f2ef",
+"yaklasik": true
+},
+{
+"id": "krem",
+"ad": "Krem",
+"kod": null,
+"c": "#ece3cf",
+"yaklasik": true
+},
+{
+"id": "aluminyum",
+"ad": "Alüminyum",
+"kod": null,
+"c": "#b8b9bb",
+"yaklasik": true
+},
+{
+"id": "celik",
+"ad": "Çelik",
+"kod": null,
+"c": "#8f9296",
+"yaklasik": true
+},
+{
+"id": "bronz",
+"ad": "Bronz",
+"kod": null,
+"c": "#7f6146",
+"yaklasik": true
+},
+{
+"id": "antrasit",
+"ad": "Antrasit",
+"kod": null,
+"c": "#3c3d40",
+"yaklasik": true
+}
+]
+},
+{
+"id": "schneider_electric_sedna_design",
+"marka": "Schneider Electric",
+"seri": "Sedna Design",
+"cerceve": "yuvarlak",
+"tahmin": true,
+"renkler": [
+{
+"id": "beyaz",
+"ad": "Beyaz",
+"kod": null,
+"c": "#f2f2ef",
+"yaklasik": true
+},
+{
+"id": "bej",
+"ad": "Bej",
+"kod": null,
+"c": "#e4d8c0",
+"yaklasik": true
+},
+{
+"id": "antrasit",
+"ad": "Antrasit",
+"kod": null,
+"c": "#3c3d40",
+"yaklasik": true
+},
+{
+"id": "aluminyum",
+"ad": "Alüminyum",
+"kod": null,
+"c": "#b8b9bb",
+"yaklasik": true
+}
+]
+},
+{
+"id": "schneider_electric_sedna_elements",
+"marka": "Schneider Electric",
+"seri": "Sedna Elements",
+"cerceve": "yuvarlak",
+"tahmin": true,
+"renkler": [
+{
+"id": "hus_agaci",
+"ad": "Huş Ağacı",
+"kod": null,
+"c": "#d9c4a0",
+"yaklasik": true
+},
+{
+"id": "wenge_ahsap",
+"ad": "Wenge Ahşap",
+"kod": null,
+"c": "#4a3426",
+"yaklasik": true
+},
+{
+"id": "fume_cam",
+"ad": "Füme Cam",
+"kod": null,
+"c": "#4a4844",
+"yaklasik": true
+},
+{
+"id": "koyu_cam",
+"ad": "Koyu Cam",
+"kod": null,
+"c": "#1f2022",
+"yaklasik": true
+},
+{
+"id": "seffaf_cam",
+"ad": "Şeffaf Cam",
+"kod": null,
+"c": "#e6ebea",
+"yaklasik": true
+},
+{
+"id": "gri_tas",
+"ad": "Gri Taş",
+"kod": null,
+"c": "#8a8a86",
+"yaklasik": true
+},
+{
+"id": "kumtasi",
+"ad": "Kumtaşı",
+"kod": null,
+"c": "#c9b28f",
+"yaklasik": true
+},
+{
+"id": "fircalanmis_aluminyum",
+"ad": "Fırçalanmış Alüminyum",
+"kod": null,
+"c": "#a9abad",
+"yaklasik": true
+},
+{
+"id": "fircalanmis_titanyum",
+"ad": "Fırçalanmış Titanyum",
+"kod": null,
+"c": "#7b7a78",
+"yaklasik": true
+}
+]
+},
+{
+"id": "legrand_valena",
+"marka": "Legrand",
+"seri": "Valena",
+"cerceve": "yuvarlak",
+"tahmin": true,
+"renkler": [
+{
+"id": "beyaz",
+"ad": "Beyaz",
+"kod": "RAL 9003",
+"c": "#f1f1ee",
+"yaklasik": true
+},
+{
+"id": "bej",
+"ad": "Bej",
+"kod": "RAL 1013",
+"c": "#e3d9c6",
+"yaklasik": true
+},
+{
+"id": "aluminyum",
+"ad": "Alüminyum",
+"kod": "RAL 7040",
+"c": "#9da1aa",
+"yaklasik": true
+},
+{
+"id": "beyazgumus_bantli",
+"ad": "Beyaz/Gümüş bantlı",
+"kod": "RAL 9003",
+"c": "#f1f1ee",
+"yaklasik": true
+},
+{
+"id": "bejaltin_bantli",
+"ad": "Bej/Altın bantlı",
+"kod": "RAL 1013",
+"c": "#e3d9c6",
+"yaklasik": true
+},
+{
+"id": "aluminyumgumus_bantli",
+"ad": "Alüminyum/Gümüş bantlı",
+"kod": "RAL 7040",
+"c": "#9da1aa",
+"yaklasik": true
+},
+{
+"id": "kristal_bantli",
+"ad": "Kristal bantlı",
+"kod": "RAL 9003",
+"c": "#f1f1ee",
+"yaklasik": true
+}
+]
+},
+{
+"id": "makel_defne",
+"marka": "Makel",
+"seri": "Defne",
+"cerceve": "yuvarlak",
+"tahmin": true,
+"renkler": [
+{
+"id": "beyaz",
+"ad": "Beyaz",
+"kod": "001",
+"c": "#f5f5f2",
+"yaklasik": true
+},
+{
+"id": "krem",
+"ad": "Krem",
+"kod": "010",
+"c": "#ece3cf",
+"yaklasik": true
+},
+{
+"id": "metalik_gumus",
+"ad": "Metalik Gümüş",
+"kod": "065",
+"c": "#b9bcbf",
+"yaklasik": true
+},
+{
+"id": "dore",
+"ad": "Dore",
+"kod": "057",
+"c": "#c9a86a",
+"yaklasik": true
+},
+{
+"id": "yesil",
+"ad": "Yeşil",
+"kod": "052",
+"c": "#8a8574",
+"yaklasik": true
+},
+{
+"id": "fume",
+"ad": "Füme",
+"kod": "050",
+"c": "#5a5a5c",
+"yaklasik": true
+},
+{
+"id": "inci",
+"ad": "İnci",
+"kod": "100",
+"c": "#f1ede4",
+"yaklasik": true
+},
+{
+"id": "boyali_siyah",
+"ad": "Boyalı Siyah",
+"kod": "054",
+"c": "#1f1f1f",
+"yaklasik": true
+},
+{
+"id": "e_siyah",
+"ad": "E. Siyah",
+"kod": "111",
+"c": "#151515",
+"yaklasik": true
+},
+{
+"id": "e_fume",
+"ad": "E. Füme",
+"kod": "274",
+"c": "#3e3e40",
+"yaklasik": true
+},
+{
+"id": "klasik_fume",
+"ad": "Klasik Füme",
+"kod": "276",
+"c": "#4a4a4c",
+"yaklasik": true
+},
+{
+"id": "klasik_siyah",
+"ad": "Klasik Siyah",
+"kod": "275",
+"c": "#1a1a1a",
+"yaklasik": true
+},
+{
+"id": "antrasit",
+"ad": "Antrasit",
+"kod": "086",
+"c": "#3b3d40",
+"yaklasik": true
+}
+]
+},
+{
+"id": "makel_mimoza",
+"marka": "Makel",
+"seri": "Mimoza",
+"cerceve": "yuvarlak",
+"tahmin": true,
+"renkler": [
+{
+"id": "beyaz",
+"ad": "Beyaz",
+"kod": "001",
+"c": "#f5f5f2",
+"yaklasik": true
+},
+{
+"id": "krem",
+"ad": "Krem",
+"kod": "010",
+"c": "#ece3cf",
+"yaklasik": true
+},
+{
+"id": "kok_mese",
+"ad": "Kök Meşe",
+"kod": "037",
+"c": "#b8894f",
+"yaklasik": true
+},
+{
+"id": "kok_ceviz",
+"ad": "Kök Ceviz",
+"kod": "038",
+"c": "#6e4a2e",
+"yaklasik": true
+},
+{
+"id": "antrasit",
+"ad": "Antrasit",
+"kod": "034",
+"c": "#3b3d40",
+"yaklasik": true
+},
+{
+"id": "metalik_gumus",
+"ad": "Metalik Gümüş",
+"kod": "036",
+"c": "#b9bcbf",
+"yaklasik": true
+},
+{
+"id": "fume",
+"ad": "Füme",
+"kod": "56",
+"c": "#5a5a5c",
+"yaklasik": true
+},
+{
+"id": "yesil",
+"ad": "Yeşil",
+"kod": "58",
+"c": "#8a8574",
+"yaklasik": true
+}
+]
+},
+{
+"id": "makel_lillium_natural_kare",
+"marka": "Makel",
+"seri": "Lillium Natural Kare",
+"cerceve": "kare",
+"tahmin": false,
+"renkler": [
+{
+"id": "beyaz",
+"ad": "Beyaz",
+"kod": "001",
+"c": "#f5f5f2",
+"yaklasik": true
+},
+{
+"id": "krem",
+"ad": "Krem",
+"kod": "010",
+"c": "#ece3cf",
+"yaklasik": true
+},
+{
+"id": "metalik_gumus",
+"ad": "Metalik Gümüş",
+"kod": "065",
+"c": "#b9bcbf",
+"yaklasik": true
+},
+{
+"id": "dore",
+"ad": "Dore",
+"kod": "057",
+"c": "#c9a86a",
+"yaklasik": true
+},
+{
+"id": "yesil",
+"ad": "Yeşil",
+"kod": "052",
+"c": "#8a8574",
+"yaklasik": true
+},
+{
+"id": "fume",
+"ad": "Füme",
+"kod": "050",
+"c": "#5a5a5c",
+"yaklasik": true
+},
+{
+"id": "boyali_siyah",
+"ad": "Boyalı Siyah",
+"kod": "054",
+"c": "#1f1f1f",
+"yaklasik": true
+},
+{
+"id": "e_siyah",
+"ad": "E. Siyah",
+"kod": "111",
+"c": "#151515",
+"yaklasik": true
+},
+{
+"id": "inci",
+"ad": "İnci",
+"kod": "100",
+"c": "#f1ede4",
+"yaklasik": true
+},
+{
+"id": "efume",
+"ad": "E.Füme",
+"kod": "274",
+"c": "#3e3e40",
+"yaklasik": true
+},
+{
+"id": "antrasit",
+"ad": "Antrasit",
+"kod": "086",
+"c": "#3b3d40",
+"yaklasik": true
+}
+]
+},
+{
+"id": "gunsan_eqona",
+"marka": "Günsan",
+"seri": "Eqona",
+"cerceve": "kare",
+"tahmin": true,
+"renkler": [
+{
+"id": "beyaz",
+"ad": "Beyaz",
+"kod": null,
+"c": "#f6f6f4",
+"yaklasik": true
+},
+{
+"id": "krem",
+"ad": "Krem",
+"kod": null,
+"c": "#ece3cf",
+"yaklasik": true
+},
+{
+"id": "fildisi_beyazi",
+"ad": "Fildişi Beyazı",
+"kod": null,
+"c": "#f3eee0",
+"yaklasik": true
+},
+{
+"id": "mocha",
+"ad": "Mocha",
+"kod": null,
+"c": "#6b5444",
+"yaklasik": true
+},
+{
+"id": "metalik_siyah",
+"ad": "Metalik Siyah",
+"kod": null,
+"c": "#2a2a2c",
+"yaklasik": true
+},
+{
+"id": "metalik_bej",
+"ad": "Metalik Bej",
+"kod": null,
+"c": "#c8b89a",
+"yaklasik": true
+},
+{
+"id": "fume",
+"ad": "Füme",
+"kod": null,
+"c": "#55575a",
+"yaklasik": true
+},
+{
+"id": "gumus",
+"ad": "Gümüş",
+"kod": null,
+"c": "#bfc1c3",
+"yaklasik": true
+},
+{
+"id": "bronz",
+"ad": "Bronz",
+"kod": null,
+"c": "#8c6a44",
+"yaklasik": true
+},
+{
+"id": "siyah",
+"ad": "Siyah",
+"kod": null,
+"c": "#1c1c1c",
+"yaklasik": true
+},
+{
+"id": "gumus_inox",
+"ad": "Gümüş (Inox)",
+"kod": null,
+"c": "#c4c6c8",
+"yaklasik": true
+},
+{
+"id": "beyaz_pleksi",
+"ad": "Beyaz (Pleksi)",
+"kod": null,
+"c": "#fafafa",
+"yaklasik": true
+},
+{
+"id": "kese_kagidi",
+"ad": "Kese Kağıdı",
+"kod": null,
+"c": "#b9966a",
+"yaklasik": true
+},
+{
+"id": "kiraz",
+"ad": "Kiraz",
+"kod": null,
+"c": "#9a5b3c",
+"yaklasik": true
+},
+{
+"id": "bambu",
+"ad": "Bambu",
+"kod": null,
+"c": "#d2b37e",
+"yaklasik": true
+},
+{
+"id": "ceviz",
+"ad": "Ceviz",
+"kod": null,
+"c": "#5e4030",
+"yaklasik": true
+}
+]
+},
+{
+"id": "gunsan_visage",
+"marka": "Günsan",
+"seri": "Visage",
+"cerceve": "yuvarlak",
+"tahmin": true,
+"renkler": [
+{
+"id": "beyaz",
+"ad": "Beyaz",
+"kod": null,
+"c": "#f6f6f4",
+"yaklasik": true
+},
+{
+"id": "krem",
+"ad": "Krem",
+"kod": null,
+"c": "#ece3cf",
+"yaklasik": true
+},
+{
+"id": "mocha",
+"ad": "Mocha",
+"kod": null,
+"c": "#6b5444",
+"yaklasik": true
+},
+{
+"id": "metalik_siyah",
+"ad": "Metalik Siyah",
+"kod": null,
+"c": "#2a2a2c",
+"yaklasik": true
+},
+{
+"id": "metalik_bej",
+"ad": "Metalik Bej",
+"kod": null,
+"c": "#c8b89a",
+"yaklasik": true
+},
+{
+"id": "fume",
+"ad": "Füme",
+"kod": null,
+"c": "#55575a",
+"yaklasik": true
+},
+{
+"id": "gumus",
+"ad": "Gümüş",
+"kod": null,
+"c": "#bfc1c3",
+"yaklasik": true
+},
+{
+"id": "akcaagac",
+"ad": "Akçaağaç",
+"kod": null,
+"c": "#d9b98a",
+"yaklasik": true
+},
+{
+"id": "ceviz",
+"ad": "Ceviz",
+"kod": null,
+"c": "#5e4030",
+"yaklasik": true
+}
+]
+},
+{
+"id": "gunsan_radius",
+"marka": "Günsan",
+"seri": "Radius",
+"cerceve": "yuvarlak",
+"tahmin": false,
+"renkler": [
+{
+"id": "fildisi_beyazi",
+"ad": "Fildişi Beyazı",
+"kod": null,
+"c": "#f3eee0",
+"yaklasik": true
+},
+{
+"id": "mocha",
+"ad": "Mocha",
+"kod": null,
+"c": "#6b5444",
+"yaklasik": true
+},
+{
+"id": "metalik_siyah",
+"ad": "Metalik Siyah",
+"kod": null,
+"c": "#2a2a2c",
+"yaklasik": true
+},
+{
+"id": "metalik_bej",
+"ad": "Metalik Bej",
+"kod": null,
+"c": "#c8b89a",
+"yaklasik": true
+},
+{
+"id": "fume",
+"ad": "Füme",
+"kod": null,
+"c": "#55575a",
+"yaklasik": true
+},
+{
+"id": "gumus",
+"ad": "Gümüş",
+"kod": null,
+"c": "#bfc1c3",
+"yaklasik": true
+}
+]
+}
+]
 }

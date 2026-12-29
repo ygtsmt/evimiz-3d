@@ -35,6 +35,9 @@ def _mats():
     mat("pvc_antrasit", "#3b3d40", .42)                  # pencere profili (sayfadan rengi degisir)
     mat("pencere_kol_koyu", "#2a2b2d", .30, metal=.7)
     mat("kol_gumus", "#c9cacb", .28, metal=.85)
+    mat("conta_siyah", "#121314", .8)
+    mat("plafonyer_govde", "#ecebe8", .4)
+    mat("plafonyer_opal", "#f6f4ef", .35, emit=4)
 
 
 # ---------------------------------------------------------------- kesitler (d: duvardan odaya, z)
@@ -243,20 +246,35 @@ def modern_pencere(ad, w, H, s, n=3, ac=1, cam="glass_clear", F=None, K=None, d=
         if i != ac:
             _cam(f"{ad}_sabit{i}", a, c, b, e, yf - .007, cam)
             continue
-        g, on = .006, yf + .012                                  # kanat kasaya/kayda biner, odaya 12 mm cikik
-        ka, kb_, kc, ke = a - g, b + g, c - g, e + g
-        _gonye(f"{ad}_kanat", ka, kc, kb_, ke, _kasa_prof(K, .058, on), P)
-        alt = K
-        if Kb and Kb > K:                                        # balkon kapisi: kalin alt kayit
-            box(f"{ad}_kanat_alt_kayit", ka + K - .007, on - .05, kc + K - .007, kb_ - K + .007, on - .007, kc + Kb, P, .0015); alt = Kb
-        _cam(f"{ad}_kanat", ka + K, kc + alt, kb_ - K, ke - K, on - .007, cam)
-        xk = (ka + K / 2) if kol_alt else (kb_ - K / 2); zk_ = zk or (c + e) / 2
-        plate(ad + "_kol_ayna", rrect(xk - .0135, zk_ - .042, xk + .0135, zk_ + .042, .006), on, on + .009, "kol_gumus", .002, 2)
-        cyl(ad + "_kol_mil", (xk, on + .008, zk_ + .014), .0095, .022, "kol_gumus", "y", 24, .0015)
-        tube(ad + "_kol", [(xk, on + .026, zk_ + .014), (xk, on + .035, zk_ + .002), (xk, on + .035, zk_ - .120)], .0064, "kol_gumus", bend=.012)
-        xm = (kb_ - .010) if kol_alt else (ka - .004)            # menteseler karsi kenarda, kanadin yaninda kucuk koyu parca
-        for j, z in enumerate((kc + .07, (kc + ke) / 2, ke - .14) if ke - kc > 1.4 else (kc + .07, ke - .14)):
-            box(f"{ad}_mentese{j}", xm, on - .030, z, xm + .014, on - .004, z + .07, "pencere_kol_koyu", .002, 2)
+        # kanat ayri parca: kasanin icinde, aralarinda ~4 mm koyu aralik (conta); yuzu kasayla neredeyse ayni duzlemde (ev sahibi 29 Aralik)
+        gp, on = .004, yf - .002
+        Kk = K or (F * 1.12 if Kb else F * .95)
+        ka, kb_, kc, ke = a + gp, b - gp, c + gp, e - gp
+        _gonye(f"{ad}_conta", a, c, b, e, [(0, yf - .030), (0, yf - .013), (gp + .0015, yf - .013), (gp + .0015, yf - .030)], "conta_siyah")
+        _gonye(f"{ad}_kanat", ka, kc, kb_, ke, _kasa_prof(Kk, .058, on), P)
+        alt = Kk
+        if Kb and Kb > Kk:                                       # balkon kapisi: kalin alt kayit
+            box(f"{ad}_kanat_alt_kayit", ka + Kk - .007, on - .05, kc + Kk - .007, kb_ - Kk + .007, on - .007, kc + Kb, P, .0015, grain="x"); alt = Kb
+        _cam(f"{ad}_kanat", ka + Kk, kc + alt, kb_ - Kk, ke - Kk, on - .007, cam)
+        xk = (ka + Kk / 2) if kol_alt else (kb_ - Kk / 2); zk_ = zk or (c + e) / 2
+        xm = kb_ + gp / 2 if kol_alt else ka - gp / 2              # mentese ekseni: kol karsisindaki aralikta
+        if Kb:                                                   # kapi: yatay basma kol + silindir rozeti, 3 gumus mentese
+            yon = 1 if kol_alt else -1
+            plate(ad + "_kol_ayna", rrect(xk - .016, zk_ - .032, xk + .016, zk_ + .032, .008), on, on + .008, "kol_gumus", .002, 2)
+            cyl(ad + "_kol_boyun", (xk, on + .007, zk_), .0095, .030, "kol_gumus", "y", 24, .0015)
+            tube(ad + "_kol", [(xk, on + .035, zk_), (xk + yon * .022, on + .050, zk_), (xk + yon * .135, on + .050, zk_)], .0085, "kol_gumus", bend=.016)
+            zr = zk_ - .088
+            plate(ad + "_silindir_rozet", rrect(xk - .016, zr - .022, xk + .016, zr + .022, .015), on, on + .007, "kol_gumus", .002, 2)
+            box(ad + "_silindir_yuva", xk - .0022, on + .0068, zr - .010, xk + .0022, on + .0078, zr + .006, "conta_siyah", 0)
+            for j, z in enumerate((kc + .16, (kc + ke) / 2, ke - .22)):
+                cyl(f"{ad}_mentese{j}", (xm, on + .006, z), .0085, .10, "kol_gumus", "z", 24, .0015)
+                cyl(f"{ad}_mentese{j}_uc", (xm, on + .006, z + .10), .0055, .008, "kol_gumus", "z", 16, .001)
+        else:                                                    # pencere: dikey kol, kucuk koyu menteseler
+            plate(ad + "_kol_ayna", rrect(xk - .0135, zk_ - .042, xk + .0135, zk_ + .042, .006), on, on + .009, "kol_gumus", .002, 2)
+            cyl(ad + "_kol_mil", (xk, on + .008, zk_ + .014), .0095, .022, "kol_gumus", "y", 24, .0015)
+            tube(ad + "_kol", [(xk, on + .026, zk_ + .014), (xk, on + .035, zk_ + .002), (xk, on + .035, zk_ - .120)], .0064, "kol_gumus", bend=.012)
+            for j, z in enumerate((kc + .07, ke - .14)):
+                box(f"{ad}_mentese{j}", xm - .007, on - .010, z, xm + .007, on + .006, z + .07, "pencere_kol_koyu", .002, 2)
         kyuz = on
     return kyuz
 
@@ -303,6 +321,58 @@ def mutfak_petegi(h):
     eski = kose - ucu; kay = eski * .75
     print(f"MUTFAK PETEK bosluk eski {eski * 100:.1f} cm -> yeni {(eski - kay) * 100:.1f} cm (kayma {kay * 100:.1f} cm)")
     mutfak.petek(E, "Mutfak_Petek_Yeni", "Mutfak_Petek_Govde_Yeni", kay)
+
+
+LAMBA_W = {"salon": 90, "oda1": 60, "oda2": 60, "oda3": 60, "mutfak": 60, "hol": 50, "koridor": 40, "banyo": 35, "wc": 25}
+
+
+def lambalar(h):
+    """Avize ve sarkitlar yerine her odada sade beyaz yuvarlak plafonyer (eski lambanin yerinde). Isik nesnesi Yeni_<oda>_isik:
+    gunduz pisirmesinde sonuk, 'lamba' pisirmesinde yalniz kendi odasinda yanar; sayfada lambaya tiklayinca acilir."""
+    import bpy
+    from mathutils import Vector, Matrix
+    for rid, W in LAMBA_W.items():
+        R = odalar.oda(h, rid); P = R["polygon"]; H = R["ceiling_h"]
+        obs = [o for o in bpy.data.objects if o.type in ("MESH", "CURVE") and o.users_collection and o.users_collection[0].name in (f"Isik_{rid}", "Salon_Avize")]
+        if rid != "salon": obs = [o for o in obs if o.users_collection[0].name != "Salon_Avize"]
+        if obs:
+            Q = [o.matrix_world @ Vector(b) for o in obs for b in o.bound_box]; x, y = (min(q.x for q in Q) + max(q.x for q in Q)) / 2, (min(q.y for q in Q) + max(q.y for q in Q)) / 2
+        else:
+            x, y = (min(p[0] for p in P) + max(p[0] for p in P)) / 2, (min(p[1] for p in P) + max(p[1] for p in P)) / 2
+        r = .19 if rid == "salon" else .16 if rid in ("oda1", "oda2", "oda3", "mutfak") else .13
+        ad = f"Isik_{rid}_Yeni"
+        with group(ad), at(x, y):
+            lathe(ad + "_taban", [(0, H - .0008), (r + .006, H - .0008), (r + .006, H - .010), (r + .002, H - .014), (0, H - .014)], "plafonyer_govde", seg=72)
+            o = lathe(ad + "_opal", [(r - .002, H - .012), (r - .004, H - .028), (r * .93, H - .048), (r * .78, H - .064), (r * .5, H - .074), (0, H - .077)], "plafonyer_opal", seg=72)
+            o.visible_shadow = False
+            li = bpy.data.lights.new(f"Yeni_{rid}_isik", "POINT"); li.energy = W; li.color = (1, .94, .86); li.shadow_soft_size = r * .6
+            lo = bpy.data.objects.new(f"Yeni_{rid}_isik", li); lo.matrix_world = _L._stack[-1] @ Matrix.Translation((0, 0, H - .055)); _L._coll[-1].objects.link(lo)
+
+
+def prizler(h):
+    """Eski priz ve anahtarlarin yeri -> data/prizler.json. Yenileri sayfa kodla cizer (gezinti/priz.js): seri, renk, cerceve bicimi panelden degisir."""
+    import bpy, re
+    from mathutils import Vector
+    G = {}
+    for o in bpy.data.objects:
+        if o.type in ("MESH", "CURVE") and o.users_collection:
+            c = o.users_collection[0].name
+            if re.search(r"(Priz|Anahtar|Elektrik_Kapagi)", c) and not c.endswith("_Yeni"): G.setdefault(c, []).append(o)
+    oda = {r["id"]: r["polygon"] for r in h["rooms"] if not r.get("outdoor")}
+    out = []
+    for c, obs in sorted(G.items()):
+        Q = [o.matrix_world @ Vector(b) for o in obs for b in o.bound_box]
+        lo = [min(q[i] for q in Q) for i in range(3)]; hi = [max(q[i] for q in Q) for i in range(3)]; m = [(lo[i] + hi[i]) / 2 for i in range(3)]
+        ax = 0 if hi[0] - lo[0] < hi[1] - lo[1] else 1
+        for sg in (1, -1):                                           # duvar yuzu cihazin arka yuzu: onunden 5 cm oda olmali
+            t = list(m[:2]); t[ax] = (lo[ax] if sg > 0 else hi[ax]) + sg * .05
+            rid = next((k for k, P in oda.items() if _ic(P, *t)), None)
+            if rid: break
+        p = list(m); p[ax] = lo[ax] if sg > 0 else hi[ax]; n = [0, 0]; n[ax] = sg
+        tip = "tv" if "TV" in c else "data" if re.search("TEL|Telefon", c) else "kor" if c == "Salon_Anahtar_Guney" else "priz" if "Priz" in c else "anahtar"
+        out.append({"ad": c, "tip": tip, "oda": rid, "p": [round(v, 4) for v in p], "n": n})
+    (R / "data/prizler.json").write_text(json.dumps(out, ensure_ascii=False, indent=0))
+    print("PRIZ", len(out), [q["ad"] for q in out])
 
 
 def _yuz(name, P, uv, m):
@@ -359,3 +429,5 @@ def build(h):
     balkon_kapilari(h)
     kapamalar(h)
     mutfak_petegi(h)
+    lambalar(h)
+    prizler(h)

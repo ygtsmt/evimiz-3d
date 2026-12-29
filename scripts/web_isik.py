@@ -25,19 +25,25 @@ def doldur(a, m):
 
 
 def beyaz(mod, oda):
-    """beyaz ayari: duvar isiginin renk kaymasini buyuk olcude al (goz ve telefon da boyle yapar); yoksa gri koltuk kahverengi gorunur"""
-    f = R / f"data/isik_ham/{mod}_{oda}_y.npy"
-    if not f.exists(): return np.ones(3, np.float32)
-    a = np.load(f).astype(np.float32).reshape(-1, 3); a = a[a.max(1) > 1e-3]; L = a.mean(1); a = a[(L > np.percentile(L, 25)) & (L < np.percentile(L, 85))]; c = a.mean(0)
+    """beyaz ayari: duvar isiginin renk kaymasini buyuk olcude al (goz ve telefon da boyle yapar); yoksa gri koltuk kahverengi gorunur.
+    oda None: butun odalarin gunduz isigi birlikte -> tek ayar (oda oda ayri ayar kapi gecislerinde parkeyi farkli tonda gosteriyordu)"""
+    fs = [R / f"data/isik_ham/{mod}_{oda}_y.npy"] if oda else sorted((R / "data/isik_ham").glob(f"{mod}_*_y.npy"))
+    fs = [f for f in fs if f.exists()]
+    if not fs: return np.ones(3, np.float32)
+    a = np.concatenate([np.load(f).astype(np.float32).reshape(-1, 3) for f in fs]); a = a[a.max(1) > 1e-3]; L = a.mean(1); a = a[(L > np.percentile(L, 25)) & (L < np.percentile(L, 85))]; c = a.mean(0)
     return ((c.mean() / c) ** .8).astype(np.float32)
 
 
-def poz(mod, oda):
-    """odaya gore pozlama (goz alismasi): yapi yuzeylerine dusen isigin ortancasindan"""
+def poz(mod, oda, lamba=False):
+    """odaya gore pozlama (goz alismasi): yapi yuzeylerine dusen isigin ortancasindan; eskisinden biraz yumusak (us .75, en cok 10).
+    lamba: o odanin lambasi da acikken (gun + lamba)."""
     f = R / f"data/isik_ham/{mod}_{oda}_y.npy"
     if not f.exists(): return 1.
-    a = np.load(f).astype(np.float32).mean(2); a = a[a > 1e-4]
-    return float(np.clip((.54 / np.median(a)) ** .85, .7, 12)) if a.size else 1.
+    a = np.load(f).astype(np.float32)
+    fl = R / f"data/isik_ham/lamba_{oda}_y.npy"
+    if lamba and fl.exists(): a = a + np.load(fl).astype(np.float32)
+    a = a.mean(2); a = a[a > 1e-4]
+    return float(np.clip((.54 / np.median(a)) ** .75, .7, 10)) if a.size else 1.
 
 
 def tek(f):
@@ -63,8 +69,9 @@ def tek(f):
 isik = {}
 fs = sorted((R / "data/isik_ham").glob("*.npy"))
 if not fs: raise SystemExit("data/isik_ham bos: isik resimleri silinmesin diye durdum. Once isigi pisir (scripts/gezinti_yap.sh) ya da ev.json dosyasini elle duzenle.")
-PZ = {q: poz(*q) for q in {(f.stem.split("_")[0], f.stem.split("_")[1]) for f in fs}}
-BA = {q: beyaz(*q) for q in {(f.stem.split("_")[0], f.stem.split("_")[1]) for f in fs}}; print("beyaz ayari", {"/".join(k): [round(float(x), 2) for x in v] for k, v in sorted(BA.items())})
+PZ = {q: (poz("gunduz", q[1], True) if q[0] == "lamba" else poz(*q)) for q in {(f.stem.split("_")[0], f.stem.split("_")[1]) for f in fs}}
+B0 = beyaz("gunduz", None)   # tek beyaz ayari: lamba isigi da ayni ayarla (sicak kalir)
+BA = {q: B0 for q in {(f.stem.split("_")[0], f.stem.split("_")[1]) for f in fs}}; print("beyaz ayari", [round(float(x), 3) for x in B0])
 with ThreadPoolExecutor(4) as ex:
     for mod, k, v in ex.map(tek, fs):
         isik.setdefault(mod, {})[k] = v
@@ -83,8 +90,11 @@ ps = [p for p in (y.geoms if isinstance(y, MultiPolygon) else [y]) if p.area > .
 out = {"odalar": {k: {"ad": AD.get(k, k), "p": r["polygon"], "h": r.get("ceiling_h", 2.6), "m": [round(P[k].representative_point().x if not P[k].contains(P[k].centroid) else P[k].centroid.x, 3), round(P[k].centroid.y, 3)]} for k, r in odalar.items()},
        "yuru": [[[list(map(lambda v: round(v, 3), c)) for c in p.exterior.coords]] + [[[round(v, 3) for v in c] for c in i.coords] for i in p.interiors] for p in ps], "merkez": [.65, 3.8], "engel": ek, "pencere": [{"o": w["room"], "c": [round((w["p0"][i] + w["p1"][i]) / 2, 3) for i in (0, 1)], "w": round(abs(w["p0"][0] - w["p1"][0]) + abs(w["p0"][1] - w["p1"][1]), 3), "s": w.get("sill", 0)} for w in h["windows"] if w.get("room") in odalar],
        "kapi": [{"c": [round((d["p0"][i] + d["p1"][i]) / 2, 3) for i in (0, 1)], "w": round(abs(d["p0"][0] - d["p1"][0]) + abs(d["p0"][1] - d["p1"][1]), 3)} for d in h["doors"]], "sokul": json.loads((R / "data/sokul.json").read_text()) if (R / "data/sokul.json").exists() else {}, "baslangic": "hol", "isik": isik, "poz": {"gunduz": 1.0, "gece": 1.0}}
+for f in sorted((R / "data/isik_ham").glob("lamba_*_y.npy")):   # lamba acikken o odanin duvarlarina dusen ortalama isik: kodla cizilen kapilar bununla aydinlanir
+    o_ = f.stem.split("_")[1]; a = np.load(f).astype(np.float32).reshape(-1, 3) * B0; a = a[a.max(1) > 1e-4]
+    if o_ in out["odalar"] and a.size: out["odalar"][o_]["lambaOrt"] = [round(float(x), 4) for x in np.median(a, 0)]
 for (mod, o_), v in PZ.items():
-    if o_ in out["odalar"]: out["odalar"][o_].setdefault("pz", {})[mod] = round(v, 2)
+    if o_ in out["odalar"]: out["odalar"][o_].setdefault("pz", {})[mod] = round(v, 2)   # lamba: o odanin lambasi acikken
 bk = json.loads((R / "data/bakis.json").read_text()) if (R / "data/bakis.json").exists() else {}
 for k, v in bk.get("oda", {}).items():
     out["odalar"][k]["g"] = v
@@ -94,7 +104,8 @@ for k, v in json.loads((OUT.parents[1] / "data/esya_isigi.json").read_text()).it
     if k in out["odalar"]: out["odalar"][k]["ek"] = v
 if (R / "data/magnet.json").exists(): out["magnet"] = json.loads((R / "data/magnet.json").read_text())   # eve ozel suslemeler (uygulama.js magnetKur)
 if (R / "data/kapilar.json").exists(): out["kapilar"] = json.loads((R / "data/kapilar.json").read_text())   # ic kapi olculeri (scripts/kapilar.py, kapi.js)
+if (R / "data/prizler.json").exists(): out["prizler"] = json.loads((R / "data/prizler.json").read_text())   # priz ve anahtarlarin yeri (gezinti/priz.js cizer)
 if (R / "data/yenileme.json").exists():   # yenilenmis hal (acilista gorunen): yeni/eski birimler, parke, kapilar (uygulama.js 'yenileme')
     Y = json.loads((R / "data/yenileme.json").read_text()); Yb = json.loads((R / "data/yenileme_birim.json").read_text()) if (R / "data/yenileme_birim.json").exists() else {}
-    out["yenileme"] = {"yeni": Yb.get("yeni", []), "eski": Yb.get("eski", Y["eski"]), "yuzey": {k: Y["parke"]["tarif"] for k in Y["parke"]["yuzey"]}, "kapi": Y["kapi"]}
+    out["yenileme"] = {"yeni": Yb.get("yeni", []), "eski": Yb.get("eski", Y["eski"]), "yuzey": {k: Y["parke"]["tarif"] for k in Y["parke"]["yuzey"]}, "kapi": Y["kapi"], "lamba_acik": Y.get("lamba_acik", []), "lamba_grup": Y.get("lamba_grup", [])}
 (OUT / "ev.json").write_text(json.dumps(out, ensure_ascii=False)); print("isik", {k: len(v) for k, v in isik.items()}, "yurunur parca", len(ps), [round(p.area, 1) for p in ps], sum(f.stat().st_size for f in (OUT / "isik").iterdir()) // 1024, "KB")

@@ -308,7 +308,23 @@ if "--isiksiz" not in A:
     for m in bpy.data.materials:
         if m.users and m.node_tree:
             nt = m.node_tree; i = nt.nodes.new("ShaderNodeTexImage"); u = nt.nodes.new("ShaderNodeUVMap"); u.uv_map = "LM"; nt.links.new(u.outputs[0], i.inputs[0]); nodes[m.name] = i
+    def pisir(hedef, k, ad):
+        t = time.time(); r_ = rz[k.removesuffix("_b")]; im = bpy.data.images.new("LM", r_, r_, alpha=False, float_buffer=True); im.colorspace_settings.name = "Non-Color"
+        for m, i in nodes.items():
+            i.image = im; bpy.data.materials[m].node_tree.nodes.active = i
+        bpy.ops.object.select_all(action="DESELECT"); vl.objects.active = hedef[0]
+        for q in hedef: q.select_set(True); q.data.uv_layers.active = q.data.uv_layers["LM"]
+        bpy.ops.object.bake(type="DIFFUSE", pass_filter={"DIRECT", "INDIRECT"}, margin=0, use_clear=True, target="IMAGE_TEXTURES")
+        a = np.empty(r_ * r_ * 4, np.float32); im.pixels.foreach_get(a); a = a.reshape(r_, r_, 4)[::-1, :, :3]
+        np.save(NP / f"{ad}.npy", a.astype(np.float16)); bpy.data.images.remove(im)
+        print("PISTI", ad, r_, "ort", round(float(a.mean()), 4), "maks", round(float(a.max()), 2), round(time.time() - t), "sn", flush=True)
     for mod in MODS:
+        if mod == "lamba":   # her odanin yeni tavan lambasi tek basina (gun isigi yok); sayfa lamba acilinca o odanin yuzeylerine ekler
+            for r in sorted({k.split("_")[0] for k in bake if k.endswith(("_y", "_e"))}):
+                if not render.lamba_modu(h, r, next((g for g in YN.get("lamba_grup", []) if r in g), ())): continue
+                for k in (r + "_y", r + "_e"):
+                    if k in bake and k in ATL: pisir([bake[k]] + ([baken[k]] if k in baken else []), k, f"lamba_{k}")
+            continue
         render.isik_modu(mod == "gunduz", h)
         # bos 0: yenilenmis ev; 1: eski esyalari sokulmus oda (_b); 2: eski supurgelik, kartonpiyer, esikler (_t), yeniler saklanir
         for k, o, bos in [(k, o, 0) for k, o in bake.items() if k in ATL and k not in TT] + [(k + "_b", bake[k], 1) for k in ("mutfak_y", "banyo_y", "wc_y", "hol_y") if k in ATL] + [(q + "_e_b", o, 1) for q, o in KALAN.items() if q + "_e" in ATL] + [(k, bake[k], 2) for k in TT if k in ATL]:

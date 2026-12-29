@@ -1,0 +1,282 @@
+[
+{
+"ad": "Banyo_Elektrik_Kapagi",
+"tip": "anahtar",
+"oda": "banyo",
+"p": [
+-0.6195,
+8.03,
+1.35
+],
+"n": [
+1,
+0
+]
+},
+{
+"ad": "Hol_Anahtar_Bati_1",
+"tip": "anahtar",
+"oda": "hol",
+"p": [
+-0.55,
+3.16,
+1.345
+],
+"n": [
+1,
+0
+]
+},
+{
+"ad": "Hol_Anahtar_Bati_2",
+"tip": "anahtar",
+"oda": "hol",
+"p": [
+-0.55,
+3.535,
+1.345
+],
+"n": [
+1,
+0
+]
+},
+{
+"ad": "Hol_Anahtar_Giris",
+"tip": "anahtar",
+"oda": "hol",
+"p": [
+0.761,
+0.0,
+1.411
+],
+"n": [
+0,
+1
+]
+},
+{
+"ad": "Koridor_Anahtar_Banyo",
+"tip": "anahtar",
+"oda": "koridor",
+"p": [
+-0.66,
+6.85,
+1.408
+],
+"n": [
+1,
+0
+]
+},
+{
+"ad": "Koridor_Anahtar_WC",
+"tip": "anahtar",
+"oda": "koridor",
+"p": [
+0.55,
+3.9475,
+1.385
+],
+"n": [
+-1,
+0
+]
+},
+{
+"ad": "Oda1_Anahtar",
+"tip": "anahtar",
+"oda": "oda1",
+"p": [
+-0.79,
+6.715,
+1.392
+],
+"n": [
+-1,
+0
+]
+},
+{
+"ad": "Oda1_Priz",
+"tip": "priz",
+"oda": "oda1",
+"p": [
+-0.79,
+7.475,
+0.612
+],
+"n": [
+-1,
+0
+]
+},
+{
+"ad": "Oda2_Anahtar",
+"tip": "anahtar",
+"oda": "oda2",
+"p": [
+-0.67,
+3.93,
+1.434
+],
+"n": [
+-1,
+0
+]
+},
+{
+"ad": "Oda2_Priz",
+"tip": "priz",
+"oda": "oda2",
+"p": [
+-0.67,
+3.492,
+0.594
+],
+"n": [
+-1,
+0
+]
+},
+{
+"ad": "Oda2_Priz_TV",
+"tip": "tv",
+"oda": "oda2",
+"p": [
+-0.67,
+3.313,
+0.594
+],
+"n": [
+-1,
+0
+]
+},
+{
+"ad": "Oda2_Priz_Telefon",
+"tip": "data",
+"oda": "oda2",
+"p": [
+-0.67,
+3.125,
+0.594
+],
+"n": [
+-1,
+0
+]
+},
+{
+"ad": "Oda3_Anahtar",
+"tip": "anahtar",
+"oda": "oda3",
+"p": [
+-0.66,
+0.594,
+1.396
+],
+"n": [
+-1,
+0
+]
+},
+{
+"ad": "Oda3_Priz",
+"tip": "priz",
+"oda": "oda3",
+"p": [
+-0.66,
+0.325,
+0.61
+],
+"n": [
+-1,
+0
+]
+},
+{
+"ad": "Salon_Anahtar",
+"tip": "anahtar",
+"oda": "salon",
+"p": [
+1.92,
+4.15,
+1.366
+],
+"n": [
+1,
+0
+]
+},
+{
+"ad": "Salon_Anahtar_Guney",
+"tip": "kor",
+"oda": "salon",
+"p": [
+4.36,
+2.69,
+1.392
+],
+"n": [
+0,
+1
+]
+},
+{
+"ad": "Salon_Priz_Guney",
+"tip": "priz",
+"oda": "salon",
+"p": [
+3.936,
+2.69,
+0.586
+],
+"n": [
+0,
+1
+]
+},
+{
+"ad": "Salon_Priz_TEL",
+"tip": "data",
+"oda": "salon",
+"p": [
+1.9204,
+6.008,
+0.587
+],
+"n": [
+1,
+0
+]
+},
+{
+"ad": "Salon_Priz_TV",
+"tip": "tv",
+"oda": "salon",
+"p": [
+1.92,
+5.866,
+0.587
+],
+"n": [
+1,
+0
+]
+},
+{
+"ad": "WC_Anahtar",
+"tip": "anahtar",
+"oda": "wc",
+"p": [
+1.7195,
+4.889,
+1.396
+],
+"n": [
+-1,
+0
+]
+}
+]

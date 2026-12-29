@@ -171,6 +171,8 @@ export function kapiKur(E) {
   }
   function isikYaz(id) {
     const o = kur[id], P = o.nokta, a = o.lm.image.data, h16 = THREE.DataUtils.toHalfFloat, V = {}; for (const b in P) V[b] = doldur(P[b].map(s => s.map(renkAl)), BOLGE[b].n);
+    { const q = K()[id], A = r => S.lamba?.[r] && S.ev.odalar[r]?.lambaOrt, a0 = A(q.oda[0]), a1 = A(q.oda[1]), ek = (b, x) => { if (x && V[b]) V[b] = V[b].map(s => s.map(v => v && v.map((c, i) => c + x[i] * Math.PI))); };   /* oda lambasi aciksa kapinin o yuzune ortalama lamba isigi */
+      for (const b of ['hol', 'kh']) ek(b, a0); for (const b of ['oda', 'ko']) ek(b, a1); const ort = a0 && a1 ? a0.map((c, i) => (c + a1[i]) / 2) : (a0 || a1) && (a0 || a1).map(c => c / 2); for (const b of ['sol', 'sag', 'ust', 'uc', 'men']) ek(b, ort); }
     if (o.d.a) { const m = K()[id].k === 1 ? 0 : 7; V.oda = V.oda.map(s => s.map((v, i) => kar(v, s[7 - m], .6 * Math.abs(i - (7 - m)) / 7))); }   // eski kapi acik dururken mentese tarafina dusen golge
     if (o.d.a) for (const [b, c, f] of [['kh', 'hol', .94], ['ko', 'oda', .97]]) V[b] = V[b].map((s, j) => s.map((_, i) => kar(V[c][Math.min(14, j)][0], V[c][Math.min(14, j)][7], K()[id].k === 1 ? i / 7 : 1 - i / 7).map(v => v * f)));   // kapali kapi: iki yandaki kasanin isigi
     if (o.d.a) for (const [b, i] of [['sol', 0], ['sag', 7], ['ust', -1]]) V[b] = V[b].map((_, j) => [.93, .84, .7].map(f => (i < 0 ? kar(V.hol[14][0], V.hol[14][7], j / 15) : V.hol[Math.min(14, j)][i]).map(v => v * f)));

@@ -1,5 +1,5 @@
 {
- "_not": "Yenileme (27 Aralik 2026). Evin acilista gorunen hali budur; 'Tadilatsiz hali' eski hali gosterir. 'eski': yerine yenisi konan Blender birimleri (yenide gizlenir). Yeni birimlerin adi '_Yeni' ile biter (scripts/yenileme.py). 'parke': parke dosenen yuzeyler (birim|malzeme) ve tarif. Pencereler: antrasit, uc esit bolme, orta kanat acilir (banyo/wc tek kanat); balkon kapilari boydan cam antrasit; mutfakta ayni kasadaki pencere tek acilir kanat (camda dogalgaz menfezi). 'kapi': yedi ic kapinin hali (gezinti/kapi.js). kapi_pervaz: kapi kasasi/pervaz eni (m); mutfakta raf kapiya 5,6 cm, 7 cm'lik pervaz rafa giriyordu. Olculer fotograftan tahmindir: siparisten once metreyle olc. 29 Aralik: salon balkon kapisi ve banyonun kuzey penceresi duvarla kapandi; banyonun aydinlik penceresi ve tuvalet penceresi kapandi, yerlerinde menfez (scripts/yenileme.py KAPANAN). Mutfak penceresi sabit cam (kolsuz); petek balkon kapisina yaklasti (bosluk %25'e indi). Pencere ve balkon kapisi profilleri kalin, gonyeli, kademeli.",
+ "_not": "Yenileme (27 Aralik 2026). Evin acilista gorunen hali budur; 'Tadilatsiz hali' eski hali gosterir. 'eski': yerine yenisi konan Blender birimleri (yenide gizlenir). Yeni birimlerin adi '_Yeni' ile biter (scripts/yenileme.py). 'parke': parke dosenen yuzeyler (birim|malzeme) ve tarif. Pencereler: antrasit, uc esit bolme, orta kanat acilir (banyo/wc tek kanat); balkon kapilari boydan cam antrasit; mutfakta ayni kasadaki pencere tek acilir kanat (camda dogalgaz menfezi). 'kapi': yedi ic kapinin hali (gezinti/kapi.js). kapi_pervaz: kapi kasasi/pervaz eni (m); mutfakta raf kapiya 5,6 cm, 7 cm'lik pervaz rafa giriyordu. Olculer fotograftan tahmindir: siparisten once metreyle olc. 29 Aralik: salon balkon kapisi ve banyonun kuzey penceresi duvarla kapandi; banyonun aydinlik penceresi ve tuvalet penceresi kapandi, yerlerinde menfez (scripts/yenileme.py KAPANAN). Mutfak penceresi sabit cam (kolsuz); petek balkon kapisina yaklasti (bosluk %25'e indi). Pencere ve balkon kapisi profilleri kalin, gonyeli, kademeli. 29 Aralik aksam: avize ve sarkitlar yerine her odada sade plafonyer (lambaya tiklayinca yanar); priz ve anahtarlar sayfada kodla cizilir (gezinti/priz.js, data/prizler.json). lamba_acik: acilista lambasi yanik odalar (penceresiz giris, koridor, banyo, tuvalet; lambasiz gunduz cok karanlik).",
  "kapi_pervaz": 0.055,
  "eski": [
   "Salon_Supurgelik",
@@ -41,7 +41,43 @@
   "Mutfak_Balkon_Dogramasi",
   "Balkon_Kapisi_salon_Kose_Profili",
   "Mutfak_Petek",
-  "Mutfak_Petek_Govde"
+  "Mutfak_Petek_Govde",
+  "Isik_hol",
+  "Isik_koridor",
+  "Isik_salon",
+  "Isik_oda1",
+  "Isik_oda2",
+  "Isik_oda3",
+  "Isik_mutfak",
+  "Isik_banyo",
+  "Isik_wc",
+  "Salon_Avize",
+  "Oda1_Sarkit",
+  "Oda2_Sarkit",
+  "Oda3_Sarkit",
+  "Oda1_Tavan_Gobegi",
+  "Oda2_Tavan_Gobegi",
+  "Oda3_Tavan_Gobegi",
+  "Banyo_Elektrik_Kapagi",
+  "Hol_Anahtar_Bati_1",
+  "Hol_Anahtar_Bati_2",
+  "Hol_Anahtar_Giris",
+  "Koridor_Anahtar_Banyo",
+  "Koridor_Anahtar_WC",
+  "Oda1_Anahtar",
+  "Oda1_Priz",
+  "Oda2_Anahtar",
+  "Oda2_Priz",
+  "Oda2_Priz_TV",
+  "Oda2_Priz_Telefon",
+  "Oda3_Anahtar",
+  "Oda3_Priz",
+  "Salon_Anahtar",
+  "Salon_Anahtar_Guney",
+  "Salon_Priz_Guney",
+  "Salon_Priz_TEL",
+  "Salon_Priz_TV",
+  "WC_Anahtar"
  ],
  "parke": {
   "yuzey": [
@@ -155,5 +191,17 @@
    "kt": "yuvarlak",
    "kc": "krom"
   }
- }
+ },
+ "lamba_acik": [
+  "hol",
+  "koridor",
+  "banyo",
+  "wc"
+ ],
+ "lamba_grup": [
+  [
+   "hol",
+   "koridor"
+  ]
+ ]
 }

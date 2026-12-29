@@ -95,7 +95,13 @@ for s in src["dograma"]["secenekler"]:   # dograma profilleri boyuna surulmus: U
 for m in out:                 # karolarda gorunen ad: urun adindan olcu ve tekrarlar ayiklanir
     if "ad_" in m: m["ad"] = m.pop("ad_") or m["ad"]
 ids = [m["id"] for m in out]; assert len(ids) == len(set(ids)), [i for i in ids if ids.count(i) > 1]
+# priz ve anahtar serileri: sayfa (gezinti/priz.js) kodla cizer; cerceve bicimi kare | yuvarlak | ince
+priz = [{"id": "genel", "marka": "Genel", "seri": "Sade", "cerceve": "kare", "renkler": [{"id": "beyaz", "ad": "Beyaz", "kod": None, "c": "#f2f2ef", "yaklasik": True}]}]
+for q in src.get("priz", {}).get("seriler", []):
+    priz.append({"id": slug(q["marka"] + "_" + q["seri"]), "marka": q["marka"], "seri": q["seri"], "cerceve": q["cerceve"], "tahmin": bool(q.get("bicim_tahmini")),
+                 "renkler": [{"id": slug(r["ad"]), "ad": r["ad"], "kod": r.get("kod"), "c": r["hex"], "yaklasik": bool(r.get("yaklasik", True))} for r in q["renkler"]]})
+    rid = [r["id"] for r in priz[-1]["renkler"]]; assert len(rid) == len(set(rid)), (q["seri"], rid)
 p = R / "gezinti/data/katalog.json"; k = json.loads(p.read_text())
-k["malzeme"] = [m for m in k["malzeme"] if not m.get("marka")] + out
+k["malzeme"] = [m for m in k["malzeme"] if not m.get("marka")] + out; k["priz"] = priz
 p.write_text(json.dumps(k, ensure_ascii=False, indent=0))
 print(len(out), "marka secenegi", len(ortL), "doku", sum(f.stat().st_size for f in OUT.iterdir()) // 1024, "KB")

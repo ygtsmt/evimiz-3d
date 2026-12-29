@@ -328,6 +328,12 @@ Süreç
 - Karar: sitede şifre olmadığı için kapı ve döşeme okuması birlikte günde 40 ile sınırlı.
 - Ders: parkede tahtayı aynalayarak uzatmak kaleydoskop gibi durdu → parçalar birbirine eritilir. Büyük mermer plakayı dikişsiz doku yapmak ek yerlerini bulandırdı → tek büyük karo sayılır.
 
+# Bölüm 8: ışık, lamba, priz (29 Aralık akşamı)
+
+- İstekler: "ışıklardan dolayı parkeler farklı gözüküyor"; "ışık açma kapatma olsun, prizde değil direkt lambaya tıklayınca"; "evdeki avizeleri kaldır, sadece lambalar kalsın"; "prizleri düzelt, daha detaylı ve iyi gözüksün, piyasada bilinen modelleri, renkleri ekle"; "ahşaplar yatay çizgisel, boylamasına olmalı"; "pimapen tek parça gibi değil, kasa ve kanat ayrı, pervazlı"; "koridordaki parkeler tek olsun, 2 parça değil".
+- Sebep (parke): gündüz pişirmesinde penceresiz giriş, koridor, banyo, tuvalette lambalar yanıktı (lamba lekesi) ve her odanın ışığına ayrı beyaz ayarı yapılıyordu (kapı geçişinde ton farkı). Çözüm: gündüz lambalar sönük, tek beyaz ayarı, yumuşak göz alışması; lamba ışığı ayrı pişip tıklayınca ekleniyor.
+- Priz serileri resmi sitelerden (Makel ve Günsan'ın bazı sayfaları bot engelli; Makel PDF fiyat listesi, Günsan e-katalog kullanıldı).
+
 # Bölüm 7: mutfak peteği, sabit cam, gerçekçi pencere profili (29 Aralık)
 
 - İstek: "peteği sola doğru hizala, tam sıfıra sıfır yapma ama balkon kapısına yaklaştır; arasındaki boşluk %75 azalsın." Yapıldı: 17,3 cm → 4,3 cm, vanalar ve borular birlikte kaydı.

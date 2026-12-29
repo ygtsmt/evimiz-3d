@@ -92,6 +92,17 @@ def isik_modu(day, h):
             l = bpy.data.lights.new("Portal", "AREA"); l.shape = "RECTANGLE"; l.size, l.size_y = math.hypot(x1 - x0, y1 - y0), z1 - z0; l.cycles.is_portal = True
             o = bpy.data.objects.new("Portal", l); s.collection.objects.link(o); o.rotation_euler = d.to_track_quat("-Z", "Y").to_euler(); o.location = Vector((cx, cy, (z0 + z1) / 2)) - d * .21; _im["gun"].append(o)
     set_world("day" if day else "night", 3.0 if day else 1.0)
-    for o, r in _im["lamba"]: o.hide_render = day and r not in PENCERESIZ
+    for o, r in _im["lamba"]: o.hide_render = day   # gunduz butun lambalar sonuk (sayfada lamba isigi ayri pisirilir: lamba_modu)
     for i, v in _im["isima"]: i.default_value = 0 if day else v
     for o in _im["gun"]: o.hide_render = not day
+
+
+def lamba_modu(h, rid, grup=()):
+    """Yalniz bir odanin yeni tavan lambasi (Yeni_<oda>_isik) yanar; gok, gunes, pencere portallari kapali. Sayfa bu katkiyi lamba acilinca ekler.
+    grup: birlikte yanan odalar (tek mekan, ornek giris + koridor): hepsinin lambasi yanar, yoksa sinirda isik dikisi kalir."""
+    isik_modu(True, h); set_world("night", 0.0)
+    for o in _im["gun"]: o.hide_render = True
+    var = False
+    for o, r in _im["lamba"]:
+        o.hide_render = not ((r == rid or r in grup) and o.name.startswith("Yeni_")); var |= not o.hide_render
+    return var
