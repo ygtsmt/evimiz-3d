@@ -3520,7 +3520,7 @@
 "h": 1.83,
 "c": "#b67144",
 "ns": 0.4,
-"rot": 90,
+"rot": 0,
 "r": 0.42
 },
 {
@@ -3540,7 +3540,7 @@
 "h": 1.83,
 "c": "#b47135",
 "ns": 0.4,
-"rot": 90,
+"rot": 0,
 "r": 0.42
 },
 {
@@ -3560,7 +3560,7 @@
 "h": 1.83,
 "c": "#c68a4f",
 "ns": 0.4,
-"rot": 90,
+"rot": 0,
 "r": 0.42
 },
 {
@@ -3580,7 +3580,7 @@
 "h": 1.83,
 "c": "#7c3a2a",
 "ns": 0.4,
-"rot": 90,
+"rot": 0,
 "r": 0.42
 },
 {
@@ -3628,7 +3628,7 @@
 "h": 1.83,
 "c": "#66422a",
 "ns": 0.4,
-"rot": 90,
+"rot": 0,
 "r": 0.42
 },
 {
@@ -3662,7 +3662,7 @@
 "h": 1.83,
 "c": "#79472c",
 "ns": 0.4,
-"rot": 90,
+"rot": 0,
 "r": 0.42
 },
 {
@@ -3682,7 +3682,7 @@
 "h": 1.83,
 "c": "#9c663b",
 "ns": 0.4,
-"rot": 90,
+"rot": 0,
 "r": 0.42
 },
 {
@@ -3740,6 +3740,66 @@
 "yaklasik": true,
 "c": "#f4f4f2",
 "r": 0.42
+},
+{
+"id": "do_winhouse_ceviz",
+"ad": "Ceviz",
+"grup": "Winhouse · ustanın numuneleri",
+"sinif": [
+"dograma"
+],
+"marka": "Winhouse",
+"kod": null,
+"alt": "Lamine (sıra 5) · kod belirtilmemiş",
+"yaklasik": true,
+"d": "kat/marka/kaplama_d.webp",
+"n": "kat/marka/kaplama_n.webp",
+"w": 1.83,
+"h": 1.83,
+"c": "#9b6645",
+"ns": 0.4,
+"rot": 0,
+"r": 0.42
+},
+{
+"id": "do_winhouse_altin_mese",
+"ad": "Altın Meşe",
+"grup": "Winhouse · ustanın numuneleri",
+"sinif": [
+"dograma"
+],
+"marka": "Winhouse",
+"kod": null,
+"alt": "Lamine (sıra 1) · kod belirtilmemiş",
+"yaklasik": true,
+"d": "kat/marka/kaplama_d.webp",
+"n": "kat/marka/kaplama_n.webp",
+"w": 1.83,
+"h": 1.83,
+"c": "#d08a55",
+"ns": 0.4,
+"rot": 0,
+"r": 0.42
+},
+{
+"id": "do_winhouse_antrasit_ahsap_dokulu",
+"ad": "Antrasit ahşap dokulu",
+"grup": "Winhouse · ustanın numuneleri",
+"sinif": [
+"dograma"
+],
+"marka": "Winhouse",
+"kod": null,
+"alt": "Lamine (sıra 15), ahşap dokulu kabartmalı · kod belirtilmemiş",
+"yaklasik": true,
+"d": "kat/marka/kaplama_d.webp",
+"n": "kat/marka/kaplama_n.webp",
+"w": 1.83,
+"h": 1.83,
+"c": "#505155",
+"ns": 1.6,
+"rot": 0,
+"r": 0.5
 }
 ],
 "urun": [

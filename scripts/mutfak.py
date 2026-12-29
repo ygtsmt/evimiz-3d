@@ -786,11 +786,12 @@ def petek_govde(name, w, h, y0, y1, z, m="radiator_white"):
         prism(name + "_izgara", [(.0002, y0 + .0165), (w - .0002, y0 + .0165), (w - .0002, ar - .0008), (.0002, ar - .0008)], z + h - .007, z + h - .0055, m, 0, grain=None, holes=delik)
 
 
-def petek(E):
+def petek(E, ad="Mutfak_Petek", govde="Mutfak_Petek_Govde", kay=0.0):
+    """kay: duvar boyunca balkon kapisina dogru kaydirma (m); yenilemede yeni birim adlariyla cagrilir (scripts/yenileme.py)."""
     w, h, z = .505, .600, .106
-    y0 = min(E.W["p0"][1], E.W["p1"][1]) + .140
-    with group("Mutfak_Petek"), on_wall((E.xE, y0), "E"):
-        petek_govde("Mutfak_Petek_Govde", w, h, .030, .122, z)
+    y0 = min(E.W["p0"][1], E.W["p1"][1]) + .140 + kay
+    with group(ad), on_wall((E.xE, y0), "E"):
+        petek_govde(govde, w, h, .030, .122, z)
         yc = .070
         for nm, zz in (("ust", z + h - .040), ("alt", z + .045)):
             # sag tarafta (evye yonu): vana, yatay beyaz boru, duvara dirsek, rozet

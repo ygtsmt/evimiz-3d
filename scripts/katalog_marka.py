@@ -87,9 +87,11 @@ for s in src["boya"]["secenekler"]:
 for s in src["kapi"]["secenekler"]:
     t = ton("kaplama", kaplama(), s["hex"]) | {"rot": 90} if s["desen"] == "ahsap" else {"c": s["hex"]}
     ekle("kapi", s, "RAL renkleri" if s["marka"] == "RAL" else f"{s['marka']} kapı renkleri", ["kapi"], t | {"r": .42}, s["kod"] if s["marka"] == "RAL" else " · ".join(x for x in (s["seri"], KOD(s)) if x))
-for s in src["dograma"]["secenekler"]:
-    t = ton("kaplama", kaplama(), s["hex"]) | {"rot": 90} if s["desen"] == "ahsap" else {"c": s["hex"]}
-    ekle("dograma", s, f"{s['marka']} PVC renkleri", ["dograma"], t | {"r": .42}, KOD(s))
+for s in src["dograma"]["secenekler"]:   # dograma profilleri boyuna surulmus: UV'nin v'si profilin boyu, damar dondurulmez
+    t = ton("kaplama", kaplama(), s["hex"]) | {"rot": 0} if s["desen"] == "ahsap" else {"c": s["hex"]}
+    if s.get("kabartma"): t |= {"ns": 1.6}                 # ahsap dokulu kabartmali folyo: lif kabartmasi belirgin
+    alt = " · ".join(x for x in (s["seri"] if s.get("grup") else "", KOD(s)) if x)
+    ekle("dograma", s, s.get("grup") or f"{s['marka']} PVC renkleri", ["dograma"], t | {"r": .5 if s.get("kabartma") else .42}, alt)
 for m in out:                 # karolarda gorunen ad: urun adindan olcu ve tekrarlar ayiklanir
     if "ad_" in m: m["ad"] = m.pop("ad_") or m["ad"]
 ids = [m["id"] for m in out]; assert len(ids) == len(set(ids)), [i for i in ids if ids.count(i) > 1]

@@ -405,6 +405,11 @@
      "url": "https://www.firatpen.com.tr/kalite-belgeleri",
      "tarih": "2026-12-29",
      "not": "Belge listesi: 'Beyaz PVC Pencere ve Kapı Profilleri' ve 'Lamine Kaplama PVC Pencere ve Kapı Profilleri' için EPD/İklim Beyanı — beyaz standart profilin kaynağı."
+    },
+    {
+     "url": "https://www.winhouse.com.tr/pvc-pencere-ve-kapi-sistemleri/lamine-kaplama-pvc-pencere",
+     "tarih": "2026-12-29",
+     "not": "Winhouse (Fırat grubu) lamine renk tablosu: 21 renk, kod yok (yalnız sıra no). Giriş metni Antrasit'i ahşap desenli lamineler arasında sayıyor; ayrıca 'Smooth Antrasit' var."
     }
    ],
    "secenekler": [
@@ -561,6 +566,43 @@
      "kaynak": "https://www.firatpen.com.tr/kalite-belgeleri",
      "not": "kod belirtilmemiş. Standart (laminesiz) profil rengi; lamine listesinde görünür değil, 'Beyaz PVC Pencere ve Kapı Profilleri için EPD Dokümanı / İklim Beyanı' belge adlarında geçiyor.",
      "marka": "Fıratpen"
+    },
+    {
+     "marka": "Winhouse",
+     "grup": "Winhouse · ustanın numuneleri",
+     "seri": "Lamine (sıra 5)",
+     "ad": "Ceviz",
+     "kod": null,
+     "desen": "ahsap",
+     "hex": "#8a5a3c",
+     "yaklasik": true,
+     "kaynak": "https://www.winhouse.com.tr/pvc-pencere-ve-kapi-sistemleri/lamine-kaplama-pvc-pencere",
+     "not": "kod belirtilmemiş (sitede yalnız sıra no). Ev sahibinin PVC ustasının getirdiği Winhouse numunesi; numunenin bu resmi renkle eşleştirilmesi tondan tahmin. Ton numune fotoğrafından (gün ışığı/parlama düzeltildi), yaklaşık."
+    },
+    {
+     "marka": "Winhouse",
+     "grup": "Winhouse · ustanın numuneleri",
+     "seri": "Lamine (sıra 1)",
+     "ad": "Altın Meşe",
+     "kod": null,
+     "desen": "ahsap",
+     "hex": "#b97a4a",
+     "yaklasik": true,
+     "kaynak": "https://www.winhouse.com.tr/pvc-pencere-ve-kapi-sistemleri/lamine-kaplama-pvc-pencere",
+     "not": "kod belirtilmemiş (sitede yalnız sıra no). Ev sahibinin PVC ustasının getirdiği Winhouse numunesi; numunenin bu resmi renkle eşleştirilmesi tondan tahmin. Ton numune fotoğrafından (gün ışığı/parlama düzeltildi), yaklaşık."
+    },
+    {
+     "marka": "Winhouse",
+     "grup": "Winhouse · ustanın numuneleri",
+     "seri": "Lamine (sıra 15), ahşap dokulu kabartmalı",
+     "ad": "Antrasit ahşap dokulu",
+     "kod": null,
+     "desen": "ahsap",
+     "kabartma": true,
+     "hex": "#46474a",
+     "yaklasik": true,
+     "kaynak": "https://www.winhouse.com.tr/pvc-pencere-ve-kapi-sistemleri/lamine-kaplama-pvc-pencere",
+     "not": "kod belirtilmemiş (sitede yalnız sıra no). Ev sahibinin PVC ustasının getirdiği Winhouse numunesi; numunenin bu resmi renkle eşleştirilmesi tondan tahmin. Ton numune fotoğrafından (gün ışığı/parlama düzeltildi), yaklaşık. Yüzeyde ince dikey ahşap lifi kabartması."
     }
    ]
   },

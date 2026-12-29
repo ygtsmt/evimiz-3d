@@ -1402,6 +1402,20 @@
 "sss": 0.0,
 "var": 0.0
 },
+"kol_gumus": {
+"kind": "flat",
+"color": "#c9cacb",
+"rough": 0.28,
+"metal": 0.85,
+"coat": 0.0,
+"trans": 0.0,
+"ior": 1.45,
+"emit": 0.0,
+"bump": 0.0,
+"bump_scale": 60,
+"sss": 0.0,
+"var": 0.0
+},
 "kombi_alt": {
 "kind": "flat",
 "color": "#3b3b3d",

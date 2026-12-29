@@ -1,5 +1,5 @@
 {
- "_not": "Yenileme (27 Aralik 2026). Evin acilista gorunen hali budur; 'Tadilatsiz hali' eski hali gosterir. 'eski': yerine yenisi konan Blender birimleri (yenide gizlenir). Yeni birimlerin adi '_Yeni' ile biter (scripts/yenileme.py). 'parke': parke dosenen yuzeyler (birim|malzeme) ve tarif. Pencereler: antrasit, uc esit bolme, orta kanat acilir (banyo/wc tek kanat); balkon kapilari boydan cam antrasit; mutfakta ayni kasadaki pencere tek acilir kanat (camda dogalgaz menfezi). 'kapi': yedi ic kapinin hali (gezinti/kapi.js). kapi_pervaz: kapi kasasi/pervaz eni (m); mutfakta raf kapiya 5,6 cm, 7 cm'lik pervaz rafa giriyordu. Olculer fotograftan tahmindir: siparisten once metreyle olc. 29 Aralik: salon balkon kapisi ve banyonun kuzey penceresi duvarla kapandi; banyonun aydinlik penceresi ve tuvalet penceresi kapandi, yerlerinde menfez (scripts/yenileme.py KAPANAN).",
+ "_not": "Yenileme (27 Aralik 2026). Evin acilista gorunen hali budur; 'Tadilatsiz hali' eski hali gosterir. 'eski': yerine yenisi konan Blender birimleri (yenide gizlenir). Yeni birimlerin adi '_Yeni' ile biter (scripts/yenileme.py). 'parke': parke dosenen yuzeyler (birim|malzeme) ve tarif. Pencereler: antrasit, uc esit bolme, orta kanat acilir (banyo/wc tek kanat); balkon kapilari boydan cam antrasit; mutfakta ayni kasadaki pencere tek acilir kanat (camda dogalgaz menfezi). 'kapi': yedi ic kapinin hali (gezinti/kapi.js). kapi_pervaz: kapi kasasi/pervaz eni (m); mutfakta raf kapiya 5,6 cm, 7 cm'lik pervaz rafa giriyordu. Olculer fotograftan tahmindir: siparisten once metreyle olc. 29 Aralik: salon balkon kapisi ve banyonun kuzey penceresi duvarla kapandi; banyonun aydinlik penceresi ve tuvalet penceresi kapandi, yerlerinde menfez (scripts/yenileme.py KAPANAN). Mutfak penceresi sabit cam (kolsuz); petek balkon kapisina yaklasti (bosluk %25'e indi). Pencere ve balkon kapisi profilleri kalin, gonyeli, kademeli.",
  "kapi_pervaz": 0.055,
  "eski": [
   "Salon_Supurgelik",
@@ -39,7 +39,9 @@
   "Balkon_Kapisi_salon_Esik",
   "Balkon_Kapisi_oda1_Esik",
   "Mutfak_Balkon_Dogramasi",
-  "Balkon_Kapisi_salon_Kose_Profili"
+  "Balkon_Kapisi_salon_Kose_Profili",
+  "Mutfak_Petek",
+  "Mutfak_Petek_Govde"
  ],
  "parke": {
   "yuzey": [

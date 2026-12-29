@@ -328,6 +328,14 @@ Süreç
 - Karar: sitede şifre olmadığı için kapı ve döşeme okuması birlikte günde 40 ile sınırlı.
 - Ders: parkede tahtayı aynalayarak uzatmak kaleydoskop gibi durdu → parçalar birbirine eritilir. Büyük mermer plakayı dikişsiz doku yapmak ek yerlerini bulandırdı → tek büyük karo sayılır.
 
+# Bölüm 7: mutfak peteği, sabit cam, gerçekçi pencere profili (29 Aralık)
+
+- İstek: "peteği sola doğru hizala, tam sıfıra sıfır yapma ama balkon kapısına yaklaştır; arasındaki boşluk %75 azalsın." Yapıldı: 17,3 cm → 4,3 cm, vanalar ve borular birlikte kaydı.
+- İstek: "balkon kapısının yanındaki pencerede kulp olmayacak." Mutfak penceresi sabit cam, menfez camda.
+- İstek: referans pencere görseliyle "pencereler de böyle olacak, şu anki kötü gözüküyor". Kalın gönyeli kademeli profil, üç bölme dıştan dışa eşit, orta kanat önde, kol solda açık gri, menteşe sağda. Balkon kapıları ve mutfak penceresi de aynı profil diliyle.
+
+- İstek: PVC ustasının getirdiği 3 Winhouse numunesi ayrı başlıkta. Eklendi: "Winhouse · ustanın numuneleri": Ceviz, Altın Meşe, Antrasit ahşap dokulu (adlar winhouse.com.tr lamine tablosundan, kod yok, numuneyle eşleştirme tondan tahmin). Numune fotoğrafları repoya konmadı.
+
 # Bölüm 6: balkon kapıları ve kapanan açıklıklar (29 Aralık)
 
 - İstek: "balkon kapısını yarım cam değil de tam cam yap". Sonra canlı sitede ekran görüntüsüyle: "salondaki balkon kapısı ve banyodaki direkt karşıdaki pencere duvar örülecek, onları kaldır, kapat. Banyoda kalan diğer pencere ve tuvaletteki pencerede menfez olacak."
