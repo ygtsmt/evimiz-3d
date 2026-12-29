@@ -328,6 +328,13 @@ Süreç
 - Karar: sitede şifre olmadığı için kapı ve döşeme okuması birlikte günde 40 ile sınırlı.
 - Ders: parkede tahtayı aynalayarak uzatmak kaleydoskop gibi durdu → parçalar birbirine eritilir. Büyük mermer plakayı dikişsiz doku yapmak ek yerlerini bulandırdı → tek büyük karo sayılır.
 
+# Bölüm 5: gerçek marka katalogları (29 Aralık)
+
+- İstek: "kapı renklerini güzel bir katalogdan seçtirmeni istiyorum, gerçek kataloglardaki renk kodları gibi; pencereler için Fıratpen'in katalog renklerinden; aynı şekilde parkeler, fayanslar her şey için gerçekte kullanılan renkler, şekiller, türler."
+- Yapıldı: AGT, Çamsan, VitrA, Kalebodur, Çanakkale Seramik, Filli Boya, Marshall, Fıratpen, RAL, Tosya Ahşap. Her seçenek resmi siteden okundu, kaynak `data/katalog_kaynak.json`.
+- Karar: repo herkese açık, markaların fotoğrafı/dokusu konmadı. Görünüm serbest lisanslı dokunun o tona ve gerçek ebada getirilmesi. Renk yaklaşık; panelde "gerçek numuneye bakın" yazıyor.
+- Bulunamayan: Fıratpen, Filli Boya, Marshall renk kodu (sitelerde yok); RAL'in resmi Türkçe adı; Fıratpen'in sitesinde "22 renk" yazıp 13'ünü göstermesi (görünen 13 + beyaz alındı).
+
 # Bölüm 4: yenileme (27 Aralık gecesi)
 
 - Nişanlısı kendi bilgisayarında bir yenileme yaptırmış ama GitHub'a gönderememiş; elimizde yalnız o işin özeti (MD) vardı. Ev sahibi "kız arkadaşımın dedikleri yapılsın" dedi; bu repoda özetteki gibi yeniden yapıldı.

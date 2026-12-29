@@ -24,6 +24,11 @@ Units: metres. Plan/Blender coords `(x, y, z up)`; three = `(x, z, -y)`; helper 
 - `dosemepanel.js`: `foto` -> `oku` (`api/doseme`) -> `bulunan` -> `bitir` -> `ayar`; elle yol `isaret`. Zemin ve duvar paneline `parca()` ekler. `uygulama.js` içinde `DOS`, `dosP()`.
 - `dikKay(o)`: banyo ve mutfakta alt duvar, bordür, üst duvar ayrı parçadır; yeni kaplama yerden tavana tek sıra gitsin diye kaydırılır (katalogdaki fayanslar için de).
 
+### Marka katalogları (29 Aralık)
+- `katalog.json` `malzeme` içinde `marka` alanlı girdiler: `{id, ad, grup, sinif, marka, kod, alt (panelde adın altındaki satır), yaklasik, c, r, d?, n?, w?, h?, rot?}`. Kaynak `data/katalog_kaynak.json`, üreten `scripts/katalog_marka.py`; `scripts/katalog.py` bunları silmez.
+- Yeni sınıflar: `dograma` (pencere ve balkon kapısı çerçevesine tıklayınca, `yuzeyPanel` `ek`), `kapi` (kapı paneli "Katalog renkleri" ve eski kapıyı boyarken).
+- `yuzeyPanel`: önce marka grupları, sonra eski seçenekler "Genel · ..."; son marka grubunun altında yaklaşık renk uyarısı (`KATNOT`). Kart `title` ve `small` ile kod/ebat gösterir.
+
 ### Yenileme (27 Aralık gecesi eklendi, aşağıdaki haritada yok)
 - Veri: `ev.json` `yenileme = {yeni: [birim], eski: [birim], yuzey: {anahtar: tarif}, kapi: {Oda1: {...}}}` (`scripts/web_isik.py`, kaynak `data/yenileme.json` + `data/yenileme_birim.json`). Geometri `scripts/yenileme.py`; yeni birimlerin adı `_Yeni` ile biter.
 - Durum: `S.durum.yeni = 1` yenilenmiş hal. `topla()` bunu `yeni: 1` diye yazar; işaretsiz eski kayıtlar ve "Tadilatsız hali" (`{}`) eski evi gösterir. Açılışta kayıt yoksa `yeniHal()` kurulur (parke tabanı + yedi kapı).

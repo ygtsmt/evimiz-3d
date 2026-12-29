@@ -8,6 +8,7 @@
 - **Linkten eşya:** mağaza linki yapıştırılıyor; ad, fotoğraf, ölçü, renk doluyor, eksikler tahminle (turuncu) tamamlanıyor.
 - **İç kapılar:** 7 iç kapının modeli (20 CNC desen), rengi, kasası, kolu seçiliyor; açılıp kapanıyor. Fotoğraftan kapı: Claude deseni okuyup çiziyor (canlı sitede açık, anahtar Vercel'de); anahtar yoksa köşeler elle gösterilip fotoğraf kaplanıyor.
 - **Fotoğraftan döşeme:** bir oda resminden zemin ve duvar kaplaması alınıp gerçek ölçüsünde eve döşeniyor (fayans, parke, düz doku). Claude yerini, boyunu, derzini, rengini okuyor; sayfa düzleştirip yeniden diziyor. Ölçü tahmindir, ekrandan değişir. Okuma olmazsa dört nokta elle konur. 11 resimle denendi (8 gerçek fotoğraf, 3 kendi evimizden görüntü).
+- **Gerçek marka katalogları (29 Aralık):** 157 seçenek, marka marka gruplu, ad + kod + ebat görünüyor: AGT 13, Çamsan 14 parke; VitrA 19, Kalebodur 13, Çanakkale Seramik 12 karo; Filli Boya 20, Marshall 20 boya; Fıratpen 14 PVC rengi; RAL 16 ve Tosya Ahşap 16 kapı rengi. Kaynaklar `data/katalog_kaynak.json`. Renkler yaklaşık (çoğu addan tahmin; boyalarda markanın ekran rengi).
 - **Kombide logolu magnet, arka plan müziği** (TikTok'un resmi oynatıcısı, "Sesi kapat" düğmesiyle).
 - **İnternetteki sürüm:** Vercel'de, şifresiz, arama motorlarına kapalı. Kaydedilen "Seçenekler" siteyi açan herkeste ortak.
 
@@ -27,6 +28,7 @@ Ev sahibi modeli gördü: "inanılmaz iyi olmuş".
 - claude.ai/code bulut makinesinde sayfayı açıp ekran görüntüsü almak.
 
 ## Bilinen eksikler
+- Marka katalogu: Fıratpen, Filli Boya ve Marshall sitelerinde renk kodu yok ("kod belirtilmemiş"). RAL adları İngilizce (resmi Türkçe ad bulunamadı). Doku markanın gerçek deseni değil: aynı serbest lisanslı meşe/damar dokusu o tona boyanır. Balıksırtı parkede tahta ölçüsü dokuya göre yaklaşık. Marka ürünlerinin fiyatı ve stokta olup olmadığı bilinmiyor.
 - "Tadilatsız hali"nde duvar ve zeminin ışığı yeni hale göre pişti; eski kartonpiyer ve perdeliğin tavana düşen gölgesi yok (fark küçük). Eski kayıtlı seçenekler eski evle açılır.
 - Balkon kapılarının altındaki dar parke şeridi aynı parkeyle kaplandı ama tahtaların yönü odayla aynı olmayabilir.
 - Kapalı kapıda, eski açık kapının yere ve yan duvara düşen gölgesi duruyor (ışık önceden hesaplanmış). Kapalı kapının içinden yürünüyor.

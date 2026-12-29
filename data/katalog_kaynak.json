@@ -1,0 +1,2270 @@
+{
+ "_not": "Gercek marka katalog secenekleri (sayfada marka marka gruplu). Her secenek resmi siteden okundu; kaynak URL ve okunma tarihi asagida. 'hex' ekrandaki yaklasik tondur (yaklasik: true = ad/aciklamadan tahmin, false = markanin sitesindeki ekran rengi); gercek numuneye bakilmali. Kod/ebat sayfada yoksa null ve 'not' alaninda 'kod belirtilmemis'. Marka gorseli/dokusu repoda yoktur; gorunum serbest lisansli (CC0) dokunun bu tona ve gercek ebada getirilmesiyle uretilir (scripts/katalog_marka.py).",
+ "kategoriler": {
+  "kapi": {
+   "kaynaklar": [
+    {
+     "url": "https://www.ral-farben.de/en/all-ral-colours",
+     "tarih": "2026-12-29",
+     "not": "RAL gGmbH resmi sitesi; RAL Classic kod + Almanca/İngilizce resmi adlar. Sitede teknik renk değerleri yok (telif korumalı)."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_RAL_colours",
+     "tarih": "2026-12-29",
+     "not": "Yaygın atıflı yaklaşık sRGB hex değerleri (resmi değil)."
+    },
+    {
+     "url": "https://tosyaahsap.com.tr/amerikan-kapilar-renk-kartelasi",
+     "tarih": "2026-12-29",
+     "not": "Tosya Ahşap (Tosya/Kastamonu, iç kapı üreticisi) resmi sitesi – Amerikan Kapı Renkler, 9 renk, kod yok."
+    },
+    {
+     "url": "https://tosyaahsap.com.tr/laminant-kapi-renkleri",
+     "tarih": "2026-12-29",
+     "not": "Tosya Ahşap resmi sitesi – Laminant Kapı Renkler, 28 renk kodlu; 7'si seçildi."
+    }
+   ],
+   "secenekler": [
+    {
+     "marka": "RAL",
+     "seri": "RAL Classic",
+     "ad": "Traffic white",
+     "kod": "RAL 9016",
+     "desen": "duz",
+     "hex": "#f7fbf5",
+     "yaklasik": true,
+     "kaynak": "https://www.ral-farben.de/en/all-ral-colours",
+     "not": "Resmi İngilizce ad ral-farben.de'den; Almanca: Verkehrsweiß. Güvenilir resmi Türkçe ad bulunamadı. RAL resmi sRGB vermez; hex yaygın atıflı yaklaşık değer (https://en.wikipedia.org/wiki/List_of_RAL_colours)."
+    },
+    {
+     "marka": "RAL",
+     "seri": "RAL Classic",
+     "ad": "Pure white",
+     "kod": "RAL 9010",
+     "desen": "duz",
+     "hex": "#f7f9ef",
+     "yaklasik": true,
+     "kaynak": "https://www.ral-farben.de/en/all-ral-colours",
+     "not": "Resmi İngilizce ad ral-farben.de'den; Almanca: Reinweiß. Güvenilir resmi Türkçe ad bulunamadı. RAL resmi sRGB vermez; hex yaygın atıflı yaklaşık değer (https://en.wikipedia.org/wiki/List_of_RAL_colours)."
+    },
+    {
+     "marka": "RAL",
+     "seri": "RAL Classic",
+     "ad": "Signal white",
+     "kod": "RAL 9003",
+     "desen": "duz",
+     "hex": "#f4f8f4",
+     "yaklasik": true,
+     "kaynak": "https://www.ral-farben.de/en/all-ral-colours",
+     "not": "Resmi İngilizce ad ral-farben.de'den; Almanca: Signalweiß. Güvenilir resmi Türkçe ad bulunamadı. RAL resmi sRGB vermez; hex yaygın atıflı yaklaşık değer (https://en.wikipedia.org/wiki/List_of_RAL_colours)."
+    },
+    {
+     "marka": "RAL",
+     "seri": "RAL Classic",
+     "ad": "Cream",
+     "kod": "RAL 9001",
+     "desen": "duz",
+     "hex": "#efebdc",
+     "yaklasik": true,
+     "kaynak": "https://www.ral-farben.de/en/all-ral-colours",
+     "not": "Resmi İngilizce ad ral-farben.de'den; Almanca: Cremeweiß. Güvenilir resmi Türkçe ad bulunamadı. RAL resmi sRGB vermez; hex yaygın atıflı yaklaşık değer (https://en.wikipedia.org/wiki/List_of_RAL_colours)."
+    },
+    {
+     "marka": "RAL",
+     "seri": "RAL Classic",
+     "ad": "Oyster white",
+     "kod": "RAL 1013",
+     "desen": "duz",
+     "hex": "#e3d9c6",
+     "yaklasik": true,
+     "kaynak": "https://www.ral-farben.de/en/all-ral-colours",
+     "not": "Resmi İngilizce ad ral-farben.de'den. Güvenilir resmi Türkçe ad bulunamadı. RAL resmi sRGB vermez; hex yaygın atıflı yaklaşık değer (https://en.wikipedia.org/wiki/List_of_RAL_colours)."
+    },
+    {
+     "marka": "RAL",
+     "seri": "RAL Classic",
+     "ad": "Light ivory",
+     "kod": "RAL 1015",
+     "desen": "duz",
+     "hex": "#e6d2b5",
+     "yaklasik": true,
+     "kaynak": "https://www.ral-farben.de/en/all-ral-colours",
+     "not": "Resmi İngilizce ad ral-farben.de'den. Güvenilir resmi Türkçe ad bulunamadı. RAL resmi sRGB vermez; hex yaygın atıflı yaklaşık değer (https://en.wikipedia.org/wiki/List_of_RAL_colours)."
+    },
+    {
+     "marka": "RAL",
+     "seri": "RAL Classic",
+     "ad": "Light grey",
+     "kod": "RAL 7035",
+     "desen": "duz",
+     "hex": "#cbd0cc",
+     "yaklasik": true,
+     "kaynak": "https://www.ral-farben.de/en/all-ral-colours",
+     "not": "Resmi İngilizce ad ral-farben.de'den; Almanca: Lichtgrau. Güvenilir resmi Türkçe ad bulunamadı. RAL resmi sRGB vermez; hex yaygın atıflı yaklaşık değer (https://en.wikipedia.org/wiki/List_of_RAL_colours)."
+    },
+    {
+     "marka": "RAL",
+     "seri": "RAL Classic",
+     "ad": "Silk grey",
+     "kod": "RAL 7044",
+     "desen": "duz",
+     "hex": "#bdbdb2",
+     "yaklasik": true,
+     "kaynak": "https://www.ral-farben.de/en/all-ral-colours",
+     "not": "Resmi İngilizce ad ral-farben.de'den; Almanca: Seidengrau. Güvenilir resmi Türkçe ad bulunamadı. RAL resmi sRGB vermez; hex yaygın atıflı yaklaşık değer (https://en.wikipedia.org/wiki/List_of_RAL_colours)."
+    },
+    {
+     "marka": "RAL",
+     "seri": "RAL Classic",
+     "ad": "Quartz grey",
+     "kod": "RAL 7039",
+     "desen": "duz",
+     "hex": "#6b695f",
+     "yaklasik": true,
+     "kaynak": "https://www.ral-farben.de/en/all-ral-colours",
+     "not": "Resmi İngilizce ad ral-farben.de'den; Almanca: Quarzgrau. Güvenilir resmi Türkçe ad bulunamadı. RAL resmi sRGB vermez; hex yaygın atıflı yaklaşık değer (https://en.wikipedia.org/wiki/List_of_RAL_colours)."
+    },
+    {
+     "marka": "RAL",
+     "seri": "RAL Classic",
+     "ad": "Anthracite grey",
+     "kod": "RAL 7016",
+     "desen": "duz",
+     "hex": "#373f43",
+     "yaklasik": true,
+     "kaynak": "https://www.ral-farben.de/en/all-ral-colours",
+     "not": "Resmi İngilizce ad ral-farben.de'den; Almanca: Anthrazitgrau. Güvenilir resmi Türkçe ad bulunamadı. RAL resmi sRGB vermez; hex yaygın atıflı yaklaşık değer (https://en.wikipedia.org/wiki/List_of_RAL_colours)."
+    },
+    {
+     "marka": "RAL",
+     "seri": "RAL Classic",
+     "ad": "Black grey",
+     "kod": "RAL 7021",
+     "desen": "duz",
+     "hex": "#2e3234",
+     "yaklasik": true,
+     "kaynak": "https://www.ral-farben.de/en/all-ral-colours",
+     "not": "Resmi İngilizce ad ral-farben.de'den; Almanca: Schwarzgrau. Güvenilir resmi Türkçe ad bulunamadı. RAL resmi sRGB vermez; hex yaygın atıflı yaklaşık değer (https://en.wikipedia.org/wiki/List_of_RAL_colours)."
+    },
+    {
+     "marka": "RAL",
+     "seri": "RAL Classic",
+     "ad": "Jet black",
+     "kod": "RAL 9005",
+     "desen": "duz",
+     "hex": "#0a0a0d",
+     "yaklasik": true,
+     "kaynak": "https://www.ral-farben.de/en/all-ral-colours",
+     "not": "Resmi İngilizce ad ral-farben.de'den; Almanca: Tiefschwarz. Güvenilir resmi Türkçe ad bulunamadı. RAL resmi sRGB vermez; hex yaygın atıflı yaklaşık değer (https://en.wikipedia.org/wiki/List_of_RAL_colours)."
+    },
+    {
+     "marka": "RAL",
+     "seri": "RAL Classic",
+     "ad": "Pale green",
+     "kod": "RAL 6021",
+     "desen": "duz",
+     "hex": "#86a47c",
+     "yaklasik": true,
+     "kaynak": "https://www.ral-farben.de/en/all-ral-colours",
+     "not": "Resmi İngilizce ad ral-farben.de'den; Almanca: Blaßgrün. Güvenilir resmi Türkçe ad bulunamadı. RAL resmi sRGB vermez; hex yaygın atıflı yaklaşık değer (https://en.wikipedia.org/wiki/List_of_RAL_colours)."
+    },
+    {
+     "marka": "RAL",
+     "seri": "RAL Classic",
+     "ad": "Pigeon blue",
+     "kod": "RAL 5014",
+     "desen": "duz",
+     "hex": "#6c7c98",
+     "yaklasik": true,
+     "kaynak": "https://www.ral-farben.de/en/all-ral-colours",
+     "not": "Resmi İngilizce ad ral-farben.de'den; Almanca: Taubenblau. Güvenilir resmi Türkçe ad bulunamadı. RAL resmi sRGB vermez; hex yaygın atıflı yaklaşık değer (https://en.wikipedia.org/wiki/List_of_RAL_colours)."
+    },
+    {
+     "marka": "RAL",
+     "seri": "RAL Classic",
+     "ad": "Beige red",
+     "kod": "RAL 3012",
+     "desen": "duz",
+     "hex": "#cb8d73",
+     "yaklasik": true,
+     "kaynak": "https://www.ral-farben.de/en/all-ral-colours",
+     "not": "Resmi İngilizce ad ral-farben.de'den; Almanca: Beigerot. Güvenilir resmi Türkçe ad bulunamadı. RAL resmi sRGB vermez; hex yaygın atıflı yaklaşık değer (https://en.wikipedia.org/wiki/List_of_RAL_colours)."
+    },
+    {
+     "marka": "RAL",
+     "seri": "RAL Classic",
+     "ad": "Chocolate brown",
+     "kod": "RAL 8017",
+     "desen": "duz",
+     "hex": "#44322d",
+     "yaklasik": true,
+     "kaynak": "https://www.ral-farben.de/en/all-ral-colours",
+     "not": "Resmi İngilizce ad ral-farben.de'den; Almanca: Schokoladenbraun. Güvenilir resmi Türkçe ad bulunamadı. RAL resmi sRGB vermez; hex yaygın atıflı yaklaşık değer (https://en.wikipedia.org/wiki/List_of_RAL_colours)."
+    },
+    {
+     "marka": "Tosya Ahşap",
+     "seri": "Amerikan Kapı (Amerikan panel)",
+     "ad": "Beyaz Patina",
+     "kod": null,
+     "desen": "duz",
+     "hex": "#ece6da",
+     "yaklasik": true,
+     "kaynak": "https://tosyaahsap.com.tr/amerikan-kapilar-renk-kartelasi",
+     "not": "kod belirtilmemiş. Sayfada 'BEYAZ PATİNA' olarak yazılı. Hex addan tahmini; desen (duz/ahsap) addan çıkarım."
+    },
+    {
+     "marka": "Tosya Ahşap",
+     "seri": "Amerikan Kapı (Amerikan panel)",
+     "ad": "Beyaz",
+     "kod": null,
+     "desen": "duz",
+     "hex": "#f5f5f2",
+     "yaklasik": true,
+     "kaynak": "https://tosyaahsap.com.tr/amerikan-kapilar-renk-kartelasi",
+     "not": "kod belirtilmemiş. Sayfada 'BEYAZ' olarak yazılı. Hex addan tahmini; desen (duz/ahsap) addan çıkarım."
+    },
+    {
+     "marka": "Tosya Ahşap",
+     "seri": "Amerikan Kapı (Amerikan panel)",
+     "ad": "Ceviz Patina",
+     "kod": null,
+     "desen": "ahsap",
+     "hex": "#6b4a32",
+     "yaklasik": true,
+     "kaynak": "https://tosyaahsap.com.tr/amerikan-kapilar-renk-kartelasi",
+     "not": "kod belirtilmemiş. Sayfada 'CEVİZ PATİNA' olarak yazılı. Hex addan tahmini; desen (duz/ahsap) addan çıkarım."
+    },
+    {
+     "marka": "Tosya Ahşap",
+     "seri": "Amerikan Kapı (Amerikan panel)",
+     "ad": "Fildişi",
+     "kod": null,
+     "desen": "duz",
+     "hex": "#f2ead3",
+     "yaklasik": true,
+     "kaynak": "https://tosyaahsap.com.tr/amerikan-kapilar-renk-kartelasi",
+     "not": "kod belirtilmemiş. Sayfada 'FİLDİŞİ' olarak yazılı. Hex addan tahmini; desen (duz/ahsap) addan çıkarım."
+    },
+    {
+     "marka": "Tosya Ahşap",
+     "seri": "Amerikan Kapı (Amerikan panel)",
+     "ad": "Fındık Patina",
+     "kod": null,
+     "desen": "ahsap",
+     "hex": "#9a7350",
+     "yaklasik": true,
+     "kaynak": "https://tosyaahsap.com.tr/amerikan-kapilar-renk-kartelasi",
+     "not": "kod belirtilmemiş. Sayfada 'FINDIK PATİNA' olarak yazılı. Hex addan tahmini; desen (duz/ahsap) addan çıkarım."
+    },
+    {
+     "marka": "Tosya Ahşap",
+     "seri": "Amerikan Kapı (Amerikan panel)",
+     "ad": "Kırık Beyaz",
+     "kod": null,
+     "desen": "duz",
+     "hex": "#efece4",
+     "yaklasik": true,
+     "kaynak": "https://tosyaahsap.com.tr/amerikan-kapilar-renk-kartelasi",
+     "not": "kod belirtilmemiş. Sayfada 'KIRIK BEYAZ' olarak yazılı. Hex addan tahmini; desen (duz/ahsap) addan çıkarım."
+    },
+    {
+     "marka": "Tosya Ahşap",
+     "seri": "Amerikan Kapı (Amerikan panel)",
+     "ad": "Krem",
+     "kod": null,
+     "desen": "duz",
+     "hex": "#efe3c8",
+     "yaklasik": true,
+     "kaynak": "https://tosyaahsap.com.tr/amerikan-kapilar-renk-kartelasi",
+     "not": "kod belirtilmemiş. Sayfada 'KREM' olarak yazılı. Hex addan tahmini; desen (duz/ahsap) addan çıkarım."
+    },
+    {
+     "marka": "Tosya Ahşap",
+     "seri": "Amerikan Kapı (Amerikan panel)",
+     "ad": "Maun Patina",
+     "kod": null,
+     "desen": "ahsap",
+     "hex": "#6e3328",
+     "yaklasik": true,
+     "kaynak": "https://tosyaahsap.com.tr/amerikan-kapilar-renk-kartelasi",
+     "not": "kod belirtilmemiş. Sayfada 'MAUN PATİNA' olarak yazılı. Hex addan tahmini; desen (duz/ahsap) addan çıkarım."
+    },
+    {
+     "marka": "Tosya Ahşap",
+     "seri": "Amerikan Kapı (Amerikan panel)",
+     "ad": "Meşe Patina",
+     "kod": null,
+     "desen": "ahsap",
+     "hex": "#b08a5c",
+     "yaklasik": true,
+     "kaynak": "https://tosyaahsap.com.tr/amerikan-kapilar-renk-kartelasi",
+     "not": "kod belirtilmemiş. Sayfada 'MEŞE PATİNA' olarak yazılı. Hex addan tahmini; desen (duz/ahsap) addan çıkarım."
+    },
+    {
+     "marka": "Tosya Ahşap",
+     "seri": "Laminant Kapı",
+     "ad": "Beyaz",
+     "kod": "1048",
+     "desen": "duz",
+     "hex": "#f4f4f1",
+     "yaklasik": true,
+     "kaynak": "https://tosyaahsap.com.tr/laminant-kapi-renkleri",
+     "not": "Sayfada '1048 B BEYAZ' olarak yazılı; kod sayfadaki ön numara (aradaki 'B' harfinin anlamı belirtilmemiş). Hex addan tahmini."
+    },
+    {
+     "marka": "Tosya Ahşap",
+     "seri": "Laminant Kapı",
+     "ad": "Antrasit",
+     "kod": "1001",
+     "desen": "duz",
+     "hex": "#3b3d3f",
+     "yaklasik": true,
+     "kaynak": "https://tosyaahsap.com.tr/laminant-kapi-renkleri",
+     "not": "Sayfada '1001 B ANTRASİT' olarak yazılı; kod sayfadaki ön numara (aradaki 'B' harfinin anlamı belirtilmemiş). Hex addan tahmini."
+    },
+    {
+     "marka": "Tosya Ahşap",
+     "seri": "Laminant Kapı",
+     "ad": "Taş Gri",
+     "kod": "1036",
+     "desen": "duz",
+     "hex": "#a7a49c",
+     "yaklasik": true,
+     "kaynak": "https://tosyaahsap.com.tr/laminant-kapi-renkleri",
+     "not": "Sayfada '1036 B TAŞ GRİ' olarak yazılı; kod sayfadaki ön numara (aradaki 'B' harfinin anlamı belirtilmemiş). Hex addan tahmini."
+    },
+    {
+     "marka": "Tosya Ahşap",
+     "seri": "Laminant Kapı",
+     "ad": "Beyaz Meşe",
+     "kod": "3107",
+     "desen": "ahsap",
+     "hex": "#d9cdb6",
+     "yaklasik": true,
+     "kaynak": "https://tosyaahsap.com.tr/laminant-kapi-renkleri",
+     "not": "Sayfada '3107 beyaz meşe' olarak yazılı; kod sayfadaki ön numara (aradaki 'B' harfinin anlamı belirtilmemiş). Hex addan tahmini."
+    },
+    {
+     "marka": "Tosya Ahşap",
+     "seri": "Laminant Kapı",
+     "ad": "İtalyan Ceviz",
+     "kod": "3032",
+     "desen": "ahsap",
+     "hex": "#6f4b33",
+     "yaklasik": true,
+     "kaynak": "https://tosyaahsap.com.tr/laminant-kapi-renkleri",
+     "not": "Sayfada '3032 İTALYAN CEVİZ' olarak yazılı; kod sayfadaki ön numara (aradaki 'B' harfinin anlamı belirtilmemiş). Hex addan tahmini."
+    },
+    {
+     "marka": "Tosya Ahşap",
+     "seri": "Laminant Kapı",
+     "ad": "Mali Wenge",
+     "kod": "3039",
+     "desen": "ahsap",
+     "hex": "#3e2d24",
+     "yaklasik": true,
+     "kaynak": "https://tosyaahsap.com.tr/laminant-kapi-renkleri",
+     "not": "Sayfada '3039 B MALİ WENGE' olarak yazılı; kod sayfadaki ön numara (aradaki 'B' harfinin anlamı belirtilmemiş). Hex addan tahmini."
+    },
+    {
+     "marka": "Tosya Ahşap",
+     "seri": "Laminant Kapı",
+     "ad": "Teak",
+     "kod": "3060",
+     "desen": "ahsap",
+     "hex": "#9c6a3f",
+     "yaklasik": true,
+     "kaynak": "https://tosyaahsap.com.tr/laminant-kapi-renkleri",
+     "not": "Sayfada '3060 B TEAK' olarak yazılı; kod sayfadaki ön numara (aradaki 'B' harfinin anlamı belirtilmemiş). Hex addan tahmini."
+    }
+   ]
+  },
+  "dograma": {
+   "kaynaklar": [
+    {
+     "url": "https://www.firatpen.com.tr/pvc-pencere-sistemleri/lamine-secenekleri",
+     "tarih": "2026-12-29",
+     "not": "'Pencere Desen Seçenekleri' başlığı altında 13 görünür lamine renk (yalnızca ad, kod/RAL yok). HTML'de yorum satırına alınmış (sitede görünmeyen) Ceviz, Eloksal Gri, Rustik Meşe, Saten Gri, Gece Mavisi, Beyaz, Ardıç, Koyu Yeşil, Krem öğeleri var; güncel olmadıkları varsayılarak dahil edilmedi."
+    },
+    {
+     "url": "https://www.firatpen.com.tr/pvc-pencere-sistemleri/garnet-70",
+     "tarih": "2026-12-29",
+     "not": "'Pencere Renk Paleti' aynı 13 renk (Budaklı Maun burada 'Maun'); metinde 'Garnet ve Garnet Strong serileri, 22 farklı lamine renk alternatifi' ifadesi."
+    },
+    {
+     "url": "https://www.firatpen.com.tr/pvc-pencere-sistemleri/selenit-75",
+     "tarih": "2026-12-29",
+     "not": "'Pencere Renk Paleti' aynı 13 renk; '22 farklı renk ve dokuya sahip laminasyon renk alternatifi' ifadesi."
+    },
+    {
+     "url": "https://www.firatpen.com.tr/pvc-pencere-sistemleri/elegance-80",
+     "tarih": "2026-12-29",
+     "not": "'Pencere Renk Paleti' aynı 13 renk."
+    },
+    {
+     "url": "https://www.firatpen.com.tr/kalite-belgeleri",
+     "tarih": "2026-12-29",
+     "not": "Belge listesi: 'Beyaz PVC Pencere ve Kapı Profilleri' ve 'Lamine Kaplama PVC Pencere ve Kapı Profilleri' için EPD/İklim Beyanı — beyaz standart profilin kaynağı."
+    }
+   ],
+   "secenekler": [
+    {
+     "seri": "Tüm PVC pencere serileri (Lamine Seçenekleri / Pencere Renk Paleti)",
+     "ad": "Sedir",
+     "kod": null,
+     "desen": "ahsap",
+     "hex": "#a2643b",
+     "yaklasik": true,
+     "kaynak": "https://www.firatpen.com.tr/pvc-pencere-sistemleri/lamine-secenekleri",
+     "not": "kod belirtilmemiş. Desen türü sayfada belirtilmemiş; ad/swatch'tan tahmin.",
+     "marka": "Fıratpen"
+    },
+    {
+     "seri": "Tüm PVC pencere serileri (Lamine Seçenekleri / Pencere Renk Paleti)",
+     "ad": "Altın Meşe",
+     "kod": null,
+     "desen": "ahsap",
+     "hex": "#a0642e",
+     "yaklasik": true,
+     "kaynak": "https://www.firatpen.com.tr/pvc-pencere-sistemleri/lamine-secenekleri",
+     "not": "kod belirtilmemiş.",
+     "marka": "Fıratpen"
+    },
+    {
+     "seri": "Tüm PVC pencere serileri (Lamine Seçenekleri / Pencere Renk Paleti)",
+     "ad": "Budaklı Meşe",
+     "kod": null,
+     "desen": "ahsap",
+     "hex": "#b07a45",
+     "yaklasik": true,
+     "kaynak": "https://www.firatpen.com.tr/pvc-pencere-sistemleri/lamine-secenekleri",
+     "not": "kod belirtilmemiş.",
+     "marka": "Fıratpen"
+    },
+    {
+     "seri": "Tüm PVC pencere serileri (Lamine Seçenekleri / Pencere Renk Paleti)",
+     "ad": "Budaklı Maun",
+     "kod": null,
+     "desen": "ahsap",
+     "hex": "#6e3324",
+     "yaklasik": true,
+     "kaynak": "https://www.firatpen.com.tr/pvc-pencere-sistemleri/lamine-secenekleri",
+     "not": "kod belirtilmemiş. Görsel alt metni 'Maun'; seri sayfalarındaki 'Pencere Renk Paleti'nde de 'Maun' olarak geçiyor.",
+     "marka": "Fıratpen"
+    },
+    {
+     "seri": "Tüm PVC pencere serileri (Lamine Seçenekleri / Pencere Renk Paleti)",
+     "ad": "Gri",
+     "kod": null,
+     "desen": "duz",
+     "hex": "#8d9196",
+     "yaklasik": true,
+     "kaynak": "https://www.firatpen.com.tr/pvc-pencere-sistemleri/lamine-secenekleri",
+     "not": "kod belirtilmemiş. RAL karşılığı belirtilmemiş.",
+     "marka": "Fıratpen"
+    },
+    {
+     "seri": "Tüm PVC pencere serileri (Lamine Seçenekleri / Pencere Renk Paleti)",
+     "ad": "Antrasit",
+     "kod": null,
+     "desen": "duz",
+     "hex": "#3b3d40",
+     "yaklasik": true,
+     "kaynak": "https://www.firatpen.com.tr/pvc-pencere-sistemleri/lamine-secenekleri",
+     "not": "kod belirtilmemiş. RAL karşılığı belirtilmemiş.",
+     "marka": "Fıratpen"
+    },
+    {
+     "seri": "Tüm PVC pencere serileri (Lamine Seçenekleri / Pencere Renk Paleti)",
+     "ad": "Antik Ceviz",
+     "kod": null,
+     "desen": "ahsap",
+     "hex": "#5a3a24",
+     "yaklasik": true,
+     "kaynak": "https://www.firatpen.com.tr/pvc-pencere-sistemleri/lamine-secenekleri",
+     "not": "kod belirtilmemiş.",
+     "marka": "Fıratpen"
+    },
+    {
+     "seri": "Tüm PVC pencere serileri (Lamine Seçenekleri / Pencere Renk Paleti)",
+     "ad": "Füme",
+     "kod": null,
+     "desen": "duz",
+     "hex": "#5b5e60",
+     "yaklasik": true,
+     "kaynak": "https://www.firatpen.com.tr/pvc-pencere-sistemleri/lamine-secenekleri",
+     "not": "kod belirtilmemiş. Desen türü sayfada belirtilmemiş; ad/swatch'tan tahmin.",
+     "marka": "Fıratpen"
+    },
+    {
+     "seri": "Tüm PVC pencere serileri (Lamine Seçenekleri / Pencere Renk Paleti)",
+     "ad": "Kestane",
+     "kod": null,
+     "desen": "ahsap",
+     "hex": "#6b3e26",
+     "yaklasik": true,
+     "kaynak": "https://www.firatpen.com.tr/pvc-pencere-sistemleri/lamine-secenekleri",
+     "not": "kod belirtilmemiş. Desen türü sayfada belirtilmemiş; ad/swatch'tan tahmin.",
+     "marka": "Fıratpen"
+    },
+    {
+     "seri": "Tüm PVC pencere serileri (Lamine Seçenekleri / Pencere Renk Paleti)",
+     "ad": "Fındık",
+     "kod": null,
+     "desen": "ahsap",
+     "hex": "#8b5a33",
+     "yaklasik": true,
+     "kaynak": "https://www.firatpen.com.tr/pvc-pencere-sistemleri/lamine-secenekleri",
+     "not": "kod belirtilmemiş. Desen türü sayfada belirtilmemiş; ad/swatch'tan tahmin.",
+     "marka": "Fıratpen"
+    },
+    {
+     "seri": "Tüm PVC pencere serileri (Lamine Seçenekleri / Pencere Renk Paleti)",
+     "ad": "Gümüş Gri",
+     "kod": null,
+     "desen": "duz",
+     "hex": "#a7abae",
+     "yaklasik": true,
+     "kaynak": "https://www.firatpen.com.tr/pvc-pencere-sistemleri/lamine-secenekleri",
+     "not": "kod belirtilmemiş. RAL karşılığı belirtilmemiş.",
+     "marka": "Fıratpen"
+    },
+    {
+     "seri": "Tüm PVC pencere serileri (Lamine Seçenekleri / Pencere Renk Paleti)",
+     "ad": "Siyah",
+     "kod": null,
+     "desen": "duz",
+     "hex": "#1e1f21",
+     "yaklasik": true,
+     "kaynak": "https://www.firatpen.com.tr/pvc-pencere-sistemleri/lamine-secenekleri",
+     "not": "kod belirtilmemiş.",
+     "marka": "Fıratpen"
+    },
+    {
+     "seri": "Tüm PVC pencere serileri (Lamine Seçenekleri / Pencere Renk Paleti)",
+     "ad": "Smooth Antrasit",
+     "kod": null,
+     "desen": "duz",
+     "hex": "#3a3c3f",
+     "yaklasik": true,
+     "kaynak": "https://www.firatpen.com.tr/pvc-pencere-sistemleri/lamine-secenekleri",
+     "not": "kod belirtilmemiş. Antrasit'in pürüzsüz yüzeyli versiyonu olduğu addan anlaşılıyor; sayfada açıklama yok.",
+     "marka": "Fıratpen"
+    },
+    {
+     "seri": null,
+     "ad": "Beyaz",
+     "kod": null,
+     "desen": "duz",
+     "hex": "#f4f4f2",
+     "yaklasik": true,
+     "kaynak": "https://www.firatpen.com.tr/kalite-belgeleri",
+     "not": "kod belirtilmemiş. Standart (laminesiz) profil rengi; lamine listesinde görünür değil, 'Beyaz PVC Pencere ve Kapı Profilleri için EPD Dokümanı / İklim Beyanı' belge adlarında geçiyor.",
+     "marka": "Fıratpen"
+    }
+   ]
+  },
+  "parke": {
+   "kaynaklar": [
+    {
+     "url": "https://www.agt.com.tr/urunler/agt-parke/koleksiyonlar",
+     "tarih": "2026-12-29",
+     "not": "AGT resmi koleksiyon sayfaları (natura-select, bella (bella-neo), effect-premium, pruva-xl, mood-xlarge) ve tek tek ürün sayfaları. Ölçü/kalınlık/AC her üründe ürün sayfasından doğrulandı (Natura Select: Patara, Porto, Antalya Çam, Kanyon Meşe, Beyaz Meşe, Gri Meşe; Bella Neo: Lilyum, Anemon; Effect Premium: Elbruz, Atlas, Everest; Pruva XL: Ales, Marsala). AGT sayfalarında renk tonu (Açık/Orta/Koyu) ürün bazında verilmiyor; bazı ürünlerde renk tarifi hiç yok."
+    },
+    {
+     "url": "https://www.camsanentegre.com/kategori/laminat-parke",
+     "tarih": "2026-12-29",
+     "not": "Çamsan Parke resmi sitesi: camsanparke.com ve camsan.com.tr, camsanentegre.com'a yönlendiriyor (Çamsan Entegre). Ürün sayfalarında seri, Renk (Açık/Orta/Koyu), en/boy/kalınlık, AC sınıfı, kenar derz bilgisi var. Kod olarak ürün adındaki numara (örn. 5001) kullanıldı; sitedeki ayrı 'Stok Kodu' alfanümerik. Bazı sayfalarda Renk alanı ile açıklama çelişiyor (Polar Meşe, Alaska Meşe)."
+    },
+    {
+     "url": "https://www.camsanentegre.com/kategori/platinum-seri-laminat-parke",
+     "tarih": "2026-12-29",
+     "not": "Platinum seri ürün listesi."
+    },
+    {
+     "url": "https://www.camsanentegre.com/kategori/avangard-seri-laminat-parke",
+     "tarih": "2026-12-29",
+     "not": "Avangard seri ürün listesi."
+    }
+   ],
+   "secenekler": [
+    {
+     "marka": "AGT",
+     "seri": "Natura Select",
+     "ad": "Patara",
+     "kod": "PRK214",
+     "en_mm": 191,
+     "boy_mm": 1200,
+     "kalinlik_mm": 8,
+     "sinif": "AC4 / 32",
+     "tur": "laminat parke",
+     "desen": "ahsap",
+     "hex": "#d9cfc0",
+     "yaklasik": true,
+     "kaynak": "https://www.agt.com.tr/urunler/agt-parke/koleksiyonlar/natura-select/patara",
+     "not": "Kenar derzsiz. Sayfa: 'Beyaza çalan kumların...' – beyazımsı kum tonu."
+    },
+    {
+     "marka": "AGT",
+     "seri": "Natura Select",
+     "ad": "Porto",
+     "kod": "PRK1109",
+     "en_mm": 191,
+     "boy_mm": 1200,
+     "kalinlik_mm": 8,
+     "sinif": "AC4 / 32",
+     "tur": "laminat parke",
+     "desen": "ahsap",
+     "hex": "#9e968c",
+     "yaklasik": true,
+     "kaynak": "https://www.agt.com.tr/urunler/agt-parke/koleksiyonlar/natura-select/porto",
+     "not": "Kenar derzsiz. Sayfa: 'Doğal damarlara sahip gri tonlar'."
+    },
+    {
+     "marka": "AGT",
+     "seri": "Natura Select",
+     "ad": "Antalya Çam",
+     "kod": "PRK002",
+     "en_mm": 191,
+     "boy_mm": 1200,
+     "kalinlik_mm": 8,
+     "sinif": "AC4 / 32",
+     "tur": "laminat parke",
+     "desen": "ahsap",
+     "hex": "#c49a6c",
+     "yaklasik": true,
+     "kaynak": "https://www.agt.com.tr/urunler/agt-parke/koleksiyonlar/natura-select/antalya-cam",
+     "not": "Kenar derzsiz. Sayfada renk tarifi yok; hex yalnızca 'çam' adından tahmin."
+    },
+    {
+     "marka": "AGT",
+     "seri": "Natura Select",
+     "ad": "Kanyon Meşe",
+     "kod": "PRK201",
+     "en_mm": 191,
+     "boy_mm": 1200,
+     "kalinlik_mm": 8,
+     "sinif": "AC4 / 32",
+     "tur": "laminat parke",
+     "desen": "ahsap",
+     "hex": "#8f6e52",
+     "yaklasik": true,
+     "kaynak": "https://www.agt.com.tr/urunler/agt-parke/koleksiyonlar/natura-select/kanyon-mese",
+     "not": "Kenar derzsiz. Sayfa: 'Toprağın yalın ve eşsiz renk tonları'."
+    },
+    {
+     "marka": "AGT",
+     "seri": "Natura Select",
+     "ad": "Beyaz Meşe",
+     "kod": "PRK202",
+     "en_mm": 191,
+     "boy_mm": 1200,
+     "kalinlik_mm": 8,
+     "sinif": "AC4 / 32",
+     "tur": "laminat parke",
+     "desen": "ahsap",
+     "hex": "#ddd3c4",
+     "yaklasik": true,
+     "kaynak": "https://www.agt.com.tr/urunler/agt-parke/koleksiyonlar/natura-select/beyaz-mese",
+     "not": "Kenar derzsiz. Beyaz meşe."
+    },
+    {
+     "marka": "AGT",
+     "seri": "Natura Select",
+     "ad": "Gri Meşe",
+     "kod": "PRK203",
+     "en_mm": 191,
+     "boy_mm": 1200,
+     "kalinlik_mm": 8,
+     "sinif": "AC4 / 32",
+     "tur": "laminat parke",
+     "desen": "ahsap",
+     "hex": "#9a948c",
+     "yaklasik": true,
+     "kaynak": "https://www.agt.com.tr/urunler/agt-parke/koleksiyonlar/natura-select/gri-mese",
+     "not": "Kenar derzsiz. Sayfada renk tarifi yok; hex addan (gri meşe) tahmin."
+    },
+    {
+     "marka": "AGT",
+     "seri": "Bella Neo",
+     "ad": "Lilyum",
+     "kod": "PRK101",
+     "en_mm": 191,
+     "boy_mm": 1200,
+     "kalinlik_mm": 8,
+     "sinif": "AC3 / 31",
+     "tur": "laminat parke",
+     "desen": "ahsap",
+     "hex": "#b08a64",
+     "yaklasik": true,
+     "kaynak": "https://www.agt.com.tr/urunler/agt-parke/koleksiyonlar/bella-neo/lilyum",
+     "not": "Kenar derzsiz, yüzey Viva Wood. Sayfada renk/ton bilgisi YOK; hex genel orta meşe varsayımı, çok belirsiz – görselle doğrulanmalı."
+    },
+    {
+     "marka": "AGT",
+     "seri": "Bella Neo",
+     "ad": "Anemon",
+     "kod": "PRK102",
+     "en_mm": 191,
+     "boy_mm": 1200,
+     "kalinlik_mm": 8,
+     "sinif": "AC3 / 31",
+     "tur": "laminat parke",
+     "desen": "ahsap",
+     "hex": "#a07a58",
+     "yaklasik": true,
+     "kaynak": "https://www.agt.com.tr/urunler/agt-parke/koleksiyonlar/bella-neo/anemon",
+     "not": "Kenar derzsiz. Sayfada renk/ton bilgisi YOK ('sıcaklık ve doğallık katar' dışında); hex çok belirsiz – görselle doğrulanmalı."
+    },
+    {
+     "marka": "AGT",
+     "seri": "Effect Premium",
+     "ad": "Elbruz",
+     "kod": "PRK911",
+     "en_mm": 189,
+     "boy_mm": 1195,
+     "kalinlik_mm": 12,
+     "sinif": "AC5 / 33",
+     "tur": "laminat parke",
+     "desen": "ahsap",
+     "hex": "#a8845f",
+     "yaklasik": true,
+     "kaynak": "https://www.agt.com.tr/urunler/agt-parke/koleksiyonlar/effect-premium/elbruz",
+     "not": "Kenar derzli, Register Emboss yüzey. Sayfada renk tarifi YOK; hex çok belirsiz – görselle doğrulanmalı."
+    },
+    {
+     "marka": "AGT",
+     "seri": "Effect Premium",
+     "ad": "Atlas",
+     "kod": "PRK913",
+     "en_mm": 189,
+     "boy_mm": 1195,
+     "kalinlik_mm": 12,
+     "sinif": "AC5 / 33",
+     "tur": "laminat parke",
+     "desen": "ahsap",
+     "hex": "#cdb79a",
+     "yaklasik": true,
+     "kaynak": "https://www.agt.com.tr/urunler/agt-parke/koleksiyonlar/effect-premium/atlas",
+     "not": "Kenar derzli. Sayfa: 'açık ve ferahlatıcı renk tonları'."
+    },
+    {
+     "marka": "AGT",
+     "seri": "Effect Premium",
+     "ad": "Everest",
+     "kod": "PRK903",
+     "en_mm": 189,
+     "boy_mm": 1195,
+     "kalinlik_mm": 12,
+     "sinif": "AC5 / 33",
+     "tur": "laminat parke",
+     "desen": "ahsap",
+     "hex": "#b89a7a",
+     "yaklasik": true,
+     "kaynak": "https://www.agt.com.tr/urunler/agt-parke/koleksiyonlar/effect-premium/everest",
+     "not": "Kenar derzli, Register Emboss. Sayfada renk tarifi YOK; hex çok belirsiz – görselle doğrulanmalı."
+    },
+    {
+     "marka": "AGT",
+     "seri": "Pruva XLarge",
+     "ad": "Ales",
+     "kod": "PRK223",
+     "en_mm": 327,
+     "boy_mm": 1200,
+     "kalinlik_mm": 8,
+     "sinif": "AC4 / 32",
+     "tur": "laminat parke",
+     "desen": "balik_sirti",
+     "hex": "#8f8a84",
+     "yaklasik": true,
+     "kaynak": "https://www.agt.com.tr/urunler/agt-parke/koleksiyonlar/pruva-xl/ales",
+     "not": "Kenar derzsiz. Sayfa alt başlığı 'Balık Sırtı Desen', 'gri yüzey'. 327x1200 ölçü sitede verilen panel ölçüsü (tek balıksırtı çıtası değil olabilir). Koleksiyon sayfasında aynı kod 'Alesta' adıyla da geçiyor."
+    },
+    {
+     "marka": "AGT",
+     "seri": "Pruva XLarge",
+     "ad": "Marsala",
+     "kod": "PRK1013",
+     "en_mm": 327,
+     "boy_mm": 1200,
+     "kalinlik_mm": 8,
+     "sinif": "AC4 / 32",
+     "tur": "laminat parke",
+     "desen": "balik_sirti",
+     "hex": "#8a5f3e",
+     "yaklasik": true,
+     "kaynak": "https://www.agt.com.tr/urunler/agt-parke/koleksiyonlar/pruva-xl/marsala",
+     "not": "Kenar derzsiz. 'Balık Sırtı Desen 8mm'; 'sıcak ahşap tonları ve rustik bir atmosfer'. Ölçü sitede verilen panel ölçüsü."
+    },
+    {
+     "marka": "Çamsan",
+     "seri": "Silver Seri",
+     "ad": "Aras Meşe",
+     "kod": "5001",
+     "en_mm": 192.5,
+     "boy_mm": 1200,
+     "kalinlik_mm": 8,
+     "sinif": "AC3 / 31",
+     "tur": "laminat parke",
+     "desen": "ahsap",
+     "hex": "#cdb594",
+     "yaklasik": true,
+     "kaynak": "https://www.camsanentegre.com/urun/aras-mese-5001",
+     "not": "Renk: Açık; 'doğal meşe görünümü'. Kenar derzsiz. Kod ürün adındaki numara; sitedeki stok kodu E1ZVYGB5PV."
+    },
+    {
+     "marka": "Çamsan",
+     "seri": "Silver Seri",
+     "ad": "Sakarya Meşe",
+     "kod": "5002",
+     "en_mm": 192.5,
+     "boy_mm": 1200,
+     "kalinlik_mm": 8,
+     "sinif": "AC3 / 31",
+     "tur": "laminat parke",
+     "desen": "ahsap",
+     "hex": "#a8845e",
+     "yaklasik": true,
+     "kaynak": "https://www.camsanentegre.com/urun/sakarya-mese-5002",
+     "not": "Renk: Orta; 'orta ton meşe görünümü'. Kenar derzsiz. Kod ürün adındaki numara (stok kodu ayrı)."
+    },
+    {
+     "marka": "Çamsan",
+     "seri": "Silver Seri",
+     "ad": "Kaçkar Meşe",
+     "kod": "5016",
+     "en_mm": 192.5,
+     "boy_mm": 1200,
+     "kalinlik_mm": 8,
+     "sinif": "AC3 / 31",
+     "tur": "laminat parke",
+     "desen": "ahsap",
+     "hex": "#a7865f",
+     "yaklasik": true,
+     "kaynak": "https://www.camsanentegre.com/urun/kackar-mese-5016",
+     "not": "Renk: Orta; 'doğal meşe tonu'. Kenar derzsiz. Sitede 'YENİ' etiketli."
+    },
+    {
+     "marka": "Çamsan",
+     "seri": "Silver Seri",
+     "ad": "Polar Meşe",
+     "kod": "5008",
+     "en_mm": 192.5,
+     "boy_mm": 1200,
+     "kalinlik_mm": 8,
+     "sinif": "AC3 / 31",
+     "tur": "laminat parke",
+     "desen": "ahsap",
+     "hex": "#b39a7e",
+     "yaklasik": true,
+     "kaynak": "https://www.camsanentegre.com/urun/polar-mese-5008",
+     "not": "Sayfa çelişkili: Renk alanı 'Koyu', açıklama 'açık meşe görünümü'. Hex ara değer – görselle doğrulanmalı. Kenar derzsiz."
+    },
+    {
+     "marka": "Çamsan",
+     "seri": "Klasik Seri",
+     "ad": "Diba Ceviz",
+     "kod": "3045",
+     "en_mm": 192.5,
+     "boy_mm": 1200,
+     "kalinlik_mm": 8,
+     "sinif": "AC4 / 32",
+     "tur": "laminat parke",
+     "desen": "ahsap",
+     "hex": "#6b4a33",
+     "yaklasik": true,
+     "kaynak": "https://www.camsanentegre.com/urun/diba-ceviz-3045",
+     "not": "Renk: Koyu; 'sıcak ceviz tonu'. Kenar derzsiz. Stok kodu 53FDQR5L12."
+    },
+    {
+     "marka": "Çamsan",
+     "seri": "Diamond Seri",
+     "ad": "Balkan Meşe",
+     "kod": "722",
+     "en_mm": 132.5,
+     "boy_mm": 795,
+     "kalinlik_mm": 10,
+     "sinif": "AC4 / 32",
+     "tur": "laminat parke",
+     "desen": "balik_sirti",
+     "hex": "#a38361",
+     "yaklasik": true,
+     "kaynak": "https://www.camsanentegre.com/urun/balkan-mese-722-1",
+     "not": "Renk: Orta. Açıklamada 'balıksırtı görünümü'. Kenar derzli. Stok kodu 361CCKLJ78."
+    },
+    {
+     "marka": "Çamsan",
+     "seri": "Diamond Seri",
+     "ad": "Lindos",
+     "kod": "8004",
+     "en_mm": 132.5,
+     "boy_mm": 795,
+     "kalinlik_mm": 10,
+     "sinif": "AC4 / 32",
+     "tur": "laminat parke",
+     "desen": "ahsap",
+     "hex": "#d2bfa3",
+     "yaklasik": true,
+     "kaynak": "https://www.camsanentegre.com/urun/lindos-8004",
+     "not": "Renk: Açık. Kenar derzli. Sayfada balıksırtı ifadesi yok (ölçü Balkan Meşe ile aynı) – desen 'ahsap' bırakıldı."
+    },
+    {
+     "marka": "Çamsan",
+     "seri": "Modern Long Seri",
+     "ad": "Filibe Meşe",
+     "kod": "4541",
+     "en_mm": 192.5,
+     "boy_mm": 1380,
+     "kalinlik_mm": 8,
+     "sinif": "AC4 / 32",
+     "tur": "laminat parke",
+     "desen": "ahsap",
+     "hex": "#a5835f",
+     "yaklasik": true,
+     "kaynak": "https://www.camsanentegre.com/urun/filibe-mese-4541",
+     "not": "Renk: Orta. Kenar derzli."
+    },
+    {
+     "marka": "Çamsan",
+     "seri": "Modern Long Seri",
+     "ad": "Vardar Meşe",
+     "kod": "735",
+     "en_mm": 192.5,
+     "boy_mm": 1380,
+     "kalinlik_mm": 8,
+     "sinif": "AC4 / 32",
+     "tur": "laminat parke",
+     "desen": "ahsap",
+     "hex": "#a0754f",
+     "yaklasik": true,
+     "kaynak": "https://www.camsanentegre.com/urun/vardar-mese-735",
+     "not": "Renk: Orta; 'sıcak renk tonu'. Kenar derzli."
+    },
+    {
+     "marka": "Çamsan",
+     "seri": "Platinum Seri",
+     "ad": "Amerikan Ceviz",
+     "kod": "2104",
+     "en_mm": 190,
+     "boy_mm": 1380,
+     "kalinlik_mm": 10,
+     "sinif": "AC4 / 32",
+     "tur": "laminat parke",
+     "desen": "ahsap",
+     "hex": "#5e4030",
+     "yaklasik": true,
+     "kaynak": "https://www.camsanentegre.com/urun/amerikan-ceviz-2104",
+     "not": "Renk: Koyu. Kenar derzli."
+    },
+    {
+     "marka": "Çamsan",
+     "seri": "Platinum Seri",
+     "ad": "Sedef Meşe",
+     "kod": "2106",
+     "en_mm": 190,
+     "boy_mm": 1380,
+     "kalinlik_mm": 10,
+     "sinif": "AC4 / 32",
+     "tur": "laminat parke",
+     "desen": "ahsap",
+     "hex": "#d6c8b4",
+     "yaklasik": true,
+     "kaynak": "https://www.camsanentegre.com/urun/sedef-mese-2106",
+     "not": "Renk: Açık; 'soft ve dingin'. Kenar derzli."
+    },
+    {
+     "marka": "Çamsan",
+     "seri": "Platinum Seri",
+     "ad": "Rustik Meşe",
+     "kod": "615",
+     "en_mm": 190,
+     "boy_mm": 1380,
+     "kalinlik_mm": 10,
+     "sinif": "AC4 / 32",
+     "tur": "laminat parke",
+     "desen": "ahsap",
+     "hex": "#c4a983",
+     "yaklasik": true,
+     "kaynak": "https://www.camsanentegre.com/urun/rustik-mese-615",
+     "not": "Renk: Açık; 'rustik görünüm'. Kenar derzli."
+    },
+    {
+     "marka": "Çamsan",
+     "seri": "Avangard Seri",
+     "ad": "İtalyan Ceviz",
+     "kod": "4500",
+     "en_mm": 142.5,
+     "boy_mm": 1380,
+     "kalinlik_mm": 10,
+     "sinif": "AC4 / 32",
+     "tur": "laminat parke",
+     "desen": "ahsap",
+     "hex": "#654532",
+     "yaklasik": true,
+     "kaynak": "https://www.camsanentegre.com/urun/italyan-ceviz-4500-1",
+     "not": "Renk: Koyu. Kenar derzli."
+    },
+    {
+     "marka": "Çamsan",
+     "seri": "Avangard Seri",
+     "ad": "Alaska Meşe",
+     "kod": "4510",
+     "en_mm": 142.5,
+     "boy_mm": 1380,
+     "kalinlik_mm": 10,
+     "sinif": "AC4 / 32",
+     "tur": "laminat parke",
+     "desen": "ahsap",
+     "hex": "#c2a886",
+     "yaklasik": true,
+     "kaynak": "https://www.camsanentegre.com/urun/alaska-mese-4510",
+     "not": "Sayfa çelişkili: Renk alanı 'Orta', açıklama 'açık renk ahşap dokusu'. Kenar derzli."
+    }
+   ]
+  },
+  "fayans": {
+   "kaynaklar": [
+    {
+     "url": "https://www.kale.com.tr/urunler/gorunumler-ve-dokular/mermer-gorunumlu-seramik-karolar",
+     "tarih": "2026-12-29",
+     "not": "Kalebodur ve Çanakkale Seramik artık Kale Grubu'nun kale.com.tr sitesinde; kalebodur.com.tr ve canakkaleseramik.com DNS'te çözülmedi. Görünüm listeleri (mermer, çimento, ahşap, doğaltaş, düz) ve yer/duvar/porselen karo grup listeleri kullanıldı; her seçenek ürün sayfasından doğrulandı. 'Kod' = sayfadaki Ürün Kodu; kısa kod nota yazıldı. Kullanım: ürün sayfasındaki 'Yer'/'Duvar' kategori etiketleri."
+    },
+    {
+     "url": "https://www.kale.com.tr/urunler/urun-gruplari/seramik-karolar/duvar-karosu",
+     "tarih": "2026-12-29",
+     "not": "Çanakkale Seramik duvar karoları listesi."
+    },
+    {
+     "url": "https://www.kale.com.tr/urunler/urun-gruplari/seramik-karolar/yer-karosu",
+     "tarih": "2026-12-29",
+     "not": "Çanakkale Seramik yer karoları listesi."
+    },
+    {
+     "url": "https://www.kale.com.tr/urunler/urun-gruplari/seramik-karolar/porselen-karo",
+     "tarih": "2026-12-29",
+     "not": "Kalebodur porselen karo listesi."
+    },
+    {
+     "url": "https://www.vitra.com.tr/v/karo-koleksiyonlari",
+     "tarih": "2026-12-29",
+     "not": "VitrA koleksiyon listesi. VitrA ürün sayfalarında teknik özellik olarak çoğunlukla yalnız Renk var; görünüm, yüzey ve yer/duvar bilgisi seri sayfalarından (v/marmori, v/newcon, v/urbancrete, v/cardostone, v/woodart, v/homemade-x) alındı. Seride birden çok yüzey varsa ve SKU'nun yüzeyi yazmıyorsa yuzey=null. Not: VitrA'nın 'Metro' serisi beton görünümlü porselen, metro karo değil; o yüzden alınmadı."
+    },
+    {
+     "url": "https://www.vitra.com.tr/c-duvar-karolari",
+     "tarih": "2026-12-29",
+     "not": "VitrA duvar karoları listesi (Düz Renkler, Newcon 30x60, Homemade-X)."
+    },
+    {
+     "url": "https://www.vitra.com.tr/c-porselen-karolar",
+     "tarih": "2026-12-29",
+     "not": "VitrA porselen karolar listesi."
+    }
+   ],
+   "secenekler": [
+    {
+     "marka": "VitrA",
+     "seri": "Marmori",
+     "ad": "60x120, Marmori, Fon, Beyaz",
+     "kod": "K947023FLPR1VTSP",
+     "en_cm": 60,
+     "boy_cm": 120,
+     "yuzey": null,
+     "kullanim": [
+      "zemin",
+      "duvar"
+     ],
+     "desen": "mermer",
+     "hex": "#ecebe7",
+     "yaklasik": true,
+     "kaynak": "https://www.vitra.com.tr/karo-seramik-urunleri/60x120-marmori-fon-beyaz-p-k947023flpr1vtsp",
+     "not": "Seri sayfası (vitra.com.tr/v/marmori) yüzey olarak Mat/Yarı Parlak/Parlak listeliyor; bu SKU'nun yüzeyi ürün sayfasında yazmıyor. Kullanım: seri sayfasında porselen karolar için 'Yer, Duvar'. Kalınlık 9 mm (seri sayfası, porselen)."
+    },
+    {
+     "marka": "VitrA",
+     "seri": "Marmori",
+     "ad": "60x120, Marmori, Fon, Krem",
+     "kod": "K947005FLPR1VTSP",
+     "en_cm": 60,
+     "boy_cm": 120,
+     "yuzey": null,
+     "kullanim": [
+      "zemin",
+      "duvar"
+     ],
+     "desen": "mermer",
+     "hex": "#e6dccb",
+     "yaklasik": true,
+     "kaynak": "https://www.vitra.com.tr/v/marmori",
+     "not": "Seri sayfası (vitra.com.tr/v/marmori) yüzey olarak Mat/Yarı Parlak/Parlak listeliyor; bu SKU'nun yüzeyi ürün sayfasında yazmıyor. Kullanım: seri sayfasında porselen karolar için 'Yer, Duvar'. Kalınlık 9 mm (seri sayfası, porselen). Ürün seri sayfasının listesinde görüldü."
+    },
+    {
+     "marka": "VitrA",
+     "seri": "Marmori",
+     "ad": "60x120, Marmori, Fon, Siyah",
+     "kod": "K947011FLPR1VTSP",
+     "en_cm": 60,
+     "boy_cm": 120,
+     "yuzey": null,
+     "kullanim": [
+      "zemin",
+      "duvar"
+     ],
+     "desen": "mermer",
+     "hex": "#2a2a2c",
+     "yaklasik": true,
+     "kaynak": "https://www.vitra.com.tr/v/marmori",
+     "not": "Seri sayfası (vitra.com.tr/v/marmori) yüzey olarak Mat/Yarı Parlak/Parlak listeliyor; bu SKU'nun yüzeyi ürün sayfasında yazmıyor. Kullanım: seri sayfasında porselen karolar için 'Yer, Duvar'. Kalınlık 9 mm (seri sayfası, porselen). Ürün seri sayfasının listesinde görüldü."
+    },
+    {
+     "marka": "VitrA",
+     "seri": "Marmori",
+     "ad": "30x60, Marmori, Fon, Siyah",
+     "kod": "K94858200001VTET",
+     "en_cm": 30,
+     "boy_cm": 60,
+     "yuzey": null,
+     "kullanim": [
+      "duvar"
+     ],
+     "desen": "mermer",
+     "hex": "#2b2b2d",
+     "yaklasik": true,
+     "kaynak": "https://www.vitra.com.tr/v/marmori",
+     "not": "Seri sayfası 30x60 ürünleri 'Duvar Karoları', kalınlık 7.5, Kullanım Yeri 'Duvar' olarak veriyor; yüzey SKU bazında yazmıyor."
+    },
+    {
+     "marka": "VitrA",
+     "seri": "Newcon",
+     "ad": "60x120, Newcon, Fon, Krem, R9",
+     "kod": "K945775LPR01VTSP",
+     "en_cm": 60,
+     "boy_cm": 120,
+     "yuzey": null,
+     "kullanim": [
+      "zemin",
+      "duvar"
+     ],
+     "desen": "beton",
+     "hex": "#d6cfc2",
+     "yaklasik": true,
+     "kaynak": "https://www.vitra.com.tr/v/newcon",
+     "not": "Newcon seri sayfası: beton görünümlü; yüzey Mat/Yarı Parlak (SKU bazında yazmıyor); Kullanım Yeri 'Yer, Duvar'."
+    },
+    {
+     "marka": "VitrA",
+     "seri": "Newcon",
+     "ad": "60x120, Newcon, Fon, Antrasit, R9",
+     "kod": "K945776LPR01VTSP",
+     "en_cm": 60,
+     "boy_cm": 120,
+     "yuzey": null,
+     "kullanim": [
+      "zemin",
+      "duvar"
+     ],
+     "desen": "beton",
+     "hex": "#4a4a4b",
+     "yaklasik": true,
+     "kaynak": "https://www.vitra.com.tr/v/newcon",
+     "not": "Newcon seri sayfası: beton görünümlü; yüzey Mat/Yarı Parlak (SKU bazında yazmıyor); Kullanım Yeri 'Yer, Duvar'."
+    },
+    {
+     "marka": "VitrA",
+     "seri": "Newcon",
+     "ad": "30x60, Newcon, Fon, Antrasit",
+     "kod": "K95297400001VTET",
+     "en_cm": 30,
+     "boy_cm": 60,
+     "yuzey": null,
+     "kullanim": [
+      "duvar"
+     ],
+     "desen": "beton",
+     "hex": "#4b4b4c",
+     "yaklasik": true,
+     "kaynak": "https://www.vitra.com.tr/c-duvar-karolari",
+     "not": "Newcon seri sayfası: beton görünümlü; yüzey Mat/Yarı Parlak (SKU bazında yazmıyor); Kullanım Yeri 'Yer, Duvar'. Bu SKU 'Duvar Karoları' kategorisinde listeleniyor, bu yüzden yalnız duvar yazıldı."
+    },
+    {
+     "marka": "VitrA",
+     "seri": "Urbancrete",
+     "ad": "60x60, Urbancrete, Fon, Antrasit, R9",
+     "kod": "K947087LPR01VTE0",
+     "en_cm": 60,
+     "boy_cm": 60,
+     "yuzey": null,
+     "kullanim": [
+      "zemin",
+      "duvar"
+     ],
+     "desen": "beton",
+     "hex": "#48484a",
+     "yaklasik": true,
+     "kaynak": "https://www.vitra.com.tr/karo-seramik-urunleri/60x60-urbancrete-fon-antrasit-r9-p-k947087lpr01vte0",
+     "not": "Urbancrete seri sayfası: brüt beton görünümlü colorbody porselen; yüzey Mat/Yarı Parlak (SKU bazında yazmıyor); Kullanım Yeri Yer, Duvar."
+    },
+    {
+     "marka": "VitrA",
+     "seri": "Urbancrete",
+     "ad": "120x120, Urbancrete, Fon, Beyaz, R10A",
+     "kod": "K953299R0001VTS0",
+     "en_cm": 120,
+     "boy_cm": 120,
+     "yuzey": null,
+     "kullanim": [
+      "zemin",
+      "duvar"
+     ],
+     "desen": "beton",
+     "hex": "#e2e0db",
+     "yaklasik": true,
+     "kaynak": "https://www.vitra.com.tr/v/urbancrete",
+     "not": "Urbancrete seri sayfası: brüt beton görünümlü colorbody porselen; yüzey Mat/Yarı Parlak (SKU bazında yazmıyor); Kullanım Yeri Yer, Duvar."
+    },
+    {
+     "marka": "VitrA",
+     "seri": "Cardostone",
+     "ad": "60x60, Cardostone, Fon, Beyaz, R10A",
+     "kod": "K947094R0001VTE0",
+     "en_cm": 60,
+     "boy_cm": 60,
+     "yuzey": "mat",
+     "kullanim": [
+      "zemin",
+      "duvar"
+     ],
+     "desen": "tas",
+     "hex": "#e3e1dc",
+     "yaklasik": true,
+     "kaynak": "https://www.vitra.com.tr/karo-seramik-urunleri/60x60-cardostone-fon-beyaz-r10a-p-k947094r0001vte0",
+     "not": "Cardostone seri sayfası: Cardoso taşı esinli colorbody porselen, 'Taş Dokulu'; yüzey yalnızca Mat listeli; Kullanım Yeri Yer, Duvar. Yüzey seri düzeyinden (tek seçenek Mat) alındı."
+    },
+    {
+     "marka": "VitrA",
+     "seri": "Cardostone",
+     "ad": "60x120, Cardostone, Fon, Beyaz, R10A",
+     "kod": "K947412R0001VTSP",
+     "en_cm": 60,
+     "boy_cm": 120,
+     "yuzey": "mat",
+     "kullanim": [
+      "zemin",
+      "duvar"
+     ],
+     "desen": "tas",
+     "hex": "#e3e1dc",
+     "yaklasik": true,
+     "kaynak": "https://www.vitra.com.tr/v/cardostone",
+     "not": "Cardostone seri sayfası: Cardoso taşı esinli colorbody porselen, 'Taş Dokulu'; yüzey yalnızca Mat listeli; Kullanım Yeri Yer, Duvar. Yüzey seri düzeyinden alındı."
+    },
+    {
+     "marka": "VitrA",
+     "seri": "Cardostone",
+     "ad": "30x60, Cardostone, Fon, Gri, R10A",
+     "kod": "K949102R0001VTE0",
+     "en_cm": 30,
+     "boy_cm": 60,
+     "yuzey": "mat",
+     "kullanim": [
+      "zemin",
+      "duvar"
+     ],
+     "desen": "tas",
+     "hex": "#9a9894",
+     "yaklasik": true,
+     "kaynak": "https://www.vitra.com.tr/v/cardostone",
+     "not": "Cardostone seri sayfası: Cardoso taşı esinli colorbody porselen, 'Taş Dokulu'; yüzey yalnızca Mat listeli; Kullanım Yeri Yer, Duvar. Yüzey seri düzeyinden alındı."
+    },
+    {
+     "marka": "VitrA",
+     "seri": "Woodart",
+     "ad": "20x120 Woodart Fon Ceviz R10A",
+     "kod": "K953500R0001VTE0",
+     "en_cm": 20,
+     "boy_cm": 120,
+     "yuzey": "mat",
+     "kullanim": [
+      "zemin",
+      "duvar"
+     ],
+     "desen": "ahsap",
+     "hex": "#6b4a33",
+     "yaklasik": true,
+     "kaynak": "https://www.vitra.com.tr/v/woodart",
+     "not": "Woodart seri sayfası: ahşap dokulu porselen, yüzey yalnızca Mat; Kullanım Yeri Yer, Duvar; kalınlık 10. Yüzey seri düzeyinden alındı."
+    },
+    {
+     "marka": "VitrA",
+     "seri": "Woodart",
+     "ad": "20x120 Woodart Fon Açık Meşe R10A",
+     "kod": "K953234R0001VTE0",
+     "en_cm": 20,
+     "boy_cm": 120,
+     "yuzey": "mat",
+     "kullanim": [
+      "zemin",
+      "duvar"
+     ],
+     "desen": "ahsap",
+     "hex": "#c9a880",
+     "yaklasik": true,
+     "kaynak": "https://www.vitra.com.tr/v/woodart",
+     "not": "Woodart seri sayfası: ahşap dokulu porselen, yüzey yalnızca Mat; Kullanım Yeri Yer, Duvar; kalınlık 10. Yüzey seri düzeyinden alındı."
+    },
+    {
+     "marka": "VitrA",
+     "seri": "Aspenwood",
+     "ad": "Aspenwood 20x120 Kızıl Porselen Karo",
+     "kod": "K946243R0001VTEC",
+     "en_cm": 20,
+     "boy_cm": 120,
+     "yuzey": null,
+     "kullanim": [
+      "zemin",
+      "duvar"
+     ],
+     "desen": "ahsap",
+     "hex": "#8a5a3c",
+     "yaklasik": true,
+     "kaynak": "https://www.vitra.com.tr/karo-seramik-urunleri/aspenwood-20x120-kizil-porselen-karo-p-k946243r0001vtec",
+     "not": "Ürün sayfası: iç ve dış mekan, duvar ve zemin, R10A, rektifiye; yüzey yazmıyor. Kalınlık çelişkili (özellikte 9 mm, metinde 10 mm). Renk 'Kızıl' ama açıklama gri ana renk diyor; hex 'Kızıl' adına göre tahmin."
+    },
+    {
+     "marka": "VitrA",
+     "seri": "Düz Renkler",
+     "ad": "30x60, Düz Renkler, Fon, Beyaz",
+     "kod": "K823053B0001VTET",
+     "en_cm": 30,
+     "boy_cm": 60,
+     "yuzey": null,
+     "kullanim": [
+      "duvar"
+     ],
+     "desen": "duz",
+     "hex": "#f4f4f2",
+     "yaklasik": true,
+     "kaynak": "https://www.vitra.com.tr/karo-seramik-urunleri/30x60-duz-renkler-fon-beyaz-p-k823053b0001vtet",
+     "not": "Ürün tipi 'Duvar Fon'; yüzey ve kalınlık yazmıyor. Aynı adla ikinci kod da var (K823042B0001VTET), farkı belirtilmemiş."
+    },
+    {
+     "marka": "VitrA",
+     "seri": "Düz Renkler",
+     "ad": "25x40, Düz Renkler, Fon, Beyaz",
+     "kod": "K816295B0001VTE0",
+     "en_cm": 25,
+     "boy_cm": 40,
+     "yuzey": null,
+     "kullanim": [
+      "duvar"
+     ],
+     "desen": "duz",
+     "hex": "#f4f4f2",
+     "yaklasik": true,
+     "kaynak": "https://www.vitra.com.tr/c-duvar-karolari",
+     "not": "'Duvar Karoları' listesinde görüldü; yüzey ve kalınlık yazmıyor. Aynı adla ikinci kod da var (K822412B0001VTE0)."
+    },
+    {
+     "marka": "VitrA",
+     "seri": "Homemade-X",
+     "ad": "10x30, Homemade-X, Fon, Beyaz",
+     "kod": "K94630500001VTE1",
+     "en_cm": 10,
+     "boy_cm": 30,
+     "yuzey": "parlak",
+     "kullanim": [
+      "duvar"
+     ],
+     "desen": "metro",
+     "hex": "#f3f3f0",
+     "yaklasik": true,
+     "kaynak": "https://www.vitra.com.tr/v/homemade-x",
+     "not": "Homemade-X seri sayfası: duvar karosu, yüzey Parlak, 'Seramik Dokulu', kullanım yalnız Duvar; kalınlık 7. 'metro' desen sınıfı bizim yorumumuz (10x30 parlak dikdörtgen duvar karosu)."
+    },
+    {
+     "marka": "VitrA",
+     "seri": "Homemade-X",
+     "ad": "10x30, Homemade-X, Fon, Zümrüt Yeşil",
+     "kod": "K94630400001VTE1",
+     "en_cm": 10,
+     "boy_cm": 30,
+     "yuzey": "parlak",
+     "kullanim": [
+      "duvar"
+     ],
+     "desen": "metro",
+     "hex": "#1f6b4f",
+     "yaklasik": true,
+     "kaynak": "https://www.vitra.com.tr/v/homemade-x",
+     "not": "Homemade-X seri sayfası: duvar karosu, yüzey Parlak, 'Seramik Dokulu', kullanım yalnız Duvar; kalınlık 7. 'metro' desen sınıfı bizim yorumumuz (10x30 parlak dikdörtgen duvar karosu). Aynı adla ikinci kod da var (K94630700001VTE1)."
+    },
+    {
+     "marka": "Kalebodur",
+     "seri": "Fiori Di Bosco",
+     "ad": "Fiori Di Bosco Gri Parlak Porselen Karo",
+     "kod": "310100800571",
+     "en_cm": 60,
+     "boy_cm": 120,
+     "yuzey": "parlak",
+     "kullanim": [],
+     "desen": "mermer",
+     "hex": "#b9b8b5",
+     "yaklasik": true,
+     "kaynak": "https://www.kale.com.tr/urunler/fiori-di-bosco-gri-parlak-porselen-karo-310100800571",
+     "not": "Kısa kod MPB-R1170; 8 mm; 'Düz, mermer dokulu, rektifiyeli'. Zemin/duvar sayfada belirtilmemiş (kullanım: AVM/Otel/Ofis, Banyo, Cafe/Restaurant, Konut, Mutfak) — kullanim boş bırakıldı."
+    },
+    {
+     "marka": "Kalebodur",
+     "seri": null,
+     "ad": "Nairobi Marble Bej Parlak Porselen Karo",
+     "kod": "310100800855",
+     "en_cm": 60,
+     "boy_cm": 120,
+     "yuzey": "parlak",
+     "kullanim": [
+      "zemin",
+      "duvar"
+     ],
+     "desen": "mermer",
+     "hex": "#d9cbb4",
+     "yaklasik": true,
+     "kaynak": "https://www.kale.com.tr/urunler/nairobi-marble-bej-parlak-porselen-karo-310100800855",
+     "not": "Kısa kod GPB-R1513; 8 mm; seri adı sayfada yok. Kategori etiketleri: Yer, Duvar, İç Mekan."
+    },
+    {
+     "marka": "Kalebodur",
+     "seri": null,
+     "ad": "White Bovary Parlak Porselen Karo",
+     "kod": "310100800858",
+     "en_cm": 60,
+     "boy_cm": 120,
+     "yuzey": "parlak",
+     "kullanim": [
+      "zemin",
+      "duvar"
+     ],
+     "desen": "mermer",
+     "hex": "#efeeea",
+     "yaklasik": true,
+     "kaynak": "https://www.kale.com.tr/urunler/white-bovary-parlak-porselen-karo-310100800858",
+     "not": "Kısa kod GPB-R1516; 8 mm; renk Beyaz; 'Mermer' kategori etiketinden mermer desen; seri adı yok. Etiketler: Yer, Duvar, İç Mekan."
+    },
+    {
+     "marka": "Kalebodur",
+     "seri": "Nivara",
+     "ad": "Nivara Beyaz Parlak Porselen Karo",
+     "kod": "310100800534",
+     "en_cm": 60,
+     "boy_cm": 120,
+     "yuzey": "parlak",
+     "kullanim": [
+      "zemin",
+      "duvar"
+     ],
+     "desen": "beton",
+     "hex": "#ecebe8",
+     "yaklasik": true,
+     "kaynak": "https://www.kale.com.tr/urunler/nivara-beyaz-parlak-porselen-karo-310100800534",
+     "not": "Kısa kod MPB-R1224; 8 mm. Site 'Çimento' görünüm kategorisinde listeliyor ama yüzey deseni 'Düz, Mermer Dokulu, Rektifiyeli' yazıyor — desen belirsiz, site kategorisine göre beton seçildi. Etiketler: Yer, Duvar, İç Mekan."
+    },
+    {
+     "marka": "Kalebodur",
+     "seri": "Luxury Cement",
+     "ad": "Luxury Cement Kemik Mat Porselen Karo",
+     "kod": "310100700796",
+     "en_cm": 60,
+     "boy_cm": 120,
+     "yuzey": "mat",
+     "kullanim": [
+      "zemin",
+      "duvar"
+     ],
+     "desen": "beton",
+     "hex": "#d8d0c2",
+     "yaklasik": true,
+     "kaynak": "https://www.kale.com.tr/urunler/luxury-cement-kemik-mat-porselen-karo-310100700796",
+     "not": "Kısa kod GMB-R1562; 8 mm; renk alanı 'Bej'; 60x60 ebadı da var. Etiketler: Yer, Duvar, İç Mekan."
+    },
+    {
+     "marka": "Kalebodur",
+     "seri": "Luxury Cement",
+     "ad": "Luxury Cement Antrasit Mat Porselen Karo",
+     "kod": "310100503135",
+     "en_cm": 60,
+     "boy_cm": 120,
+     "yuzey": "mat",
+     "kullanim": [
+      "zemin",
+      "duvar"
+     ],
+     "desen": "beton",
+     "hex": "#535352",
+     "yaklasik": true,
+     "kaynak": "https://www.kale.com.tr/urunler/luxury-cement-antrasit-mat-porselen-karo-310100503135",
+     "not": "Kısa kod GMB-R709; 8 mm; renk alanı 'Gri'; 60x60 ebadı da var. Etiketler: Yer, Duvar, İç Mekan."
+    },
+    {
+     "marka": "Kalebodur",
+     "seri": null,
+     "ad": "Travertino Romano Bianco Mat Porselen Karo",
+     "kod": "310100700799",
+     "en_cm": 60,
+     "boy_cm": 120,
+     "yuzey": "mat",
+     "kullanim": [
+      "zemin",
+      "duvar"
+     ],
+     "desen": "tas",
+     "hex": "#e4ddd0",
+     "yaklasik": true,
+     "kaynak": "https://www.kale.com.tr/urunler/travertino-romano-bianco-mat-porselen-karo-310100700799",
+     "not": "Kısa kod GMB-R1565; 8 mm; renk Beyaz; Doğaltaş listesinde; seri adı yok. Etiketler: Yer, Duvar, İç ve Dış Mekan."
+    },
+    {
+     "marka": "Kalebodur",
+     "seri": null,
+     "ad": "Aterna Smoke Mat Porselen Karo",
+     "kod": "310100700789",
+     "en_cm": 60,
+     "boy_cm": 120,
+     "yuzey": "mat",
+     "kullanim": [
+      "zemin",
+      "duvar"
+     ],
+     "desen": "tas",
+     "hex": "#8d8b87",
+     "yaklasik": true,
+     "kaynak": "https://www.kale.com.tr/urunler/aterna-smoke-mat-porselen-karo-310100700789",
+     "not": "Kısa kod MMB-R1555; 8 mm; renk Gri; Doğaltaş kategorisi; seri adı yok. Etiketler: Yer, Duvar, İç ve Dış Mekan."
+    },
+    {
+     "marka": "Kalebodur",
+     "seri": "Elvora Wood",
+     "ad": "Elvora Wood Huş Mat Porselen Karo",
+     "kod": "310100700821",
+     "en_cm": 60,
+     "boy_cm": 120,
+     "yuzey": "mat",
+     "kullanim": [],
+     "desen": "ahsap",
+     "hex": "#cdb391",
+     "yaklasik": true,
+     "kaynak": "https://www.kale.com.tr/urunler/elvora-wood-hus-mat-porselen-karo-310100700821",
+     "not": "Kısa kod MMB-R1571; 8 mm; renk Bej. Zemin/duvar ve kullanım alanı sayfada belirtilmemiş — kullanim boş."
+    },
+    {
+     "marka": "Kalebodur",
+     "seri": "Elvora Wood",
+     "ad": "Elvora Wood Ceviz Mat Porselen Karo",
+     "kod": "310100700823",
+     "en_cm": 60,
+     "boy_cm": 120,
+     "yuzey": "mat",
+     "kullanim": [],
+     "desen": "ahsap",
+     "hex": "#6e4c35",
+     "yaklasik": true,
+     "kaynak": "https://www.kale.com.tr/urunler/elvora-wood-ceviz-mat-porselen-karo-310100700823",
+     "not": "Kısa kod MMB-R1575; 8 mm; renk Kahverengi. Zemin/duvar sayfada belirtilmemiş — kullanim boş."
+    },
+    {
+     "marka": "Kalebodur",
+     "seri": "Atlanta",
+     "ad": "Atlanta Wood Gri Mat Sırlı Granit",
+     "kod": "310100907082",
+     "en_cm": 20,
+     "boy_cm": 120,
+     "yuzey": "mat",
+     "kullanim": [
+      "zemin"
+     ],
+     "desen": "ahsap",
+     "hex": "#9b958d",
+     "yaklasik": true,
+     "kaynak": "https://www.kale.com.tr/urunler/atlanta-wood-gri-mat-sirli-granit-310100907082",
+     "not": "Kısa kod GS-N9047; 8 mm; rölyefli. Etiket: Yer, İç ve Dış Mekan (duvar yok)."
+    },
+    {
+     "marka": "Kalebodur",
+     "seri": "Waterfall",
+     "ad": "Aqua Stone Gri Mat Sırlı Granit",
+     "kod": "310100905216",
+     "en_cm": 30,
+     "boy_cm": 60,
+     "yuzey": "mat",
+     "kullanim": [
+      "duvar"
+     ],
+     "desen": "tas",
+     "hex": "#8f918f",
+     "yaklasik": true,
+     "kaynak": "https://www.kale.com.tr/urunler/aqua-stone-gri-mat-sirli-granit-310100905216",
+     "not": "Kısa kod GAS-D7635; 8,5 mm; Doğaltaş kategorisi. Etiketler: Duvar, İç/Dış Mekan, Havuz; kullanım alanı Havuz/Spa."
+    },
+    {
+     "marka": "Kalebodur",
+     "seri": "Waterfall",
+     "ad": "Sea Nature Kristal Sırlı Granit",
+     "kod": "310100905214",
+     "en_cm": 30,
+     "boy_cm": 60,
+     "yuzey": "kristal",
+     "kullanim": [
+      "duvar"
+     ],
+     "desen": "mermer",
+     "hex": "#5f8f7e",
+     "yaklasik": true,
+     "kaynak": "https://www.kale.com.tr/urunler/sea-nature-kristal-sirli-granit-310100905214",
+     "not": "Kısa kod GS-D7633; 8,5 mm; renk Yeşil; 'Mermer' kategori etiketi; yüzey 'Kristal'. Etiketler: Duvar, Havuz; kullanım alanı Havuz/Spa."
+    },
+    {
+     "marka": "Çanakkale Seramik",
+     "seri": null,
+     "ad": "Verdiano Beyaz Mat Duvar Karosu",
+     "kod": "310100204843",
+     "en_cm": 40,
+     "boy_cm": 120,
+     "yuzey": "mat",
+     "kullanim": [
+      "duvar"
+     ],
+     "desen": "beton",
+     "hex": "#e6e3dc",
+     "yaklasik": true,
+     "kaynak": "https://www.kale.com.tr/urunler/verdiano-beyaz-mat-duvar-karosu-310100204843",
+     "not": "Kısa kod MAS-6205R; 9 mm; ebat '40X120 R' (rektifiye); 'Çimento' kategorisi; seri adı yok."
+    },
+    {
+     "marka": "Çanakkale Seramik",
+     "seri": null,
+     "ad": "Verdiano Gri Mat Duvar Karosu",
+     "kod": "310100204847",
+     "en_cm": 40,
+     "boy_cm": 120,
+     "yuzey": "mat",
+     "kullanim": [
+      "duvar"
+     ],
+     "desen": "beton",
+     "hex": "#a3a19c",
+     "yaklasik": true,
+     "kaynak": "https://www.kale.com.tr/urunler/verdiano-gri-mat-duvar-karosu-310100204847",
+     "not": "Kısa kod MAS-6501R; 9 mm; '40X120 R'; 'Çimento' kategorisi; seri adı yok."
+    },
+    {
+     "marka": "Çanakkale Seramik",
+     "seri": "Shiro Bloom",
+     "ad": "Düz Beyaz Mat Duvar Karosu",
+     "kod": "310100204654",
+     "en_cm": 40,
+     "boy_cm": 120,
+     "yuzey": "mat",
+     "kullanim": [
+      "duvar"
+     ],
+     "desen": "duz",
+     "hex": "#f1f0ec",
+     "yaklasik": true,
+     "kaynak": "https://www.kale.com.tr/urunler/duz-beyaz-mat-duvar-karosu-310100204654",
+     "not": "Kısa kod 6892R; 9 mm; '40X120 R'."
+    },
+    {
+     "marka": "Çanakkale Seramik",
+     "seri": "Windsor",
+     "ad": "Windsor Beyaz Parlak Duvar Karosu",
+     "kod": "310100203217",
+     "en_cm": 10,
+     "boy_cm": 30,
+     "yuzey": "parlak",
+     "kullanim": [
+      "duvar"
+     ],
+     "desen": "metro",
+     "hex": "#f5f5f2",
+     "yaklasik": true,
+     "kaynak": "https://www.kale.com.tr/urunler/windsor-beyaz-parlak-duvar-karosu-310100203217",
+     "not": "Kısa kod 9850; 8 mm. Site görünümü 'Düz' diyor; 'metro' sınıfı bizim yorumumuz (10x30 parlak dikdörtgen)."
+    },
+    {
+     "marka": "Çanakkale Seramik",
+     "seri": "Windsor",
+     "ad": "Windsor Siyah Parlak Duvar Karosu",
+     "kod": "310100203222",
+     "en_cm": 10,
+     "boy_cm": 30,
+     "yuzey": "parlak",
+     "kullanim": [
+      "duvar"
+     ],
+     "desen": "metro",
+     "hex": "#1e1e20",
+     "yaklasik": true,
+     "kaynak": "https://www.kale.com.tr/urunler/windsor-siyah-parlak-duvar-karosu-310100203222",
+     "not": "Kısa kod 9855; 8 mm. Site görünümü 'Düz'; 'metro' sınıfı bizim yorumumuz."
+    },
+    {
+     "marka": "Çanakkale Seramik",
+     "seri": "Windsor",
+     "ad": "Windsor Sage Parlak Duvar Karosu",
+     "kod": "310100203219",
+     "en_cm": 10,
+     "boy_cm": 30,
+     "yuzey": "parlak",
+     "kullanim": [
+      "duvar"
+     ],
+     "desen": "metro",
+     "hex": "#9fae95",
+     "yaklasik": true,
+     "kaynak": "https://www.kale.com.tr/urunler/windsor-sage-parlak-duvar-karosu-310100203219",
+     "not": "Kısa kod 9852; 8 mm; renk alanı 'Yeşil'. Site görünümü 'Düz'; 'metro' sınıfı bizim yorumumuz."
+    },
+    {
+     "marka": "Çanakkale Seramik",
+     "seri": "Intonaco",
+     "ad": "Intonaco Beyaz Mat Duvar Karosu",
+     "kod": "310100204771",
+     "en_cm": 10,
+     "boy_cm": 30,
+     "yuzey": "mat",
+     "kullanim": [
+      "duvar"
+     ],
+     "desen": "beton",
+     "hex": "#ebe8e1",
+     "yaklasik": true,
+     "kaynak": "https://www.kale.com.tr/urunler/intonaco-beyaz-mat-duvar-karosu-310100204771",
+     "not": "Kısa kod RM-9817; 10 mm; yüzey deseni rölyefli; site 'Çimento' kategorisinde listeliyor."
+    },
+    {
+     "marka": "Çanakkale Seramik",
+     "seri": "Lenda",
+     "ad": "Lenda Bej Mat Duvar Karosu",
+     "kod": "310100204665",
+     "en_cm": 40,
+     "boy_cm": 120,
+     "yuzey": "mat",
+     "kullanim": [
+      "duvar"
+     ],
+     "desen": "ahsap",
+     "hex": "#c8ad8c",
+     "yaklasik": true,
+     "kaynak": "https://www.kale.com.tr/urunler/lenda-bej-mat-duvar-karosu-310100204665",
+     "not": "Kısa kod MAS-6880R; 9 mm; '40X120 R'; 'Ahşap' kategorisi."
+    },
+    {
+     "marka": "Çanakkale Seramik",
+     "seri": "Calacatta",
+     "ad": "Calacatta Beyaz Saten Parlak Yer Karosu",
+     "kod": "310100907148",
+     "en_cm": 60,
+     "boy_cm": 60,
+     "yuzey": "parlak",
+     "kullanim": [
+      "zemin"
+     ],
+     "desen": "mermer",
+     "hex": "#ece8e0",
+     "yaklasik": true,
+     "kaynak": "https://www.kale.com.tr/urunler/calacatta-beyaz-saten-parlak-yer-karosu-310100907148",
+     "not": "Kısa kod GS-D7097; 8 mm; adı 'Saten Parlak', yüzey alanı 'Parlak'; renk alanı 'Bej'; 59x59 R ebadı da var. Etiketler: Yer, İç Mekan (kullanım alanlarında Dış Mekan/Teras da geçiyor)."
+    },
+    {
+     "marka": "Çanakkale Seramik",
+     "seri": "Pulpis Majestic",
+     "ad": "Pulpis M. Gri Mat Yer Karosu",
+     "kod": "310100907143",
+     "en_cm": 59,
+     "boy_cm": 59,
+     "yuzey": "mat",
+     "kullanim": [
+      "zemin"
+     ],
+     "desen": "mermer",
+     "hex": "#a9a7a3",
+     "yaklasik": true,
+     "kaynak": "https://www.kale.com.tr/urunler/pulpis-m-gri-mat-yer-karosu-310100907143",
+     "not": "Kısa kod GS-D7167R; 8 mm; ebat '59X59 R' (rektifiye; 60x60 ebadı da var); 'Mermer' kategorisi. Etiketler: Yer, İç ve Dış Mekan."
+    },
+    {
+     "marka": "Çanakkale Seramik",
+     "seri": "Adore",
+     "ad": "Adore Antrasit Mat Yer Karosu",
+     "kod": "310100906770",
+     "en_cm": 59,
+     "boy_cm": 59,
+     "yuzey": "mat",
+     "kullanim": [
+      "zemin"
+     ],
+     "desen": "mermer",
+     "hex": "#3d3d3f",
+     "yaklasik": true,
+     "kaynak": "https://www.kale.com.tr/urunler/adore-antrasit-mat-yer-karosu-310100906770",
+     "not": "Kısa kod GS-D8081R; 8 mm; '59X59 R'; renk alanı 'Siyah'; 'Mermer' kategori etiketi. Etiket: Yer, İç Mekan."
+    },
+    {
+     "marka": "Çanakkale Seramik",
+     "seri": "Wood",
+     "ad": "Wood Kahve Mat Sırlı Granit",
+     "kod": "310100907175",
+     "en_cm": 60,
+     "boy_cm": 60,
+     "yuzey": "mat",
+     "kullanim": [
+      "zemin"
+     ],
+     "desen": "ahsap",
+     "hex": "#7a5a40",
+     "yaklasik": true,
+     "kaynak": "https://www.kale.com.tr/urunler/wood-kahve-mat-sirli-granit-310100907175",
+     "not": "Kısa kod GS-D806; 8 mm; renk Kahverengi; 15x60 ebadı da var. Etiketler: Yer, İç ve Dış Mekan."
+    }
+   ]
+  },
+  "boya": {
+   "kaynaklar": [
+    {
+     "url": "https://www.filliboya.com/renkler",
+     "tarih": "2026-12-29",
+     "not": "Filli Boya renk ana sayfası: Popüler Ara Renkler listesi, palet setleri, kartela/iç cephe linkleri. Hex yok."
+    },
+    {
+     "url": "https://www.filliboya.com/renkler/ic-cephe-renkleri",
+     "tarih": "2026-12-29",
+     "not": "İç cephe renkleri sayfası; ayrı renk kodu yayınlanmıyor."
+    },
+    {
+     "url": "https://www.filliboya.com/renk/kirik-beyaz",
+     "tarih": "2026-12-29",
+     "not": "Her /renk/<ad> sayfası HTML'inde rengin ekran swatch'ı rgb olarak (var bg='R,G,B') ve renk ailesi (colCat) var; 'Satışta Olan Renkler' seçicisinde ~1286 renk adı+rgb. Seçilen 20 rengin her biri kendi sayfasında doğrulandı."
+    },
+    {
+     "url": "https://www.marshallboya.com/tr/renk-paletleri",
+     "tarih": "2026-12-29",
+     "not": "Marshall (AkzoNobel) Renk Duvarı: ~384 renk, ad olarak yalnızca ColourFutures kodu (ör. 00YY 83/046, koleksiyon 'Marshall RCC4 (Columbus)') + hex. İsimli renkler burada yok."
+    },
+    {
+     "url": "https://www.marshallboya.com/tr/renk-paletleri/cafe-latte-2342790",
+     "tarih": "2026-12-29",
+     "not": "'Marshall Iç Cephe Koleksiyonu' isimli renkler (Pamuk Tarlası, Gelin Teli vb.); renk sayfaları arası kombinasyon linkleriyle ~96 isimli renk bulundu. Sayfalarda kod yok, hex var."
+    },
+    {
+     "url": "https://www.marshallboya.com/tr/marshallboya-yilin-rengi-2027",
+     "tarih": "2026-12-29",
+     "not": "2027 Yılın Rengi: Yalın Denge (adaçayı yeşili)."
+    },
+    {
+     "url": "https://www.marshallboya.com/tr/marshall-boya-2026-yilinin-renkleri",
+     "tarih": "2026-12-29",
+     "not": "2026 Yılının Renkleri – Mavinin Ritmi: Akdeniz Ezgisi, Ege Melodisi, Karadeniz Nağmesi."
+    }
+   ],
+   "secenekler": [
+    {
+     "marka": "Filli Boya",
+     "seri": null,
+     "ad": "KIRIK BEYAZ",
+     "kod": null,
+     "hex": "#fbfaf5",
+     "yaklasik": false,
+     "kaynak": "https://www.filliboya.com/renk/kirik-beyaz",
+     "not": "kod belirtilmemiş; hex = sayfadaki ekran swatch'ı rgb(251,250,245); sitedeki renk ailesi: Beyaz; 'Popüler Ara Renkler' menüsünde"
+    },
+    {
+     "marka": "Filli Boya",
+     "seri": null,
+     "ad": "AYDAN",
+     "kod": null,
+     "hex": "#f8f7f6",
+     "yaklasik": false,
+     "kaynak": "https://www.filliboya.com/renk/aydan",
+     "not": "kod belirtilmemiş; hex = sayfadaki ekran swatch'ı rgb(248,247,246); sitedeki renk ailesi: Beyaz; 'Popüler Ara Renkler' menüsünde"
+    },
+    {
+     "marka": "Filli Boya",
+     "seri": null,
+     "ad": "KARBEYAZ",
+     "kod": null,
+     "hex": "#ebeae5",
+     "yaklasik": false,
+     "kaynak": "https://www.filliboya.com/renk/karbeyaz",
+     "not": "kod belirtilmemiş; hex = sayfadaki ekran swatch'ı rgb(235,234,229); sitedeki renk ailesi: Beyaz; 'Popüler Ara Renkler' menüsünde"
+    },
+    {
+     "marka": "Filli Boya",
+     "seri": null,
+     "ad": "LÜLETAŞI",
+     "kod": null,
+     "hex": "#f0ece7",
+     "yaklasik": false,
+     "kaynak": "https://www.filliboya.com/renk/luletasi",
+     "not": "kod belirtilmemiş; hex = sayfadaki ekran swatch'ı rgb(240,236,231); sitedeki renk ailesi: Beyaz; 'Popüler Ara Renkler' menüsünde"
+    },
+    {
+     "marka": "Filli Boya",
+     "seri": null,
+     "ad": "KUM BEYAZI",
+     "kod": null,
+     "hex": "#eeedeb",
+     "yaklasik": false,
+     "kaynak": "https://www.filliboya.com/renk/kum-beyazi",
+     "not": "kod belirtilmemiş; hex = sayfadaki ekran swatch'ı rgb(238,237,235); sitedeki renk ailesi: Beyaz; 'Popüler Ara Renkler' menüsünde"
+    },
+    {
+     "marka": "Filli Boya",
+     "seri": null,
+     "ad": "BEJ 15",
+     "kod": null,
+     "hex": "#f8f5ef",
+     "yaklasik": false,
+     "kaynak": "https://www.filliboya.com/renk/bej-15",
+     "not": "kod belirtilmemiş (sayı resmi adın parçası, ayrı renk kodu sayfada yok); hex = sayfadaki ekran swatch'ı rgb(248,245,239); sitedeki renk ailesi: Bej; 'Popüler Ara Renkler' menüsünde"
+    },
+    {
+     "marka": "Filli Boya",
+     "seri": null,
+     "ad": "FİLDİŞİ",
+     "kod": null,
+     "hex": "#f8eacd",
+     "yaklasik": false,
+     "kaynak": "https://www.filliboya.com/renk/fildisi",
+     "not": "kod belirtilmemiş; hex = sayfadaki ekran swatch'ı rgb(248,234,205); sitedeki renk ailesi: Sarı; 'Popüler Ara Renkler' menüsünde"
+    },
+    {
+     "marka": "Filli Boya",
+     "seri": null,
+     "ad": "ŞAMPANYA",
+     "kod": null,
+     "hex": "#ffe9cb",
+     "yaklasik": false,
+     "kaynak": "https://www.filliboya.com/renk/sampanya",
+     "not": "kod belirtilmemiş; hex = sayfadaki ekran swatch'ı rgb(255,233,203); sitedeki renk ailesi: Turuncu; 'Popüler Ara Renkler' menüsünde"
+    },
+    {
+     "marka": "Filli Boya",
+     "seri": null,
+     "ad": "SİS BULUTU",
+     "kod": null,
+     "hex": "#ece6db",
+     "yaklasik": false,
+     "kaynak": "https://www.filliboya.com/renk/sis-bulutu",
+     "not": "kod belirtilmemiş; hex = sayfadaki ekran swatch'ı rgb(236,230,219); sitedeki renk ailesi: Bej; 'Popüler Ara Renkler' menüsünde"
+    },
+    {
+     "marka": "Filli Boya",
+     "seri": null,
+     "ad": "ÇAKILLI KUM",
+     "kod": null,
+     "hex": "#dddbd2",
+     "yaklasik": false,
+     "kaynak": "https://www.filliboya.com/renk/cakilli-kum",
+     "not": "kod belirtilmemiş; hex = sayfadaki ekran swatch'ı rgb(221,219,210); sitedeki renk ailesi: Bej; 'Popüler Ara Renkler' menüsünde"
+    },
+    {
+     "marka": "Filli Boya",
+     "seri": null,
+     "ad": "ANDEZİT 10",
+     "kod": null,
+     "hex": "#eef2f3",
+     "yaklasik": false,
+     "kaynak": "https://www.filliboya.com/renk/andezit-10",
+     "not": "kod belirtilmemiş (sayı resmi adın parçası, ayrı renk kodu sayfada yok); hex = sayfadaki ekran swatch'ı rgb(238,242,243); sitedeki renk ailesi: Gri; 'Popüler Ara Renkler' menüsünde"
+    },
+    {
+     "marka": "Filli Boya",
+     "seri": null,
+     "ad": "ANDEZİT 40",
+     "kod": null,
+     "hex": "#dde0df",
+     "yaklasik": false,
+     "kaynak": "https://www.filliboya.com/renk/andezit-40",
+     "not": "kod belirtilmemiş (sayı resmi adın parçası, ayrı renk kodu sayfada yok); hex = sayfadaki ekran swatch'ı rgb(221,224,223); sitedeki renk ailesi: Gri"
+    },
+    {
+     "marka": "Filli Boya",
+     "seri": null,
+     "ad": "HAKİ",
+     "kod": null,
+     "hex": "#d2ceb7",
+     "yaklasik": false,
+     "kaynak": "https://www.filliboya.com/renk/haki",
+     "not": "kod belirtilmemiş; hex = sayfadaki ekran swatch'ı rgb(210,206,183); sitedeki renk ailesi: Yeşil"
+    },
+    {
+     "marka": "Filli Boya",
+     "seri": null,
+     "ad": "KİLTAŞI",
+     "kod": null,
+     "hex": "#d3c6b9",
+     "yaklasik": false,
+     "kaynak": "https://www.filliboya.com/renk/kiltasi",
+     "not": "kod belirtilmemiş; hex = sayfadaki ekran swatch'ı rgb(211,198,185); sitedeki renk ailesi: Kahverengi"
+    },
+    {
+     "marka": "Filli Boya",
+     "seri": null,
+     "ad": "YAĞ YEŞİLİ",
+     "kod": null,
+     "hex": "#daddd1",
+     "yaklasik": false,
+     "kaynak": "https://www.filliboya.com/renk/yag-yesili",
+     "not": "kod belirtilmemiş; hex = sayfadaki ekran swatch'ı rgb(218,221,209); sitedeki renk ailesi: Yeşil; 'Popüler Ara Renkler' menüsünde"
+    },
+    {
+     "marka": "Filli Boya",
+     "seri": null,
+     "ad": "KAKTÜS 55",
+     "kod": null,
+     "hex": "#9bbca1",
+     "yaklasik": false,
+     "kaynak": "https://www.filliboya.com/renk/kaktus-55",
+     "not": "kod belirtilmemiş (sayı resmi adın parçası, ayrı renk kodu sayfada yok); hex = sayfadaki ekran swatch'ı rgb(155,188,161); sitedeki renk ailesi: Yeşil"
+    },
+    {
+     "marka": "Filli Boya",
+     "seri": null,
+     "ad": "KOZMİK 90",
+     "kod": null,
+     "hex": "#527f9c",
+     "yaklasik": false,
+     "kaynak": "https://www.filliboya.com/renk/kozmik-90",
+     "not": "kod belirtilmemiş (sayı resmi adın parçası, ayrı renk kodu sayfada yok); hex = sayfadaki ekran swatch'ı rgb(82,127,156); sitedeki renk ailesi: Mavi"
+    },
+    {
+     "marka": "Filli Boya",
+     "seri": null,
+     "ad": "RÜZGAR 85",
+     "kod": null,
+     "hex": "#7e94b3",
+     "yaklasik": false,
+     "kaynak": "https://www.filliboya.com/renk/ruzgar-85",
+     "not": "kod belirtilmemiş (sayı resmi adın parçası, ayrı renk kodu sayfada yok); hex = sayfadaki ekran swatch'ı rgb(126,148,179); sitedeki renk ailesi: Mavi"
+    },
+    {
+     "marka": "Filli Boya",
+     "seri": null,
+     "ad": "KORAL 120",
+     "kod": null,
+     "hex": "#b56966",
+     "yaklasik": false,
+     "kaynak": "https://www.filliboya.com/renk/koral-120",
+     "not": "kod belirtilmemiş (sayı resmi adın parçası, ayrı renk kodu sayfada yok); hex = sayfadaki ekran swatch'ı rgb(181,105,102); sitedeki renk ailesi: Kırmızı"
+    },
+    {
+     "marka": "Filli Boya",
+     "seri": null,
+     "ad": "TAN 270",
+     "kod": null,
+     "hex": "#9f8a7d",
+     "yaklasik": false,
+     "kaynak": "https://www.filliboya.com/renk/tan-270",
+     "not": "kod belirtilmemiş (sayı resmi adın parçası, ayrı renk kodu sayfada yok); hex = sayfadaki ekran swatch'ı rgb(159,138,125); sitedeki renk ailesi: Kahverengi"
+    },
+    {
+     "marka": "Marshall",
+     "seri": "Marshall Iç Cephe Koleksiyonu",
+     "ad": "İnci Tanesi",
+     "kod": null,
+     "hex": "#f0e7e1",
+     "yaklasik": false,
+     "kaynak": "https://www.marshallboya.com/tr/renk-paletleri/inci-tanesi-2342725",
+     "not": "kod belirtilmemiş (renk sayfasında yalnızca isim ve koleksiyon var); hex = sayfadaki ekran swatch'ı (akzo-color-banner background-color); ton: kırık beyaz"
+    },
+    {
+     "marka": "Marshall",
+     "seri": "Marshall Iç Cephe Koleksiyonu",
+     "ad": "Müge",
+     "kod": null,
+     "hex": "#efe6e5",
+     "yaklasik": false,
+     "kaynak": "https://www.marshallboya.com/tr/renk-paletleri/muge-2342717",
+     "not": "kod belirtilmemiş (renk sayfasında yalnızca isim ve koleksiyon var); hex = sayfadaki ekran swatch'ı (akzo-color-banner background-color); ton: kırık beyaz"
+    },
+    {
+     "marka": "Marshall",
+     "seri": "Marshall Iç Cephe Koleksiyonu",
+     "ad": "Deniz Kabuğu",
+     "kod": null,
+     "hex": "#ede6db",
+     "yaklasik": false,
+     "kaynak": "https://www.marshallboya.com/tr/renk-paletleri/deniz-kabugu-2342783",
+     "not": "kod belirtilmemiş (renk sayfasında yalnızca isim ve koleksiyon var); hex = sayfadaki ekran swatch'ı (akzo-color-banner background-color); ton: kırık beyaz"
+    },
+    {
+     "marka": "Marshall",
+     "seri": "Marshall Iç Cephe Koleksiyonu",
+     "ad": "Vanilya Çiçeği",
+     "kod": null,
+     "hex": "#f0e1d3",
+     "yaklasik": false,
+     "kaynak": "https://www.marshallboya.com/tr/renk-paletleri/vanilya-cicegi-2342726",
+     "not": "kod belirtilmemiş (renk sayfasında yalnızca isim ve koleksiyon var); hex = sayfadaki ekran swatch'ı (akzo-color-banner background-color); ton: sıcak kırık beyaz"
+    },
+    {
+     "marka": "Marshall",
+     "seri": "Marshall Iç Cephe Koleksiyonu",
+     "ad": "Mum Işığı",
+     "kod": null,
+     "hex": "#f3e7d1",
+     "yaklasik": false,
+     "kaynak": "https://www.marshallboya.com/tr/renk-paletleri/mum-isigi-2342729",
+     "not": "kod belirtilmemiş (renk sayfasında yalnızca isim ve koleksiyon var); hex = sayfadaki ekran swatch'ı (akzo-color-banner background-color); ton: krem"
+    },
+    {
+     "marka": "Marshall",
+     "seri": "Marshall Iç Cephe Koleksiyonu",
+     "ad": "Pamuk Tarlası",
+     "kod": null,
+     "hex": "#e8e0d8",
+     "yaklasik": false,
+     "kaynak": "https://www.marshallboya.com/tr/renk-paletleri/pamuk-tarlasi-2342779",
+     "not": "kod belirtilmemiş (renk sayfasında yalnızca isim ve koleksiyon var); hex = sayfadaki ekran swatch'ı (akzo-color-banner background-color); ton: açık greige"
+    },
+    {
+     "marka": "Marshall",
+     "seri": "Marshall Iç Cephe Koleksiyonu",
+     "ad": "Islak Kum",
+     "kod": null,
+     "hex": "#e0d7cb",
+     "yaklasik": false,
+     "kaynak": "https://www.marshallboya.com/tr/renk-paletleri/islak-kum-2342787",
+     "not": "kod belirtilmemiş (renk sayfasında yalnızca isim ve koleksiyon var); hex = sayfadaki ekran swatch'ı (akzo-color-banner background-color); ton: bej"
+    },
+    {
+     "marka": "Marshall",
+     "seri": "Marshall Iç Cephe Koleksiyonu",
+     "ad": "Kum Beji",
+     "kod": null,
+     "hex": "#e3d5c3",
+     "yaklasik": false,
+     "kaynak": "https://www.marshallboya.com/tr/renk-paletleri/kum-beji-2342784",
+     "not": "kod belirtilmemiş (renk sayfasında yalnızca isim ve koleksiyon var); hex = sayfadaki ekran swatch'ı (akzo-color-banner background-color); ton: bej"
+    },
+    {
+     "marka": "Marshall",
+     "seri": "Marshall Iç Cephe Koleksiyonu",
+     "ad": "Mahlep",
+     "kod": null,
+     "hex": "#cac0b8",
+     "yaklasik": false,
+     "kaynak": "https://www.marshallboya.com/tr/renk-paletleri/mahlep-2342753",
+     "not": "kod belirtilmemiş (renk sayfasında yalnızca isim ve koleksiyon var); hex = sayfadaki ekran swatch'ı (akzo-color-banner background-color); ton: greige"
+    },
+    {
+     "marka": "Marshall",
+     "seri": "Marshall Iç Cephe Koleksiyonu",
+     "ad": "Sofistike Gri",
+     "kod": null,
+     "hex": "#9d948b",
+     "yaklasik": false,
+     "kaynak": "https://www.marshallboya.com/tr/renk-paletleri/sofistike-gri-2342759",
+     "not": "kod belirtilmemiş (renk sayfasında yalnızca isim ve koleksiyon var); hex = sayfadaki ekran swatch'ı (akzo-color-banner background-color); ton: koyu greige"
+    },
+    {
+     "marka": "Marshall",
+     "seri": "Marshall Iç Cephe Koleksiyonu",
+     "ad": "Tütsü",
+     "kod": null,
+     "hex": "#d9dad8",
+     "yaklasik": false,
+     "kaynak": "https://www.marshallboya.com/tr/renk-paletleri/tutsu-2342812",
+     "not": "kod belirtilmemiş (renk sayfasında yalnızca isim ve koleksiyon var); hex = sayfadaki ekran swatch'ı (akzo-color-banner background-color); ton: açık gri"
+    },
+    {
+     "marka": "Marshall",
+     "seri": "Marshall Iç Cephe Koleksiyonu",
+     "ad": "Mermer Tozu",
+     "kod": null,
+     "hex": "#d9dedf",
+     "yaklasik": false,
+     "kaynak": "https://www.marshallboya.com/tr/renk-paletleri/mermer-tozu-2342772",
+     "not": "kod belirtilmemiş (renk sayfasında yalnızca isim ve koleksiyon var); hex = sayfadaki ekran swatch'ı (akzo-color-banner background-color); ton: açık soğuk gri"
+    },
+    {
+     "marka": "Marshall",
+     "seri": "Marshall Iç Cephe Koleksiyonu",
+     "ad": "Gelin Teli",
+     "kod": null,
+     "hex": "#cccccb",
+     "yaklasik": false,
+     "kaynak": "https://www.marshallboya.com/tr/renk-paletleri/gelin-teli-2342763",
+     "not": "kod belirtilmemiş (renk sayfasında yalnızca isim ve koleksiyon var); hex = sayfadaki ekran swatch'ı (akzo-color-banner background-color); ton: açık gri"
+    },
+    {
+     "marka": "Marshall",
+     "seri": "Marshall Iç Cephe Koleksiyonu",
+     "ad": "Adaçayı",
+     "kod": null,
+     "hex": "#c5c7c3",
+     "yaklasik": false,
+     "kaynak": "https://www.marshallboya.com/tr/renk-paletleri/adacayi-2342807",
+     "not": "kod belirtilmemiş (renk sayfasında yalnızca isim ve koleksiyon var); hex = sayfadaki ekran swatch'ı (akzo-color-banner background-color); ton: grimsi adaçayı"
+    },
+    {
+     "marka": "Marshall",
+     "seri": "Marshall Iç Cephe Koleksiyonu",
+     "ad": "Botanik Bahçesi",
+     "kod": null,
+     "hex": "#98a9a4",
+     "yaklasik": false,
+     "kaynak": "https://www.marshallboya.com/tr/renk-paletleri/botanik-bahcesi-2342801",
+     "not": "kod belirtilmemiş (renk sayfasında yalnızca isim ve koleksiyon var); hex = sayfadaki ekran swatch'ı (akzo-color-banner background-color); ton: adaçayı yeşili"
+    },
+    {
+     "marka": "Marshall",
+     "seri": "Marshall Iç Cephe Koleksiyonu",
+     "ad": "Vapur Dumanı",
+     "kod": null,
+     "hex": "#98b6cb",
+     "yaklasik": false,
+     "kaynak": "https://www.marshallboya.com/tr/renk-paletleri/vapur-dumani-2342743",
+     "not": "kod belirtilmemiş (renk sayfasında yalnızca isim ve koleksiyon var); hex = sayfadaki ekran swatch'ı (akzo-color-banner background-color); ton: mavi"
+    },
+    {
+     "marka": "Marshall",
+     "seri": "Marshall Iç Cephe Koleksiyonu",
+     "ad": "Yanık Portakal",
+     "kod": null,
+     "hex": "#d08e61",
+     "yaklasik": false,
+     "kaynak": "https://www.marshallboya.com/tr/renk-paletleri/yanik-portakal-2342728",
+     "not": "kod belirtilmemiş (renk sayfasında yalnızca isim ve koleksiyon var); hex = sayfadaki ekran swatch'ı (akzo-color-banner background-color); ton: terrakota/turuncu"
+    },
+    {
+     "marka": "Marshall",
+     "seri": "Marshall Iç Cephe Koleksiyonu",
+     "ad": "Sepya",
+     "kod": null,
+     "hex": "#af7f6b",
+     "yaklasik": false,
+     "kaynak": "https://www.marshallboya.com/tr/renk-paletleri/sepya-2342781",
+     "not": "kod belirtilmemiş (renk sayfasında yalnızca isim ve koleksiyon var); hex = sayfadaki ekran swatch'ı (akzo-color-banner background-color); ton: terrakota/kahve"
+    },
+    {
+     "marka": "Marshall",
+     "seri": "Marshall Boya 2027 Yılın Rengi – Yalın Denge",
+     "ad": "YALIN DENGE",
+     "kod": null,
+     "hex": "#a3a793",
+     "yaklasik": false,
+     "kaynak": "https://www.marshallboya.com/tr/renk-paletleri/yalin-denge-3196906",
+     "not": "kod belirtilmemiş (renk sayfasında yalnızca isim ve koleksiyon var); hex = sayfadaki ekran swatch'ı (akzo-color-banner background-color); ton: adaçayı yeşili, 2027 yılın rengi"
+    },
+    {
+     "marka": "Marshall",
+     "seri": "Marshall 2026 Yılının Renkleri – Mavinin Ritmi",
+     "ad": "EGE MELODİSİ",
+     "kod": null,
+     "hex": "#95a7b4",
+     "yaklasik": false,
+     "kaynak": "https://www.marshallboya.com/tr/renk-paletleri/ege-melodi%CC%87si%CC%87-3054847",
+     "not": "kod belirtilmemiş (renk sayfasında yalnızca isim ve koleksiyon var); hex = sayfadaki ekran swatch'ı (akzo-color-banner background-color); ton: açık mavi, 2026 yılın rengi"
+    }
+   ]
+  }
+ }
+}

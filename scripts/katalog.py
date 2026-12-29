@@ -158,7 +158,8 @@ def main():
     out += [{"id": "a" + c[1:], "ad": a, "grup": "Metal", "sinif": ["ayak"], "c": c, "r": r, "m": m} for a, c, r, m in AYAK]
     for g, (s, r, l) in RENK.items():
         out += [{"id": "r" + c[1:], "ad": a, "grup": g, "sinif": s, "c": c, "r": r, **({"cc": .8} if r < .1 else {})} for a, c in l]
-    p = R / "gezinti/data/katalog.json"; k = json.loads(p.read_text()) if p.exists() else {"urun": []}; k["malzeme"] = out; k["sabit"] = SABIT; p.write_text(json.dumps(k, ensure_ascii=False, indent=0)); print(len(out), "malzeme", sum(f.stat().st_size for f in OUT.iterdir()) // 1024, "KB")
+    p = R / "gezinti/data/katalog.json"; k = json.loads(p.read_text()) if p.exists() else {"urun": []}; k["malzeme"] = out + [m for m in k.get("malzeme", []) if m.get("marka")]; k["sabit"] = SABIT;   # marka secenekleri: scripts/katalog_marka.py
+    p.write_text(json.dumps(k, ensure_ascii=False, indent=0)); print(len(out), "malzeme", sum(f.stat().st_size for f in OUT.iterdir()) // 1024, "KB")
 
 
 if __name__ == "__main__":

@@ -1034,6 +1034,2712 @@
 "c": "#343639",
 "r": 0.06,
 "cc": 0.8
+},
+{
+"id": "pa_agt_prk214",
+"ad": "Patara",
+"grup": "AGT laminat parke",
+"sinif": [
+"zemin"
+],
+"marka": "AGT",
+"kod": "PRK214",
+"alt": "Natura Select · PRK214 · 19,1×120 cm · 8 mm · AC4/32",
+"yaklasik": true,
+"d": "kat/marka/tahta_1200x191_d.webp",
+"n": "kat/marka/tahta_1200x191_n.webp",
+"w": 2.4,
+"h": 2.483,
+"c": "#f1e7d7",
+"ns": 0.7,
+"r": 0.38
+},
+{
+"id": "pa_agt_prk1109",
+"ad": "Porto",
+"grup": "AGT laminat parke",
+"sinif": [
+"zemin"
+],
+"marka": "AGT",
+"kod": "PRK1109",
+"alt": "Natura Select · PRK1109 · 19,1×120 cm · 8 mm · AC4/32",
+"yaklasik": true,
+"d": "kat/marka/tahta_1200x191_d.webp",
+"n": "kat/marka/tahta_1200x191_n.webp",
+"w": 2.4,
+"h": 2.483,
+"c": "#b0a89d",
+"ns": 0.7,
+"r": 0.38
+},
+{
+"id": "pa_agt_prk002",
+"ad": "Antalya Çam",
+"grup": "AGT laminat parke",
+"sinif": [
+"zemin"
+],
+"marka": "AGT",
+"kod": "PRK002",
+"alt": "Natura Select · PRK002 · 19,1×120 cm · 8 mm · AC4/32",
+"yaklasik": true,
+"d": "kat/marka/tahta_1200x191_d.webp",
+"n": "kat/marka/tahta_1200x191_n.webp",
+"w": 2.4,
+"h": 2.483,
+"c": "#daac7a",
+"ns": 0.7,
+"r": 0.38
+},
+{
+"id": "pa_agt_prk201",
+"ad": "Kanyon Meşe",
+"grup": "AGT laminat parke",
+"sinif": [
+"zemin"
+],
+"marka": "AGT",
+"kod": "PRK201",
+"alt": "Natura Select · PRK201 · 19,1×120 cm · 8 mm · AC4/32",
+"yaklasik": true,
+"d": "kat/marka/tahta_1200x191_d.webp",
+"n": "kat/marka/tahta_1200x191_n.webp",
+"w": 2.4,
+"h": 2.483,
+"c": "#a07b5d",
+"ns": 0.7,
+"r": 0.38
+},
+{
+"id": "pa_agt_prk202",
+"ad": "Beyaz Meşe",
+"grup": "AGT laminat parke",
+"sinif": [
+"zemin"
+],
+"marka": "AGT",
+"kod": "PRK202",
+"alt": "Natura Select · PRK202 · 19,1×120 cm · 8 mm · AC4/32",
+"yaklasik": true,
+"d": "kat/marka/tahta_1200x191_d.webp",
+"n": "kat/marka/tahta_1200x191_n.webp",
+"w": 2.4,
+"h": 2.483,
+"c": "#f6ebdc",
+"ns": 0.7,
+"r": 0.38
+},
+{
+"id": "pa_agt_prk203",
+"ad": "Gri Meşe",
+"grup": "AGT laminat parke",
+"sinif": [
+"zemin"
+],
+"marka": "AGT",
+"kod": "PRK203",
+"alt": "Natura Select · PRK203 · 19,1×120 cm · 8 mm · AC4/32",
+"yaklasik": true,
+"d": "kat/marka/tahta_1200x191_d.webp",
+"n": "kat/marka/tahta_1200x191_n.webp",
+"w": 2.4,
+"h": 2.483,
+"c": "#aca59d",
+"ns": 0.7,
+"r": 0.38
+},
+{
+"id": "pa_agt_prk101",
+"ad": "Lilyum",
+"grup": "AGT laminat parke",
+"sinif": [
+"zemin"
+],
+"marka": "AGT",
+"kod": "PRK101",
+"alt": "Bella Neo · PRK101 · 19,1×120 cm · 8 mm · AC3/31",
+"yaklasik": true,
+"d": "kat/marka/tahta_1200x191_d.webp",
+"n": "kat/marka/tahta_1200x191_n.webp",
+"w": 2.4,
+"h": 2.483,
+"c": "#c49a71",
+"ns": 0.7,
+"r": 0.38
+},
+{
+"id": "pa_agt_prk102",
+"ad": "Anemon",
+"grup": "AGT laminat parke",
+"sinif": [
+"zemin"
+],
+"marka": "AGT",
+"kod": "PRK102",
+"alt": "Bella Neo · PRK102 · 19,1×120 cm · 8 mm · AC3/31",
+"yaklasik": true,
+"d": "kat/marka/tahta_1200x191_d.webp",
+"n": "kat/marka/tahta_1200x191_n.webp",
+"w": 2.4,
+"h": 2.483,
+"c": "#b28964",
+"ns": 0.7,
+"r": 0.38
+},
+{
+"id": "pa_agt_prk911",
+"ad": "Elbruz",
+"grup": "AGT laminat parke",
+"sinif": [
+"zemin"
+],
+"marka": "AGT",
+"kod": "PRK911",
+"alt": "Effect Premium · PRK911 · 18,9×119,5 cm · 12 mm · AC5/33",
+"yaklasik": true,
+"d": "kat/marka/tahta_1195x189_d.webp",
+"n": "kat/marka/tahta_1195x189_n.webp",
+"w": 2.39,
+"h": 2.457,
+"c": "#bb946b",
+"ns": 0.7,
+"r": 0.38
+},
+{
+"id": "pa_agt_prk913",
+"ad": "Atlas",
+"grup": "AGT laminat parke",
+"sinif": [
+"zemin"
+],
+"marka": "AGT",
+"kod": "PRK913",
+"alt": "Effect Premium · PRK913 · 18,9×119,5 cm · 12 mm · AC5/33",
+"yaklasik": true,
+"d": "kat/marka/tahta_1195x189_d.webp",
+"n": "kat/marka/tahta_1195x189_n.webp",
+"w": 2.39,
+"h": 2.457,
+"c": "#e4ccad",
+"ns": 0.7,
+"r": 0.38
+},
+{
+"id": "pa_agt_prk903",
+"ad": "Everest",
+"grup": "AGT laminat parke",
+"sinif": [
+"zemin"
+],
+"marka": "AGT",
+"kod": "PRK903",
+"alt": "Effect Premium · PRK903 · 18,9×119,5 cm · 12 mm · AC5/33",
+"yaklasik": true,
+"d": "kat/marka/tahta_1195x189_d.webp",
+"n": "kat/marka/tahta_1195x189_n.webp",
+"w": 2.39,
+"h": 2.457,
+"c": "#cdac89",
+"ns": 0.7,
+"r": 0.38
+},
+{
+"id": "pa_agt_prk223",
+"ad": "Ales",
+"grup": "AGT laminat parke",
+"sinif": [
+"zemin"
+],
+"marka": "AGT",
+"kod": "PRK223",
+"alt": "Pruva XLarge · PRK223 · 32,7×120 cm · 8 mm · AC4/32 · balıksırtı, doku ölçüsü yaklaşık",
+"yaklasik": true,
+"d": "kat/marka/balik_d.webp",
+"n": "kat/marka/balik_n.webp",
+"w": 1.6,
+"h": 1.6,
+"c": "#a19c95",
+"ns": 0.4,
+"r": 0.38
+},
+{
+"id": "pa_agt_prk1013",
+"ad": "Marsala",
+"grup": "AGT laminat parke",
+"sinif": [
+"zemin"
+],
+"marka": "AGT",
+"kod": "PRK1013",
+"alt": "Pruva XLarge · PRK1013 · 32,7×120 cm · 8 mm · AC4/32 · balıksırtı, doku ölçüsü yaklaşık",
+"yaklasik": true,
+"d": "kat/marka/balik_d.webp",
+"n": "kat/marka/balik_n.webp",
+"w": 1.6,
+"h": 1.6,
+"c": "#9c6c47",
+"ns": 0.4,
+"r": 0.38
+},
+{
+"id": "pa_camsan_5001",
+"ad": "Aras Meşe",
+"grup": "Çamsan laminat parke",
+"sinif": [
+"zemin"
+],
+"marka": "Çamsan",
+"kod": "5001",
+"alt": "Silver Seri · 5001 · 19,25×120 cm · 8 mm · AC3/31",
+"yaklasik": true,
+"d": "kat/marka/tahta_1200x192p5_d.webp",
+"n": "kat/marka/tahta_1200x192p5_n.webp",
+"w": 2.4,
+"h": 2.31,
+"c": "#e4caa6",
+"ns": 0.7,
+"r": 0.38
+},
+{
+"id": "pa_camsan_5002",
+"ad": "Sakarya Meşe",
+"grup": "Çamsan laminat parke",
+"sinif": [
+"zemin"
+],
+"marka": "Çamsan",
+"kod": "5002",
+"alt": "Silver Seri · 5002 · 19,25×120 cm · 8 mm · AC3/31",
+"yaklasik": true,
+"d": "kat/marka/tahta_1200x192p5_d.webp",
+"n": "kat/marka/tahta_1200x192p5_n.webp",
+"w": 2.4,
+"h": 2.31,
+"c": "#bb946a",
+"ns": 0.7,
+"r": 0.38
+},
+{
+"id": "pa_camsan_5016",
+"ad": "Kaçkar Meşe",
+"grup": "Çamsan laminat parke",
+"sinif": [
+"zemin"
+],
+"marka": "Çamsan",
+"kod": "5016",
+"alt": "Silver Seri · 5016 · 19,25×120 cm · 8 mm · AC3/31",
+"yaklasik": true,
+"d": "kat/marka/tahta_1200x192p5_d.webp",
+"n": "kat/marka/tahta_1200x192p5_n.webp",
+"w": 2.4,
+"h": 2.31,
+"c": "#ba966b",
+"ns": 0.7,
+"r": 0.38
+},
+{
+"id": "pa_camsan_5008",
+"ad": "Polar Meşe",
+"grup": "Çamsan laminat parke",
+"sinif": [
+"zemin"
+],
+"marka": "Çamsan",
+"kod": "5008",
+"alt": "Silver Seri · 5008 · 19,25×120 cm · 8 mm · AC3/31",
+"yaklasik": true,
+"d": "kat/marka/tahta_1200x192p5_d.webp",
+"n": "kat/marka/tahta_1200x192p5_n.webp",
+"w": 2.4,
+"h": 2.31,
+"c": "#c7ac8e",
+"ns": 0.7,
+"r": 0.38
+},
+{
+"id": "pa_camsan_3045",
+"ad": "Diba Ceviz",
+"grup": "Çamsan laminat parke",
+"sinif": [
+"zemin"
+],
+"marka": "Çamsan",
+"kod": "3045",
+"alt": "Klasik Seri · 3045 · 19,25×120 cm · 8 mm · AC4/32",
+"yaklasik": true,
+"d": "kat/marka/tahta_1200x192p5_d.webp",
+"n": "kat/marka/tahta_1200x192p5_n.webp",
+"w": 2.4,
+"h": 2.31,
+"c": "#78533a",
+"ns": 0.7,
+"r": 0.38
+},
+{
+"id": "pa_camsan_722",
+"ad": "Balkan Meşe",
+"grup": "Çamsan laminat parke",
+"sinif": [
+"zemin"
+],
+"marka": "Çamsan",
+"kod": "722",
+"alt": "Diamond Seri · 722 · 13,25×79,5 cm · 10 mm · AC4/32 · balıksırtı, doku ölçüsü yaklaşık",
+"yaklasik": true,
+"d": "kat/marka/balik_d.webp",
+"n": "kat/marka/balik_n.webp",
+"w": 1.6,
+"h": 1.6,
+"c": "#b8946e",
+"ns": 0.4,
+"r": 0.38
+},
+{
+"id": "pa_camsan_8004",
+"ad": "Lindos",
+"grup": "Çamsan laminat parke",
+"sinif": [
+"zemin"
+],
+"marka": "Çamsan",
+"kod": "8004",
+"alt": "Diamond Seri · 8004 · 13,25×79,5 cm · 10 mm · AC4/32",
+"yaklasik": true,
+"d": "kat/marka/tahta_795x132p5_d.webp",
+"n": "kat/marka/tahta_795x132p5_n.webp",
+"w": 1.59,
+"h": 2.385,
+"c": "#e8d4b6",
+"ns": 0.7,
+"r": 0.38
+},
+{
+"id": "pa_camsan_4541",
+"ad": "Filibe Meşe",
+"grup": "Çamsan laminat parke",
+"sinif": [
+"zemin"
+],
+"marka": "Çamsan",
+"kod": "4541",
+"alt": "Modern Long Seri · 4541 · 19,25×138 cm · 8 mm · AC4/32",
+"yaklasik": true,
+"d": "kat/marka/tahta_1380x192p5_d.webp",
+"n": "kat/marka/tahta_1380x192p5_n.webp",
+"w": 2.76,
+"h": 2.31,
+"c": "#b8926b",
+"ns": 0.7,
+"r": 0.38
+},
+{
+"id": "pa_camsan_735",
+"ad": "Vardar Meşe",
+"grup": "Çamsan laminat parke",
+"sinif": [
+"zemin"
+],
+"marka": "Çamsan",
+"kod": "735",
+"alt": "Modern Long Seri · 735 · 19,25×138 cm · 8 mm · AC4/32",
+"yaklasik": true,
+"d": "kat/marka/tahta_1380x192p5_d.webp",
+"n": "kat/marka/tahta_1380x192p5_n.webp",
+"w": 2.76,
+"h": 2.31,
+"c": "#b28359",
+"ns": 0.7,
+"r": 0.38
+},
+{
+"id": "pa_camsan_2104",
+"ad": "Amerikan Ceviz",
+"grup": "Çamsan laminat parke",
+"sinif": [
+"zemin"
+],
+"marka": "Çamsan",
+"kod": "2104",
+"alt": "Platinum Seri · 2104 · 19×138 cm · 10 mm · AC4/32",
+"yaklasik": true,
+"d": "kat/marka/tahta_1380x190_d.webp",
+"n": "kat/marka/tahta_1380x190_n.webp",
+"w": 2.76,
+"h": 2.47,
+"c": "#694837",
+"ns": 0.7,
+"r": 0.38
+},
+{
+"id": "pa_camsan_2106",
+"ad": "Sedef Meşe",
+"grup": "Çamsan laminat parke",
+"sinif": [
+"zemin"
+],
+"marka": "Çamsan",
+"kod": "2106",
+"alt": "Platinum Seri · 2106 · 19×138 cm · 10 mm · AC4/32",
+"yaklasik": true,
+"d": "kat/marka/tahta_1380x190_d.webp",
+"n": "kat/marka/tahta_1380x190_n.webp",
+"w": 2.76,
+"h": 2.47,
+"c": "#eedfca",
+"ns": 0.7,
+"r": 0.38
+},
+{
+"id": "pa_camsan_615",
+"ad": "Rustik Meşe",
+"grup": "Çamsan laminat parke",
+"sinif": [
+"zemin"
+],
+"marka": "Çamsan",
+"kod": "615",
+"alt": "Platinum Seri · 615 · 19×138 cm · 10 mm · AC4/32",
+"yaklasik": true,
+"d": "kat/marka/tahta_1380x190_d.webp",
+"n": "kat/marka/tahta_1380x190_n.webp",
+"w": 2.76,
+"h": 2.47,
+"c": "#dabd93",
+"ns": 0.7,
+"r": 0.38
+},
+{
+"id": "pa_camsan_4500",
+"ad": "İtalyan Ceviz",
+"grup": "Çamsan laminat parke",
+"sinif": [
+"zemin"
+],
+"marka": "Çamsan",
+"kod": "4500",
+"alt": "Avangard Seri · 4500 · 14,25×138 cm · 10 mm · AC4/32",
+"yaklasik": true,
+"d": "kat/marka/tahta_1380x142p5_d.webp",
+"n": "kat/marka/tahta_1380x142p5_n.webp",
+"w": 2.76,
+"h": 2.4225,
+"c": "#714d39",
+"ns": 0.7,
+"r": 0.38
+},
+{
+"id": "pa_camsan_4510",
+"ad": "Alaska Meşe",
+"grup": "Çamsan laminat parke",
+"sinif": [
+"zemin"
+],
+"marka": "Çamsan",
+"kod": "4510",
+"alt": "Avangard Seri · 4510 · 14,25×138 cm · 10 mm · AC4/32",
+"yaklasik": true,
+"d": "kat/marka/tahta_1380x142p5_d.webp",
+"n": "kat/marka/tahta_1380x142p5_n.webp",
+"w": 2.76,
+"h": 2.4225,
+"c": "#d7bb96",
+"ns": 0.7,
+"r": 0.38
+},
+{
+"id": "fa_vitra_k947023flpr1vtsp",
+"ad": "Marmori Beyaz",
+"grup": "VitrA seramik",
+"sinif": [
+"zemin",
+"duvar"
+],
+"marka": "VitrA",
+"kod": "K947023FLPR1VTSP",
+"alt": "60×120 cm · K947023FLPR1VTSP",
+"yaklasik": true,
+"d": "kat/marka/karo_mermer_60x120_d.webp",
+"n": "kat/marka/karo_mermer_60x120_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#f8f7f3",
+"ns": 0.7,
+"r": 0.3
+},
+{
+"id": "fa_vitra_k947005flpr1vtsp",
+"ad": "Marmori Krem",
+"grup": "VitrA seramik",
+"sinif": [
+"zemin",
+"duvar"
+],
+"marka": "VitrA",
+"kod": "K947005FLPR1VTSP",
+"alt": "60×120 cm · K947005FLPR1VTSP",
+"yaklasik": true,
+"d": "kat/marka/karo_mermer_60x120_d.webp",
+"n": "kat/marka/karo_mermer_60x120_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#f2e8d6",
+"ns": 0.7,
+"r": 0.3
+},
+{
+"id": "fa_vitra_k947011flpr1vtsp",
+"ad": "Marmori Siyah",
+"grup": "VitrA seramik",
+"sinif": [
+"zemin",
+"duvar"
+],
+"marka": "VitrA",
+"kod": "K947011FLPR1VTSP",
+"alt": "60×120 cm · K947011FLPR1VTSP",
+"yaklasik": true,
+"d": "kat/marka/karo_mermer_60x120_d.webp",
+"n": "kat/marka/karo_mermer_60x120_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#2d2d2f",
+"ns": 0.7,
+"r": 0.3
+},
+{
+"id": "fa_vitra_k94858200001vtet",
+"ad": "Marmori Siyah",
+"grup": "VitrA seramik",
+"sinif": [
+"duvar"
+],
+"marka": "VitrA",
+"kod": "K94858200001VTET",
+"alt": "30×60 cm · K94858200001VTET",
+"yaklasik": true,
+"d": "kat/marka/karo_mermer_30x60_d.webp",
+"n": "kat/marka/karo_mermer_30x60_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#2e2e30",
+"ns": 0.7,
+"r": 0.3
+},
+{
+"id": "fa_vitra_k945775lpr01vtsp",
+"ad": "Newcon Krem",
+"grup": "VitrA seramik",
+"sinif": [
+"zemin",
+"duvar"
+],
+"marka": "VitrA",
+"kod": "K945775LPR01VTSP",
+"alt": "60×120 cm · K945775LPR01VTSP",
+"yaklasik": true,
+"d": "kat/marka/karo_beton_60x120_d.webp",
+"n": "kat/marka/karo_beton_60x120_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#ebe3d5",
+"ns": 0.7,
+"r": 0.3
+},
+{
+"id": "fa_vitra_k945776lpr01vtsp",
+"ad": "Newcon Antrasit",
+"grup": "VitrA seramik",
+"sinif": [
+"zemin",
+"duvar"
+],
+"marka": "VitrA",
+"kod": "K945776LPR01VTSP",
+"alt": "60×120 cm · K945776LPR01VTSP",
+"yaklasik": true,
+"d": "kat/marka/karo_beton_60x120_d.webp",
+"n": "kat/marka/karo_beton_60x120_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#525253",
+"ns": 0.7,
+"r": 0.3
+},
+{
+"id": "fa_vitra_k95297400001vtet",
+"ad": "Newcon Antrasit",
+"grup": "VitrA seramik",
+"sinif": [
+"duvar"
+],
+"marka": "VitrA",
+"kod": "K95297400001VTET",
+"alt": "30×60 cm · K95297400001VTET",
+"yaklasik": true,
+"d": "kat/marka/karo_beton_30x60_d.webp",
+"n": "kat/marka/karo_beton_30x60_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#535354",
+"ns": 0.7,
+"r": 0.3
+},
+{
+"id": "fa_vitra_k947087lpr01vte0",
+"ad": "Urbancrete Antrasit",
+"grup": "VitrA seramik",
+"sinif": [
+"zemin",
+"duvar"
+],
+"marka": "VitrA",
+"kod": "K947087LPR01VTE0",
+"alt": "60×60 cm · K947087LPR01VTE0",
+"yaklasik": true,
+"d": "kat/marka/karo_beton_60x60_d.webp",
+"n": "kat/marka/karo_beton_60x60_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#505052",
+"ns": 0.7,
+"r": 0.3
+},
+{
+"id": "fa_vitra_k953299r0001vts0",
+"ad": "Urbancrete Beyaz",
+"grup": "VitrA seramik",
+"sinif": [
+"zemin",
+"duvar"
+],
+"marka": "VitrA",
+"kod": "K953299R0001VTS0",
+"alt": "120×120 cm · K953299R0001VTS0",
+"yaklasik": true,
+"d": "kat/marka/karo_beton_120x120_d.webp",
+"n": "kat/marka/karo_beton_120x120_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#f9f6f1",
+"ns": 0.7,
+"r": 0.3
+},
+{
+"id": "fa_vitra_k947094r0001vte0",
+"ad": "Cardostone Beyaz",
+"grup": "VitrA seramik",
+"sinif": [
+"zemin",
+"duvar"
+],
+"marka": "VitrA",
+"kod": "K947094R0001VTE0",
+"alt": "60×60 cm · mat · K947094R0001VTE0",
+"yaklasik": true,
+"d": "kat/marka/karo_tas_60x60_d.webp",
+"n": "kat/marka/karo_tas_60x60_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#fefcf6",
+"ns": 0.7,
+"r": 0.45
+},
+{
+"id": "fa_vitra_k947412r0001vtsp",
+"ad": "Cardostone Beyaz",
+"grup": "VitrA seramik",
+"sinif": [
+"zemin",
+"duvar"
+],
+"marka": "VitrA",
+"kod": "K947412R0001VTSP",
+"alt": "60×120 cm · mat · K947412R0001VTSP",
+"yaklasik": true,
+"d": "kat/marka/karo_tas_60x120_d.webp",
+"n": "kat/marka/karo_tas_60x120_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#fffcf7",
+"ns": 0.7,
+"r": 0.45
+},
+{
+"id": "fa_vitra_k949102r0001vte0",
+"ad": "Cardostone Gri",
+"grup": "VitrA seramik",
+"sinif": [
+"zemin",
+"duvar"
+],
+"marka": "VitrA",
+"kod": "K949102R0001VTE0",
+"alt": "30×60 cm · mat · K949102R0001VTE0",
+"yaklasik": true,
+"d": "kat/marka/karo_tas_30x60_d.webp",
+"n": "kat/marka/karo_tas_30x60_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#adaba6",
+"ns": 0.7,
+"r": 0.45
+},
+{
+"id": "fa_vitra_k953500r0001vte0",
+"ad": "Woodart Ceviz",
+"grup": "VitrA seramik",
+"sinif": [
+"zemin",
+"duvar"
+],
+"marka": "VitrA",
+"kod": "K953500R0001VTE0",
+"alt": "20×120 cm · mat · K953500R0001VTE0",
+"yaklasik": true,
+"d": "kat/marka/karo_ahsap_20x120_d.webp",
+"n": "kat/marka/karo_ahsap_20x120_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#78543b",
+"ns": 0.7,
+"r": 0.45
+},
+{
+"id": "fa_vitra_k953234r0001vte0",
+"ad": "Woodart Açık Meşe",
+"grup": "VitrA seramik",
+"sinif": [
+"zemin",
+"duvar"
+],
+"marka": "VitrA",
+"kod": "K953234R0001VTE0",
+"alt": "20×120 cm · mat · K953234R0001VTE0",
+"yaklasik": true,
+"d": "kat/marka/karo_ahsap_20x120_d.webp",
+"n": "kat/marka/karo_ahsap_20x120_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#e1bc90",
+"ns": 0.7,
+"r": 0.45
+},
+{
+"id": "fa_vitra_k946243r0001vtec",
+"ad": "Aspenwood Kızıl",
+"grup": "VitrA seramik",
+"sinif": [
+"zemin",
+"duvar"
+],
+"marka": "VitrA",
+"kod": "K946243R0001VTEC",
+"alt": "20×120 cm · K946243R0001VTEC",
+"yaklasik": true,
+"d": "kat/marka/karo_ahsap_20x120_d.webp",
+"n": "kat/marka/karo_ahsap_20x120_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#9b6645",
+"ns": 0.7,
+"r": 0.3
+},
+{
+"id": "fa_vitra_k823053b0001vtet",
+"ad": "Düz Renkler Beyaz",
+"grup": "VitrA seramik",
+"sinif": [
+"duvar"
+],
+"marka": "VitrA",
+"kod": "K823053B0001VTET",
+"alt": "30×60 cm · K823053B0001VTET",
+"yaklasik": true,
+"d": "kat/marka/karo_duz_30x60_d.webp",
+"n": "kat/marka/karo_duz_30x60_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#fffffd",
+"ns": 0.7,
+"r": 0.3
+},
+{
+"id": "fa_vitra_k816295b0001vte0",
+"ad": "Düz Renkler Beyaz",
+"grup": "VitrA seramik",
+"sinif": [
+"duvar"
+],
+"marka": "VitrA",
+"kod": "K816295B0001VTE0",
+"alt": "25×40 cm · K816295B0001VTE0",
+"yaklasik": true,
+"d": "kat/marka/karo_duz_25x40_d.webp",
+"n": "kat/marka/karo_duz_25x40_n.webp",
+"w": 2.5,
+"h": 2.4,
+"c": "#fffffd",
+"ns": 0.7,
+"r": 0.3
+},
+{
+"id": "fa_vitra_k94630500001vte1",
+"ad": "Homemade-X Beyaz",
+"grup": "VitrA seramik",
+"sinif": [
+"duvar"
+],
+"marka": "VitrA",
+"kod": "K94630500001VTE1",
+"alt": "10×30 cm · parlak · K94630500001VTE1",
+"yaklasik": true,
+"d": "kat/marka/karo_metro_10x30_d.webp",
+"n": "kat/marka/karo_metro_10x30_n.webp",
+"w": 1.8,
+"h": 1.2,
+"c": "#fcfcf9",
+"ns": 0.7,
+"r": 0.08
+},
+{
+"id": "fa_vitra_k94630400001vte1",
+"ad": "Homemade-X Zümrüt Yeşil",
+"grup": "VitrA seramik",
+"sinif": [
+"duvar"
+],
+"marka": "VitrA",
+"kod": "K94630400001VTE1",
+"alt": "10×30 cm · parlak · K94630400001VTE1",
+"yaklasik": true,
+"d": "kat/marka/karo_metro_10x30_d.webp",
+"n": "kat/marka/karo_metro_10x30_n.webp",
+"w": 1.8,
+"h": 1.2,
+"c": "#216f52",
+"ns": 0.7,
+"r": 0.08
+},
+{
+"id": "fa_kalebodur_310100800571",
+"ad": "Fiori Di Bosco Gri Parlak",
+"grup": "Kalebodur seramik",
+"sinif": [
+"zemin",
+"duvar"
+],
+"marka": "Kalebodur",
+"kod": "310100800571",
+"alt": "60×120 cm · parlak · 310100800571",
+"yaklasik": true,
+"d": "kat/marka/karo_mermer_60x120_d.webp",
+"n": "kat/marka/karo_mermer_60x120_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#c3c2bf",
+"ns": 0.7,
+"r": 0.08
+},
+{
+"id": "fa_kalebodur_310100800855",
+"ad": "Nairobi Marble Bej Parlak",
+"grup": "Kalebodur seramik",
+"sinif": [
+"zemin",
+"duvar"
+],
+"marka": "Kalebodur",
+"kod": "310100800855",
+"alt": "60×120 cm · parlak · 310100800855",
+"yaklasik": true,
+"d": "kat/marka/karo_mermer_60x120_d.webp",
+"n": "kat/marka/karo_mermer_60x120_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#e4d6be",
+"ns": 0.7,
+"r": 0.08
+},
+{
+"id": "fa_kalebodur_310100800858",
+"ad": "White Bovary Parlak",
+"grup": "Kalebodur seramik",
+"sinif": [
+"zemin",
+"duvar"
+],
+"marka": "Kalebodur",
+"kod": "310100800858",
+"alt": "60×120 cm · parlak · 310100800858",
+"yaklasik": true,
+"d": "kat/marka/karo_mermer_60x120_d.webp",
+"n": "kat/marka/karo_mermer_60x120_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#fbfaf6",
+"ns": 0.7,
+"r": 0.08
+},
+{
+"id": "fa_kalebodur_310100800534",
+"ad": "Nivara Beyaz Parlak",
+"grup": "Kalebodur seramik",
+"sinif": [
+"zemin",
+"duvar"
+],
+"marka": "Kalebodur",
+"kod": "310100800534",
+"alt": "60×120 cm · parlak · 310100800534",
+"yaklasik": true,
+"d": "kat/marka/karo_beton_60x120_d.webp",
+"n": "kat/marka/karo_beton_60x120_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#fffffe",
+"ns": 0.7,
+"r": 0.08
+},
+{
+"id": "fa_kalebodur_310100700796",
+"ad": "Luxury Cement Kemik Mat",
+"grup": "Kalebodur seramik",
+"sinif": [
+"zemin",
+"duvar"
+],
+"marka": "Kalebodur",
+"kod": "310100700796",
+"alt": "60×120 cm · mat · 310100700796",
+"yaklasik": true,
+"d": "kat/marka/karo_beton_60x120_d.webp",
+"n": "kat/marka/karo_beton_60x120_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#ede4d5",
+"ns": 0.7,
+"r": 0.45
+},
+{
+"id": "fa_kalebodur_310100503135",
+"ad": "Luxury Cement Antrasit Mat",
+"grup": "Kalebodur seramik",
+"sinif": [
+"zemin",
+"duvar"
+],
+"marka": "Kalebodur",
+"kod": "310100503135",
+"alt": "60×120 cm · mat · 310100503135",
+"yaklasik": true,
+"d": "kat/marka/karo_beton_60x120_d.webp",
+"n": "kat/marka/karo_beton_60x120_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#5c5c5b",
+"ns": 0.7,
+"r": 0.45
+},
+{
+"id": "fa_kalebodur_310100700799",
+"ad": "Travertino Romano Bianco Mat",
+"grup": "Kalebodur seramik",
+"sinif": [
+"zemin",
+"duvar"
+],
+"marka": "Kalebodur",
+"kod": "310100700799",
+"alt": "60×120 cm · mat · 310100700799",
+"yaklasik": true,
+"d": "kat/marka/karo_tas_60x120_d.webp",
+"n": "kat/marka/karo_tas_60x120_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#fff8ea",
+"ns": 0.7,
+"r": 0.45
+},
+{
+"id": "fa_kalebodur_310100700789",
+"ad": "Aterna Smoke Mat",
+"grup": "Kalebodur seramik",
+"sinif": [
+"zemin",
+"duvar"
+],
+"marka": "Kalebodur",
+"kod": "310100700789",
+"alt": "60×120 cm · mat · 310100700789",
+"yaklasik": true,
+"d": "kat/marka/karo_tas_60x120_d.webp",
+"n": "kat/marka/karo_tas_60x120_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#9f9d98",
+"ns": 0.7,
+"r": 0.45
+},
+{
+"id": "fa_kalebodur_310100700821",
+"ad": "Elvora Wood Huş Mat",
+"grup": "Kalebodur seramik",
+"sinif": [
+"zemin",
+"duvar"
+],
+"marka": "Kalebodur",
+"kod": "310100700821",
+"alt": "60×120 cm · mat · 310100700821",
+"yaklasik": true,
+"d": "kat/marka/karo_ahsap_60x120_d.webp",
+"n": "kat/marka/karo_ahsap_60x120_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#e6c9a4",
+"ns": 0.7,
+"r": 0.45
+},
+{
+"id": "fa_kalebodur_310100700823",
+"ad": "Elvora Wood Ceviz Mat",
+"grup": "Kalebodur seramik",
+"sinif": [
+"zemin",
+"duvar"
+],
+"marka": "Kalebodur",
+"kod": "310100700823",
+"alt": "60×120 cm · mat · 310100700823",
+"yaklasik": true,
+"d": "kat/marka/karo_ahsap_60x120_d.webp",
+"n": "kat/marka/karo_ahsap_60x120_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#7c563d",
+"ns": 0.7,
+"r": 0.45
+},
+{
+"id": "fa_kalebodur_310100907082",
+"ad": "Atlanta Wood Gri Mat",
+"grup": "Kalebodur seramik",
+"sinif": [
+"zemin"
+],
+"marka": "Kalebodur",
+"kod": "310100907082",
+"alt": "20×120 cm · mat · 310100907082",
+"yaklasik": true,
+"d": "kat/marka/karo_ahsap_20x120_d.webp",
+"n": "kat/marka/karo_ahsap_20x120_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#aea79f",
+"ns": 0.7,
+"r": 0.45
+},
+{
+"id": "fa_kalebodur_310100905216",
+"ad": "Aqua Stone Gri Mat",
+"grup": "Kalebodur seramik",
+"sinif": [
+"duvar"
+],
+"marka": "Kalebodur",
+"kod": "310100905216",
+"alt": "Waterfall · 30×60 cm · mat · 310100905216",
+"yaklasik": true,
+"d": "kat/marka/karo_tas_30x60_d.webp",
+"n": "kat/marka/karo_tas_30x60_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#a1a3a1",
+"ns": 0.7,
+"r": 0.45
+},
+{
+"id": "fa_kalebodur_310100905214",
+"ad": "Sea Nature Kristal",
+"grup": "Kalebodur seramik",
+"sinif": [
+"duvar"
+],
+"marka": "Kalebodur",
+"kod": "310100905214",
+"alt": "Waterfall · 30×60 cm · kristal · 310100905214",
+"yaklasik": true,
+"d": "kat/marka/karo_mermer_30x60_d.webp",
+"n": "kat/marka/karo_mermer_30x60_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#659785",
+"ns": 0.7,
+"r": 0.1
+},
+{
+"id": "fa_canakkale_seramik_310100204843",
+"ad": "Verdiano Beyaz Mat",
+"grup": "Çanakkale Seramik",
+"sinif": [
+"duvar"
+],
+"marka": "Çanakkale Seramik",
+"kod": "310100204843",
+"alt": "40×120 cm · mat · 310100204843",
+"yaklasik": true,
+"d": "kat/marka/karo_beton_40x120_d.webp",
+"n": "kat/marka/karo_beton_40x120_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#fcf9f1",
+"ns": 0.7,
+"r": 0.45
+},
+{
+"id": "fa_canakkale_seramik_310100204847",
+"ad": "Verdiano Gri Mat",
+"grup": "Çanakkale Seramik",
+"sinif": [
+"duvar"
+],
+"marka": "Çanakkale Seramik",
+"kod": "310100204847",
+"alt": "40×120 cm · mat · 310100204847",
+"yaklasik": true,
+"d": "kat/marka/karo_beton_40x120_d.webp",
+"n": "kat/marka/karo_beton_40x120_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#b3b1ab",
+"ns": 0.7,
+"r": 0.45
+},
+{
+"id": "fa_canakkale_seramik_310100204654",
+"ad": "Düz Beyaz Mat",
+"grup": "Çanakkale Seramik",
+"sinif": [
+"duvar"
+],
+"marka": "Çanakkale Seramik",
+"kod": "310100204654",
+"alt": "Shiro Bloom · 40×120 cm · mat · 310100204654",
+"yaklasik": true,
+"d": "kat/marka/karo_duz_40x120_d.webp",
+"n": "kat/marka/karo_duz_40x120_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#fbfaf6",
+"ns": 0.7,
+"r": 0.45
+},
+{
+"id": "fa_canakkale_seramik_310100203217",
+"ad": "Windsor Beyaz Parlak",
+"grup": "Çanakkale Seramik",
+"sinif": [
+"duvar"
+],
+"marka": "Çanakkale Seramik",
+"kod": "310100203217",
+"alt": "10×30 cm · parlak · 310100203217",
+"yaklasik": true,
+"d": "kat/marka/karo_metro_10x30_d.webp",
+"n": "kat/marka/karo_metro_10x30_n.webp",
+"w": 1.8,
+"h": 1.2,
+"c": "#fefffb",
+"ns": 0.7,
+"r": 0.08
+},
+{
+"id": "fa_canakkale_seramik_310100203222",
+"ad": "Windsor Siyah Parlak",
+"grup": "Çanakkale Seramik",
+"sinif": [
+"duvar"
+],
+"marka": "Çanakkale Seramik",
+"kod": "310100203222",
+"alt": "10×30 cm · parlak · 310100203222",
+"yaklasik": true,
+"d": "kat/marka/karo_metro_10x30_d.webp",
+"n": "kat/marka/karo_metro_10x30_n.webp",
+"w": 1.8,
+"h": 1.2,
+"c": "#202022",
+"ns": 0.7,
+"r": 0.08
+},
+{
+"id": "fa_canakkale_seramik_310100203219",
+"ad": "Windsor Sage Parlak",
+"grup": "Çanakkale Seramik",
+"sinif": [
+"duvar"
+],
+"marka": "Çanakkale Seramik",
+"kod": "310100203219",
+"alt": "10×30 cm · parlak · 310100203219",
+"yaklasik": true,
+"d": "kat/marka/karo_metro_10x30_d.webp",
+"n": "kat/marka/karo_metro_10x30_n.webp",
+"w": 1.8,
+"h": 1.2,
+"c": "#a5b59b",
+"ns": 0.7,
+"r": 0.08
+},
+{
+"id": "fa_canakkale_seramik_310100204771",
+"ad": "Intonaco Beyaz Mat",
+"grup": "Çanakkale Seramik",
+"sinif": [
+"duvar"
+],
+"marka": "Çanakkale Seramik",
+"kod": "310100204771",
+"alt": "10×30 cm · mat · 310100204771",
+"yaklasik": true,
+"d": "kat/marka/karo_beton_10x30_d.webp",
+"n": "kat/marka/karo_beton_10x30_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#fffff7",
+"ns": 0.7,
+"r": 0.45
+},
+{
+"id": "fa_canakkale_seramik_310100204665",
+"ad": "Lenda Bej Mat",
+"grup": "Çanakkale Seramik",
+"sinif": [
+"duvar"
+],
+"marka": "Çanakkale Seramik",
+"kod": "310100204665",
+"alt": "40×120 cm · mat · 310100204665",
+"yaklasik": true,
+"d": "kat/marka/karo_ahsap_40x120_d.webp",
+"n": "kat/marka/karo_ahsap_40x120_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#e1c39f",
+"ns": 0.7,
+"r": 0.45
+},
+{
+"id": "fa_canakkale_seramik_310100907148",
+"ad": "Calacatta Beyaz Saten Parlak",
+"grup": "Çanakkale Seramik",
+"sinif": [
+"zemin"
+],
+"marka": "Çanakkale Seramik",
+"kod": "310100907148",
+"alt": "60×60 cm · parlak · 310100907148",
+"yaklasik": true,
+"d": "kat/marka/karo_mermer_60x60_d.webp",
+"n": "kat/marka/karo_mermer_60x60_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#f7f3eb",
+"ns": 0.7,
+"r": 0.08
+},
+{
+"id": "fa_canakkale_seramik_310100907143",
+"ad": "Pulpis M. Gri Mat",
+"grup": "Çanakkale Seramik",
+"sinif": [
+"zemin"
+],
+"marka": "Çanakkale Seramik",
+"kod": "310100907143",
+"alt": "Pulpis Majestic · 59×59 cm · mat · 310100907143",
+"yaklasik": true,
+"d": "kat/marka/karo_mermer_59x59_d.webp",
+"n": "kat/marka/karo_mermer_59x59_n.webp",
+"w": 2.36,
+"h": 2.36,
+"c": "#b4b2ad",
+"ns": 0.7,
+"r": 0.45
+},
+{
+"id": "fa_canakkale_seramik_310100906770",
+"ad": "Adore Antrasit Mat",
+"grup": "Çanakkale Seramik",
+"sinif": [
+"zemin"
+],
+"marka": "Çanakkale Seramik",
+"kod": "310100906770",
+"alt": "59×59 cm · mat · 310100906770",
+"yaklasik": true,
+"d": "kat/marka/karo_mermer_59x59_d.webp",
+"n": "kat/marka/karo_mermer_59x59_n.webp",
+"w": 2.36,
+"h": 2.36,
+"c": "#414144",
+"ns": 0.7,
+"r": 0.45
+},
+{
+"id": "fa_canakkale_seramik_310100907175",
+"ad": "Wood Kahve Mat",
+"grup": "Çanakkale Seramik",
+"sinif": [
+"zemin"
+],
+"marka": "Çanakkale Seramik",
+"kod": "310100907175",
+"alt": "60×60 cm · mat · 310100907175",
+"yaklasik": true,
+"d": "kat/marka/karo_ahsap_60x60_d.webp",
+"n": "kat/marka/karo_ahsap_60x60_n.webp",
+"w": 2.4,
+"h": 2.4,
+"c": "#8a664a",
+"ns": 0.7,
+"r": 0.45
+},
+{
+"id": "bo_filli_boya_kirik_beyaz",
+"ad": "Kırık Beyaz",
+"grup": "Filli Boya",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Filli Boya",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": false,
+"c": "#fbfaf5",
+"r": 0.6
+},
+{
+"id": "bo_filli_boya_aydan",
+"ad": "Aydan",
+"grup": "Filli Boya",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Filli Boya",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": false,
+"c": "#f8f7f6",
+"r": 0.6
+},
+{
+"id": "bo_filli_boya_karbeyaz",
+"ad": "Karbeyaz",
+"grup": "Filli Boya",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Filli Boya",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": false,
+"c": "#ebeae5",
+"r": 0.6
+},
+{
+"id": "bo_filli_boya_luletasi",
+"ad": "Lületaşı",
+"grup": "Filli Boya",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Filli Boya",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": false,
+"c": "#f0ece7",
+"r": 0.6
+},
+{
+"id": "bo_filli_boya_kum_beyazi",
+"ad": "Kum Beyazı",
+"grup": "Filli Boya",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Filli Boya",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": false,
+"c": "#eeedeb",
+"r": 0.6
+},
+{
+"id": "bo_filli_boya_bej_15",
+"ad": "Bej 15",
+"grup": "Filli Boya",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Filli Boya",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": false,
+"c": "#f8f5ef",
+"r": 0.6
+},
+{
+"id": "bo_filli_boya_fildisi",
+"ad": "Fildişi",
+"grup": "Filli Boya",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Filli Boya",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": false,
+"c": "#f8eacd",
+"r": 0.6
+},
+{
+"id": "bo_filli_boya_sampanya",
+"ad": "Şampanya",
+"grup": "Filli Boya",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Filli Boya",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": false,
+"c": "#ffe9cb",
+"r": 0.6
+},
+{
+"id": "bo_filli_boya_sis_bulutu",
+"ad": "Sis Bulutu",
+"grup": "Filli Boya",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Filli Boya",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": false,
+"c": "#ece6db",
+"r": 0.6
+},
+{
+"id": "bo_filli_boya_cakilli_kum",
+"ad": "Çakıllı Kum",
+"grup": "Filli Boya",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Filli Boya",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": false,
+"c": "#dddbd2",
+"r": 0.6
+},
+{
+"id": "bo_filli_boya_andezit_10",
+"ad": "Andezit 10",
+"grup": "Filli Boya",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Filli Boya",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": false,
+"c": "#eef2f3",
+"r": 0.6
+},
+{
+"id": "bo_filli_boya_andezit_40",
+"ad": "Andezit 40",
+"grup": "Filli Boya",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Filli Boya",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": false,
+"c": "#dde0df",
+"r": 0.6
+},
+{
+"id": "bo_filli_boya_haki",
+"ad": "Haki",
+"grup": "Filli Boya",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Filli Boya",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": false,
+"c": "#d2ceb7",
+"r": 0.6
+},
+{
+"id": "bo_filli_boya_kiltasi",
+"ad": "Kiltaşı",
+"grup": "Filli Boya",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Filli Boya",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": false,
+"c": "#d3c6b9",
+"r": 0.6
+},
+{
+"id": "bo_filli_boya_yag_yesili",
+"ad": "Yağ Yeşili",
+"grup": "Filli Boya",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Filli Boya",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": false,
+"c": "#daddd1",
+"r": 0.6
+},
+{
+"id": "bo_filli_boya_kaktus_55",
+"ad": "Kaktüs 55",
+"grup": "Filli Boya",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Filli Boya",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": false,
+"c": "#9bbca1",
+"r": 0.6
+},
+{
+"id": "bo_filli_boya_kozmik_90",
+"ad": "Kozmik 90",
+"grup": "Filli Boya",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Filli Boya",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": false,
+"c": "#527f9c",
+"r": 0.6
+},
+{
+"id": "bo_filli_boya_ruzgar_85",
+"ad": "Rüzgar 85",
+"grup": "Filli Boya",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Filli Boya",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": false,
+"c": "#7e94b3",
+"r": 0.6
+},
+{
+"id": "bo_filli_boya_koral_120",
+"ad": "Koral 120",
+"grup": "Filli Boya",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Filli Boya",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": false,
+"c": "#b56966",
+"r": 0.6
+},
+{
+"id": "bo_filli_boya_tan_270",
+"ad": "Tan 270",
+"grup": "Filli Boya",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Filli Boya",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": false,
+"c": "#9f8a7d",
+"r": 0.6
+},
+{
+"id": "bo_marshall_inci_tanesi",
+"ad": "İnci Tanesi",
+"grup": "Marshall",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Marshall",
+"kod": null,
+"alt": "Marshall Iç Cephe Koleksiyonu · kod belirtilmemiş",
+"yaklasik": false,
+"c": "#f0e7e1",
+"r": 0.6
+},
+{
+"id": "bo_marshall_muge",
+"ad": "Müge",
+"grup": "Marshall",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Marshall",
+"kod": null,
+"alt": "Marshall Iç Cephe Koleksiyonu · kod belirtilmemiş",
+"yaklasik": false,
+"c": "#efe6e5",
+"r": 0.6
+},
+{
+"id": "bo_marshall_deniz_kabugu",
+"ad": "Deniz Kabuğu",
+"grup": "Marshall",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Marshall",
+"kod": null,
+"alt": "Marshall Iç Cephe Koleksiyonu · kod belirtilmemiş",
+"yaklasik": false,
+"c": "#ede6db",
+"r": 0.6
+},
+{
+"id": "bo_marshall_vanilya_cicegi",
+"ad": "Vanilya Çiçeği",
+"grup": "Marshall",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Marshall",
+"kod": null,
+"alt": "Marshall Iç Cephe Koleksiyonu · kod belirtilmemiş",
+"yaklasik": false,
+"c": "#f0e1d3",
+"r": 0.6
+},
+{
+"id": "bo_marshall_mum_isigi",
+"ad": "Mum Işığı",
+"grup": "Marshall",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Marshall",
+"kod": null,
+"alt": "Marshall Iç Cephe Koleksiyonu · kod belirtilmemiş",
+"yaklasik": false,
+"c": "#f3e7d1",
+"r": 0.6
+},
+{
+"id": "bo_marshall_pamuk_tarlasi",
+"ad": "Pamuk Tarlası",
+"grup": "Marshall",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Marshall",
+"kod": null,
+"alt": "Marshall Iç Cephe Koleksiyonu · kod belirtilmemiş",
+"yaklasik": false,
+"c": "#e8e0d8",
+"r": 0.6
+},
+{
+"id": "bo_marshall_islak_kum",
+"ad": "Islak Kum",
+"grup": "Marshall",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Marshall",
+"kod": null,
+"alt": "Marshall Iç Cephe Koleksiyonu · kod belirtilmemiş",
+"yaklasik": false,
+"c": "#e0d7cb",
+"r": 0.6
+},
+{
+"id": "bo_marshall_kum_beji",
+"ad": "Kum Beji",
+"grup": "Marshall",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Marshall",
+"kod": null,
+"alt": "Marshall Iç Cephe Koleksiyonu · kod belirtilmemiş",
+"yaklasik": false,
+"c": "#e3d5c3",
+"r": 0.6
+},
+{
+"id": "bo_marshall_mahlep",
+"ad": "Mahlep",
+"grup": "Marshall",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Marshall",
+"kod": null,
+"alt": "Marshall Iç Cephe Koleksiyonu · kod belirtilmemiş",
+"yaklasik": false,
+"c": "#cac0b8",
+"r": 0.6
+},
+{
+"id": "bo_marshall_sofistike_gri",
+"ad": "Sofistike Gri",
+"grup": "Marshall",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Marshall",
+"kod": null,
+"alt": "Marshall Iç Cephe Koleksiyonu · kod belirtilmemiş",
+"yaklasik": false,
+"c": "#9d948b",
+"r": 0.6
+},
+{
+"id": "bo_marshall_tutsu",
+"ad": "Tütsü",
+"grup": "Marshall",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Marshall",
+"kod": null,
+"alt": "Marshall Iç Cephe Koleksiyonu · kod belirtilmemiş",
+"yaklasik": false,
+"c": "#d9dad8",
+"r": 0.6
+},
+{
+"id": "bo_marshall_mermer_tozu",
+"ad": "Mermer Tozu",
+"grup": "Marshall",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Marshall",
+"kod": null,
+"alt": "Marshall Iç Cephe Koleksiyonu · kod belirtilmemiş",
+"yaklasik": false,
+"c": "#d9dedf",
+"r": 0.6
+},
+{
+"id": "bo_marshall_gelin_teli",
+"ad": "Gelin Teli",
+"grup": "Marshall",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Marshall",
+"kod": null,
+"alt": "Marshall Iç Cephe Koleksiyonu · kod belirtilmemiş",
+"yaklasik": false,
+"c": "#cccccb",
+"r": 0.6
+},
+{
+"id": "bo_marshall_adacayi",
+"ad": "Adaçayı",
+"grup": "Marshall",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Marshall",
+"kod": null,
+"alt": "Marshall Iç Cephe Koleksiyonu · kod belirtilmemiş",
+"yaklasik": false,
+"c": "#c5c7c3",
+"r": 0.6
+},
+{
+"id": "bo_marshall_botanik_bahcesi",
+"ad": "Botanik Bahçesi",
+"grup": "Marshall",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Marshall",
+"kod": null,
+"alt": "Marshall Iç Cephe Koleksiyonu · kod belirtilmemiş",
+"yaklasik": false,
+"c": "#98a9a4",
+"r": 0.6
+},
+{
+"id": "bo_marshall_vapur_dumani",
+"ad": "Vapur Dumanı",
+"grup": "Marshall",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Marshall",
+"kod": null,
+"alt": "Marshall Iç Cephe Koleksiyonu · kod belirtilmemiş",
+"yaklasik": false,
+"c": "#98b6cb",
+"r": 0.6
+},
+{
+"id": "bo_marshall_yanik_portakal",
+"ad": "Yanık Portakal",
+"grup": "Marshall",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Marshall",
+"kod": null,
+"alt": "Marshall Iç Cephe Koleksiyonu · kod belirtilmemiş",
+"yaklasik": false,
+"c": "#d08e61",
+"r": 0.6
+},
+{
+"id": "bo_marshall_sepya",
+"ad": "Sepya",
+"grup": "Marshall",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Marshall",
+"kod": null,
+"alt": "Marshall Iç Cephe Koleksiyonu · kod belirtilmemiş",
+"yaklasik": false,
+"c": "#af7f6b",
+"r": 0.6
+},
+{
+"id": "bo_marshall_yalin_denge",
+"ad": "Yalın Denge",
+"grup": "Marshall",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Marshall",
+"kod": null,
+"alt": "Marshall Boya 2027 Yılın Rengi – Yalın Denge · kod belirtilmemiş",
+"yaklasik": false,
+"c": "#a3a793",
+"r": 0.6
+},
+{
+"id": "bo_marshall_ege_melodisi",
+"ad": "Ege Melodisi",
+"grup": "Marshall",
+"sinif": [
+"duvar",
+"boya"
+],
+"marka": "Marshall",
+"kod": null,
+"alt": "Marshall 2026 Yılının Renkleri – Mavinin Ritmi · kod belirtilmemiş",
+"yaklasik": false,
+"c": "#95a7b4",
+"r": 0.6
+},
+{
+"id": "ka_ral_ral_9016",
+"ad": "Traffic white",
+"grup": "RAL renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "RAL",
+"kod": "RAL 9016",
+"alt": "RAL 9016",
+"yaklasik": true,
+"c": "#f7fbf5",
+"r": 0.42
+},
+{
+"id": "ka_ral_ral_9010",
+"ad": "Pure white",
+"grup": "RAL renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "RAL",
+"kod": "RAL 9010",
+"alt": "RAL 9010",
+"yaklasik": true,
+"c": "#f7f9ef",
+"r": 0.42
+},
+{
+"id": "ka_ral_ral_9003",
+"ad": "Signal white",
+"grup": "RAL renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "RAL",
+"kod": "RAL 9003",
+"alt": "RAL 9003",
+"yaklasik": true,
+"c": "#f4f8f4",
+"r": 0.42
+},
+{
+"id": "ka_ral_ral_9001",
+"ad": "Cream",
+"grup": "RAL renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "RAL",
+"kod": "RAL 9001",
+"alt": "RAL 9001",
+"yaklasik": true,
+"c": "#efebdc",
+"r": 0.42
+},
+{
+"id": "ka_ral_ral_1013",
+"ad": "Oyster white",
+"grup": "RAL renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "RAL",
+"kod": "RAL 1013",
+"alt": "RAL 1013",
+"yaklasik": true,
+"c": "#e3d9c6",
+"r": 0.42
+},
+{
+"id": "ka_ral_ral_1015",
+"ad": "Light ivory",
+"grup": "RAL renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "RAL",
+"kod": "RAL 1015",
+"alt": "RAL 1015",
+"yaklasik": true,
+"c": "#e6d2b5",
+"r": 0.42
+},
+{
+"id": "ka_ral_ral_7035",
+"ad": "Light grey",
+"grup": "RAL renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "RAL",
+"kod": "RAL 7035",
+"alt": "RAL 7035",
+"yaklasik": true,
+"c": "#cbd0cc",
+"r": 0.42
+},
+{
+"id": "ka_ral_ral_7044",
+"ad": "Silk grey",
+"grup": "RAL renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "RAL",
+"kod": "RAL 7044",
+"alt": "RAL 7044",
+"yaklasik": true,
+"c": "#bdbdb2",
+"r": 0.42
+},
+{
+"id": "ka_ral_ral_7039",
+"ad": "Quartz grey",
+"grup": "RAL renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "RAL",
+"kod": "RAL 7039",
+"alt": "RAL 7039",
+"yaklasik": true,
+"c": "#6b695f",
+"r": 0.42
+},
+{
+"id": "ka_ral_ral_7016",
+"ad": "Anthracite grey",
+"grup": "RAL renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "RAL",
+"kod": "RAL 7016",
+"alt": "RAL 7016",
+"yaklasik": true,
+"c": "#373f43",
+"r": 0.42
+},
+{
+"id": "ka_ral_ral_7021",
+"ad": "Black grey",
+"grup": "RAL renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "RAL",
+"kod": "RAL 7021",
+"alt": "RAL 7021",
+"yaklasik": true,
+"c": "#2e3234",
+"r": 0.42
+},
+{
+"id": "ka_ral_ral_9005",
+"ad": "Jet black",
+"grup": "RAL renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "RAL",
+"kod": "RAL 9005",
+"alt": "RAL 9005",
+"yaklasik": true,
+"c": "#0a0a0d",
+"r": 0.42
+},
+{
+"id": "ka_ral_ral_6021",
+"ad": "Pale green",
+"grup": "RAL renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "RAL",
+"kod": "RAL 6021",
+"alt": "RAL 6021",
+"yaklasik": true,
+"c": "#86a47c",
+"r": 0.42
+},
+{
+"id": "ka_ral_ral_5014",
+"ad": "Pigeon blue",
+"grup": "RAL renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "RAL",
+"kod": "RAL 5014",
+"alt": "RAL 5014",
+"yaklasik": true,
+"c": "#6c7c98",
+"r": 0.42
+},
+{
+"id": "ka_ral_ral_3012",
+"ad": "Beige red",
+"grup": "RAL renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "RAL",
+"kod": "RAL 3012",
+"alt": "RAL 3012",
+"yaklasik": true,
+"c": "#cb8d73",
+"r": 0.42
+},
+{
+"id": "ka_ral_ral_8017",
+"ad": "Chocolate brown",
+"grup": "RAL renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "RAL",
+"kod": "RAL 8017",
+"alt": "RAL 8017",
+"yaklasik": true,
+"c": "#44322d",
+"r": 0.42
+},
+{
+"id": "ka_tosya_ahsap_beyaz_patina",
+"ad": "Beyaz Patina",
+"grup": "Tosya Ahşap kapı renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "Tosya Ahşap",
+"kod": null,
+"alt": "Amerikan Kapı (Amerikan panel) · kod belirtilmemiş",
+"yaklasik": true,
+"c": "#ece6da",
+"r": 0.42
+},
+{
+"id": "ka_tosya_ahsap_beyaz",
+"ad": "Beyaz",
+"grup": "Tosya Ahşap kapı renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "Tosya Ahşap",
+"kod": null,
+"alt": "Amerikan Kapı (Amerikan panel) · kod belirtilmemiş",
+"yaklasik": true,
+"c": "#f5f5f2",
+"r": 0.42
+},
+{
+"id": "ka_tosya_ahsap_ceviz_patina",
+"ad": "Ceviz Patina",
+"grup": "Tosya Ahşap kapı renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "Tosya Ahşap",
+"kod": null,
+"alt": "Amerikan Kapı (Amerikan panel) · kod belirtilmemiş",
+"yaklasik": true,
+"d": "kat/marka/kaplama_d.webp",
+"n": "kat/marka/kaplama_n.webp",
+"w": 1.83,
+"h": 1.83,
+"c": "#79543a",
+"ns": 0.4,
+"rot": 90,
+"r": 0.42
+},
+{
+"id": "ka_tosya_ahsap_fildisi",
+"ad": "Fildişi",
+"grup": "Tosya Ahşap kapı renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "Tosya Ahşap",
+"kod": null,
+"alt": "Amerikan Kapı (Amerikan panel) · kod belirtilmemiş",
+"yaklasik": true,
+"c": "#f2ead3",
+"r": 0.42
+},
+{
+"id": "ka_tosya_ahsap_findik_patina",
+"ad": "Fındık Patina",
+"grup": "Tosya Ahşap kapı renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "Tosya Ahşap",
+"kod": null,
+"alt": "Amerikan Kapı (Amerikan panel) · kod belirtilmemiş",
+"yaklasik": true,
+"d": "kat/marka/kaplama_d.webp",
+"n": "kat/marka/kaplama_n.webp",
+"w": 1.83,
+"h": 1.83,
+"c": "#ad825c",
+"ns": 0.4,
+"rot": 90,
+"r": 0.42
+},
+{
+"id": "ka_tosya_ahsap_kirik_beyaz",
+"ad": "Kırık Beyaz",
+"grup": "Tosya Ahşap kapı renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "Tosya Ahşap",
+"kod": null,
+"alt": "Amerikan Kapı (Amerikan panel) · kod belirtilmemiş",
+"yaklasik": true,
+"c": "#efece4",
+"r": 0.42
+},
+{
+"id": "ka_tosya_ahsap_krem",
+"ad": "Krem",
+"grup": "Tosya Ahşap kapı renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "Tosya Ahşap",
+"kod": null,
+"alt": "Amerikan Kapı (Amerikan panel) · kod belirtilmemiş",
+"yaklasik": true,
+"c": "#efe3c8",
+"r": 0.42
+},
+{
+"id": "ka_tosya_ahsap_maun_patina",
+"ad": "Maun Patina",
+"grup": "Tosya Ahşap kapı renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "Tosya Ahşap",
+"kod": null,
+"alt": "Amerikan Kapı (Amerikan panel) · kod belirtilmemiş",
+"yaklasik": true,
+"d": "kat/marka/kaplama_d.webp",
+"n": "kat/marka/kaplama_n.webp",
+"w": 1.83,
+"h": 1.83,
+"c": "#7c3a2f",
+"ns": 0.4,
+"rot": 90,
+"r": 0.42
+},
+{
+"id": "ka_tosya_ahsap_mese_patina",
+"ad": "Meşe Patina",
+"grup": "Tosya Ahşap kapı renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "Tosya Ahşap",
+"kod": null,
+"alt": "Amerikan Kapı (Amerikan panel) · kod belirtilmemiş",
+"yaklasik": true,
+"d": "kat/marka/kaplama_d.webp",
+"n": "kat/marka/kaplama_n.webp",
+"w": 1.83,
+"h": 1.83,
+"c": "#c69c69",
+"ns": 0.4,
+"rot": 90,
+"r": 0.42
+},
+{
+"id": "ka_tosya_ahsap_1048",
+"ad": "Beyaz",
+"grup": "Tosya Ahşap kapı renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "Tosya Ahşap",
+"kod": "1048",
+"alt": "Laminant Kapı · 1048",
+"yaklasik": true,
+"c": "#f4f4f1",
+"r": 0.42
+},
+{
+"id": "ka_tosya_ahsap_1001",
+"ad": "Antrasit",
+"grup": "Tosya Ahşap kapı renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "Tosya Ahşap",
+"kod": "1001",
+"alt": "Laminant Kapı · 1001",
+"yaklasik": true,
+"c": "#3b3d3f",
+"r": 0.42
+},
+{
+"id": "ka_tosya_ahsap_1036",
+"ad": "Taş Gri",
+"grup": "Tosya Ahşap kapı renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "Tosya Ahşap",
+"kod": "1036",
+"alt": "Laminant Kapı · 1036",
+"yaklasik": true,
+"c": "#a7a49c",
+"r": 0.42
+},
+{
+"id": "ka_tosya_ahsap_3107",
+"ad": "Beyaz Meşe",
+"grup": "Tosya Ahşap kapı renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "Tosya Ahşap",
+"kod": "3107",
+"alt": "Laminant Kapı · 3107",
+"yaklasik": true,
+"d": "kat/marka/kaplama_d.webp",
+"n": "kat/marka/kaplama_n.webp",
+"w": 1.83,
+"h": 1.83,
+"c": "#f3e6ce",
+"ns": 0.4,
+"rot": 90,
+"r": 0.42
+},
+{
+"id": "ka_tosya_ahsap_3032",
+"ad": "İtalyan Ceviz",
+"grup": "Tosya Ahşap kapı renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "Tosya Ahşap",
+"kod": "3032",
+"alt": "Laminant Kapı · 3032",
+"yaklasik": true,
+"d": "kat/marka/kaplama_d.webp",
+"n": "kat/marka/kaplama_n.webp",
+"w": 1.83,
+"h": 1.83,
+"c": "#7d553b",
+"ns": 0.4,
+"rot": 90,
+"r": 0.42
+},
+{
+"id": "ka_tosya_ahsap_3039",
+"ad": "Mali Wenge",
+"grup": "Tosya Ahşap kapı renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "Tosya Ahşap",
+"kod": "3039",
+"alt": "Laminant Kapı · 3039",
+"yaklasik": true,
+"d": "kat/marka/kaplama_d.webp",
+"n": "kat/marka/kaplama_n.webp",
+"w": 1.83,
+"h": 1.83,
+"c": "#47342a",
+"ns": 0.4,
+"rot": 90,
+"r": 0.42
+},
+{
+"id": "ka_tosya_ahsap_3060",
+"ad": "Teak",
+"grup": "Tosya Ahşap kapı renkleri",
+"sinif": [
+"kapi"
+],
+"marka": "Tosya Ahşap",
+"kod": "3060",
+"alt": "Laminant Kapı · 3060",
+"yaklasik": true,
+"d": "kat/marka/kaplama_d.webp",
+"n": "kat/marka/kaplama_n.webp",
+"w": 1.83,
+"h": 1.83,
+"c": "#af7848",
+"ns": 0.4,
+"rot": 90,
+"r": 0.42
+},
+{
+"id": "do_firatpen_sedir",
+"ad": "Sedir",
+"grup": "Fıratpen PVC renkleri",
+"sinif": [
+"dograma"
+],
+"marka": "Fıratpen",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": true,
+"d": "kat/marka/kaplama_d.webp",
+"n": "kat/marka/kaplama_n.webp",
+"w": 1.83,
+"h": 1.83,
+"c": "#b67144",
+"ns": 0.4,
+"rot": 90,
+"r": 0.42
+},
+{
+"id": "do_firatpen_altin_mese",
+"ad": "Altın Meşe",
+"grup": "Fıratpen PVC renkleri",
+"sinif": [
+"dograma"
+],
+"marka": "Fıratpen",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": true,
+"d": "kat/marka/kaplama_d.webp",
+"n": "kat/marka/kaplama_n.webp",
+"w": 1.83,
+"h": 1.83,
+"c": "#b47135",
+"ns": 0.4,
+"rot": 90,
+"r": 0.42
+},
+{
+"id": "do_firatpen_budakli_mese",
+"ad": "Budaklı Meşe",
+"grup": "Fıratpen PVC renkleri",
+"sinif": [
+"dograma"
+],
+"marka": "Fıratpen",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": true,
+"d": "kat/marka/kaplama_d.webp",
+"n": "kat/marka/kaplama_n.webp",
+"w": 1.83,
+"h": 1.83,
+"c": "#c68a4f",
+"ns": 0.4,
+"rot": 90,
+"r": 0.42
+},
+{
+"id": "do_firatpen_budakli_maun",
+"ad": "Budaklı Maun",
+"grup": "Fıratpen PVC renkleri",
+"sinif": [
+"dograma"
+],
+"marka": "Fıratpen",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": true,
+"d": "kat/marka/kaplama_d.webp",
+"n": "kat/marka/kaplama_n.webp",
+"w": 1.83,
+"h": 1.83,
+"c": "#7c3a2a",
+"ns": 0.4,
+"rot": 90,
+"r": 0.42
+},
+{
+"id": "do_firatpen_gri",
+"ad": "Gri",
+"grup": "Fıratpen PVC renkleri",
+"sinif": [
+"dograma"
+],
+"marka": "Fıratpen",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": true,
+"c": "#8d9196",
+"r": 0.42
+},
+{
+"id": "do_firatpen_antrasit",
+"ad": "Antrasit",
+"grup": "Fıratpen PVC renkleri",
+"sinif": [
+"dograma"
+],
+"marka": "Fıratpen",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": true,
+"c": "#3b3d40",
+"r": 0.42
+},
+{
+"id": "do_firatpen_antik_ceviz",
+"ad": "Antik Ceviz",
+"grup": "Fıratpen PVC renkleri",
+"sinif": [
+"dograma"
+],
+"marka": "Fıratpen",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": true,
+"d": "kat/marka/kaplama_d.webp",
+"n": "kat/marka/kaplama_n.webp",
+"w": 1.83,
+"h": 1.83,
+"c": "#66422a",
+"ns": 0.4,
+"rot": 90,
+"r": 0.42
+},
+{
+"id": "do_firatpen_fume",
+"ad": "Füme",
+"grup": "Fıratpen PVC renkleri",
+"sinif": [
+"dograma"
+],
+"marka": "Fıratpen",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": true,
+"c": "#5b5e60",
+"r": 0.42
+},
+{
+"id": "do_firatpen_kestane",
+"ad": "Kestane",
+"grup": "Fıratpen PVC renkleri",
+"sinif": [
+"dograma"
+],
+"marka": "Fıratpen",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": true,
+"d": "kat/marka/kaplama_d.webp",
+"n": "kat/marka/kaplama_n.webp",
+"w": 1.83,
+"h": 1.83,
+"c": "#79472c",
+"ns": 0.4,
+"rot": 90,
+"r": 0.42
+},
+{
+"id": "do_firatpen_findik",
+"ad": "Fındık",
+"grup": "Fıratpen PVC renkleri",
+"sinif": [
+"dograma"
+],
+"marka": "Fıratpen",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": true,
+"d": "kat/marka/kaplama_d.webp",
+"n": "kat/marka/kaplama_n.webp",
+"w": 1.83,
+"h": 1.83,
+"c": "#9c663b",
+"ns": 0.4,
+"rot": 90,
+"r": 0.42
+},
+{
+"id": "do_firatpen_gumus_gri",
+"ad": "Gümüş Gri",
+"grup": "Fıratpen PVC renkleri",
+"sinif": [
+"dograma"
+],
+"marka": "Fıratpen",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": true,
+"c": "#a7abae",
+"r": 0.42
+},
+{
+"id": "do_firatpen_siyah",
+"ad": "Siyah",
+"grup": "Fıratpen PVC renkleri",
+"sinif": [
+"dograma"
+],
+"marka": "Fıratpen",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": true,
+"c": "#1e1f21",
+"r": 0.42
+},
+{
+"id": "do_firatpen_smooth_antrasit",
+"ad": "Smooth Antrasit",
+"grup": "Fıratpen PVC renkleri",
+"sinif": [
+"dograma"
+],
+"marka": "Fıratpen",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": true,
+"c": "#3a3c3f",
+"r": 0.42
+},
+{
+"id": "do_firatpen_beyaz",
+"ad": "Beyaz",
+"grup": "Fıratpen PVC renkleri",
+"sinif": [
+"dograma"
+],
+"marka": "Fıratpen",
+"kod": null,
+"alt": "kod belirtilmemiş",
+"yaklasik": true,
+"c": "#f4f4f2",
+"r": 0.42
 }
 ],
 "urun": [
