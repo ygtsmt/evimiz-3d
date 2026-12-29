@@ -242,7 +242,7 @@ Drag: pointerdown on an item selects it at once and starts a drag; moves after 4
 
 Ready-made sets ("Hazir takim"): `takim_mutfak1..3`, `takim_banyo1`. `takim = {gizle:[regex of unit names], yer:[x,y,z]}`. Adding one hides matching units, removes another set with the same `gizle[0]`, puts the model at the fixed place. Cannot be dragged, turned or raised; parts can be recoloured. "Kaldir" brings the old units back (`sil`, L528).
 
-Own-item record in IndexedDB: `id 'ben_'+time, ad, tur, kalip, gor ('sablon' similar shape | 'foto' box with photo | 'glb'), olcu, yuk, renk, renkK (where the colour came from), nere{en,der,yuk: sayfa|link|foto|model|tahmin|sen}, resim, tam, foto (data urls), glb/glbVeri, url, magaza, fiyat, resimler, sekil, yuvarlak, ters, ustune, gomme, pm, aile (first version's id), eski, silik, eskiT`. Correcting an item makes a NEW record and hides the old one so undo and saved options still work; hidden records are erased after 7 days if no local layout or local option mentions them (L307).
+Own-item record in IndexedDB: `id 'ben_'+time, ad, tur, kalip, gor ('sablon' similar shape | 'foto' box with photo | 'glb' | 'tripo' real 3D made from the photo; then also `tripoVeri` glb, `tripoU` photo URL, `tripoM` model size), olcu, yuk, renk, renkK (where the colour came from), nere{en,der,yuk: sayfa|link|foto|model|tahmin|sen}, resim, tam, foto (data urls), glb/glbVeri, url, magaza, fiyat, resimler, sekil, yuvarlak, ters, ustune, gomme, pm, aile (first version's id), eski, silik, eskiT`. Correcting an item makes a NEW record and hides the old one so undo and saved options still work; hidden records are erased after 7 days if no local layout or local option mentions them (L307).
 
 ---
 ## 10. Saving
@@ -265,7 +265,7 @@ Shared store (`gezinti/ortak.js` <-> `yayin/api/ortak.js`, private Vercel Blob):
 - Limits: client packs under 4.1 MB (drops edit photo, then glb, if too big), server 4.4 MB, 300 options, name 60 chars, thumbnail under 120k chars.
 - Access: no login. Only same-origin browser calls or Origin exactly `http://localhost:8130` (`YEREL`, api/ortak.js L3). **Any other local port or 127.0.0.1 gets refused**; the app then keeps the option locally and says so.
 - **Local app on 8130 writes to the LIVE shared list.** Do trials/tests on another port (8123 is the habit), where the shared store is refused by design.
-`api/link` (POST) and `api/al` (GET photo/glb) are relative, served by `scripts/sunucu.py` locally and `yayin/api/*.py` online.
+`api/model3d` (POST start, GET ?id= poll; Tripo via fal.ai, key server-side only, 20/day), `api/link` (POST) and `api/al` (GET photo/glb) are relative, served by `scripts/sunucu.py` locally and `yayin/api/*.py` online.
 
 ---
 ## 11. window.EV and test hooks (L102)

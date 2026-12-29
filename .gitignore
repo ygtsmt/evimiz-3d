@@ -23,3 +23,5 @@ renders/
 yedek/
 test/cikti/*
 !test/cikti/.gitkeep
+# gercek 3D gunluk sayaci (scripts/sunucu.py)
+.model3d_sayac.json

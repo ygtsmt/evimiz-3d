@@ -328,6 +328,14 @@ Süreç
 - Karar: sitede şifre olmadığı için kapı ve döşeme okuması birlikte günde 40 ile sınırlı.
 - Ders: parkede tahtayı aynalayarak uzatmak kaleydoskop gibi durdu → parçalar birbirine eritilir. Büyük mermer plakayı dikişsiz doku yapmak ek yerlerini bulandırdı → tek büyük karo sayılır.
 
+# Bölüm 9: linkten gerçek 3D model, Tripo (29 Aralık akşamı)
+
+- İstek: armut koltuk linki (2'li velvet puf koltuk + ayak pufu) yapıştırıldı, sistem "İkili koltuk" çıkardı: "çıkardığı model birebir modellemeli". Sonra: "tripo ekle, fal key'i vereceğim, gerekli yerlerde kullan".
+- Yapıldı: "Görünümü" altında "Gerçek 3D (Tripo)". Seçili fotoğraf fal.ai Tripo h3.1'e gider (40 bin yüz, 2048 doku, PBR), model ~1,5 dk'da gelir, odaya o konur. Yeni tür "Armut koltuk" (armut, bean bag, playstation koltuğu, tembel koltuk); "2'li" yazsa da ikili kanepe sayılmaz.
+- Karar: anahtar yalnız sunucuda (canlıda Vercel `FAL_KEY`, burada `~/.fal_key`), istek yalnız aynı siteden, günde en çok 20 model. Fotoğraf sayfadan JPEG olarak gider: mağazanın sunucusundan çekmeyi denediğimizde Tripo "downstream error" verdi.
+- Karar: model eşit büyütülür (biçimi bozulmasın); ölçek sayfada yazan ölçülerden. Biri elle değiştirilince ötekiler oranla değişir, model yeniden yapılmaz.
+- Giriş-koridor zeminindeki yatay ton çizgisi: ışık haritaları sınırda aynıydı; çizgi iki odanın ayrı yansıma küpünden geliyordu. Giriş ile koridor artık tek küp paylaşıyor, pişirme gerekmedi.
+
 # Bölüm 8: ışık, lamba, priz (29 Aralık akşamı)
 
 - İstekler: "ışıklardan dolayı parkeler farklı gözüküyor"; "ışık açma kapatma olsun, prizde değil direkt lambaya tıklayınca"; "evdeki avizeleri kaldır, sadece lambalar kalsın"; "prizleri düzelt, daha detaylı ve iyi gözüksün, piyasada bilinen modelleri, renkleri ekle"; "ahşaplar yatay çizgisel, boylamasına olmalı"; "pimapen tek parça gibi değil, kasa ve kanat ayrı, pervazlı"; "koridordaki parkeler tek olsun, 2 parça değil".

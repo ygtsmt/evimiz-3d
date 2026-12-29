@@ -371,6 +371,7 @@ def turu(ad, sl, h1, og, bas, kat, kir, acik, yedek=()):
     r = next((x for x in (tur_bul(ad), tur_bul(sl), tur_bul(h1), tur_bul(og), tur_bul(ad, True), tur_bul(sl, True), tur_bul(bas), tur_bul(kat), *(tur_bul(k) for k in kir[::-1]), tur_bul(bas, True), *yedek, tur_bul(re.split(r"!|\n|\.\s+(?=[A-ZÇĞİÖŞÜ])", acik)[0][:160])) if x), None)
     if not r: return None, "", False
     t, soz = r; T = " " + re.sub(r"[^a-z0-9']+", " ", duz(" ".join((ad, sl, h1)))) + " "; var = lambda k: re.search(r"(?<![a-z0-9])(?:%s)" % k, T); kesin = False; otur = t["id"] in ("koltuk3", "koltuk2", "berjer")
+    if var(r"armut (?:koltu|puf|minder)|bean ?bag|playstation koltu|tembel koltu|sitzsack"): return TUR["armut"], soz, True   # 2'li armut koltuk ikili kanepe degildir
     if otur and t["id"] != "berjer":
         if var(r"kose|corner|sectional|l shaped|chaise longue"): t = TUR["kose"]
         elif var(r"tekli|tek kisilik|1 kisilik|1 seat"): t, kesin = TUR["berjer"], True

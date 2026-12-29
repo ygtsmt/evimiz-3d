@@ -28,6 +28,7 @@
   - Trendyol ve Amazon gibi siteler sayfayı programlara okutmuyor. O zaman ad linkten alınır, ölçüler tahmin edilir. Tam ölçü için ürün sayfasında ⌘A, ⌘C yapıp çıkan kutuya yapıştır.
   - Sonradan düzeltmek için eşyaya tıkla, "Ölçüsünü düzelt" de. Adı, türü, rengi ve fotoğrafı da oradan değişir. "Geri al" eski ölçüye döndürür.
 - **Linksiz eşya:** "Eşya ekle", "Kendi eşyan", "Linksiz ekle". Ölçüsünü elle yaz. Elinde .glb dosyası varsa gerçek modeli gelir.
+- **Gerçek 3D (Tripo):** linkten eklerken "Görünümü" altında "Gerçek 3D (Tripo)". Seçili fotoğraftan fal.ai'de gerçek 3D model yapılır (~0,30 $, ~1,5 dk), odaya o konur. Ölçüler modelin oranından çıkar; birini değiştirince ötekiler de oranla değişir.
 - **Seçenekler:** denediğin hali kaydet, sonra karşılaştır. Kaydettiklerin ortaktır: siteyi açan herkes görür, siler. Kaydetmediğin düzen yalnız o cihazda durur. Bilgisayarda eskiden kaydettiklerini "Ortak yap" ile siteye gönderirsin.
 
 ## Resimler
@@ -66,5 +67,6 @@ Balkonların fotoğrafı yoktu, o yüzden modelde yok.
 - Güncellemek: `.venv/bin/python scripts/yayinla.py`, sonra `cd yayin && vercel deploy --prod`. İlki `gezinti/` klasöründen `yayin/public` klasörünü üretir: ışık resimlerini ve modeli küçültür. `yayin/public` ve `yayin/py` elle değiştirilmez (`yayin/py/scripts/uc.py` hariç).
 - Sunucu parçaları: `yayin/api/link.py`, `yayin/api/al.py`, `yayin/api/ortak.js`. Sayfa tarafı `gezinti/ortak.js`.
 - Kapı ve döşeme fotoğrafını okuyan parçalar `yayin/api/kapi.js` ve `yayin/api/doseme.js` Claude kullanır (ortak kısım `yayin/api/_claude.js`). Anahtar yalnız Vercel'de durur: proje ayarları, Environment Variables, `ANTHROPIC_API_KEY`; ekledikten sonra yeniden yayınla. İkisi birlikte günde en çok 40 fotoğraf okur (`GUNLUK`). Bir okuma kabaca 3-8 sent.
+- Gerçek 3D (Tripo, fal.ai): `yayin/api/model3d.js` (canlı), `scripts/sunucu.py` `/api/model3d` (bu bilgisayar). Anahtar canlıda Vercel'de `FAL_KEY`, burada `~/.fal_key` (repoya girmez, ekrana yazılmaz). Günde en çok 20 model (canlıda Vercel Blob `model3d/<gün>.json`, burada `.model3d_sayac.json`). Bir model ~0,30 $, ~1,5 dk.
 - Silinen ortak kaydın gövdesi depoda kalır, gerekirse geri konabilir.
 - Yavaş hatta yükleme koparsa aynı komutu yeniden çalıştır, giden dosyalar tekrar gitmez.

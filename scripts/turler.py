@@ -11,6 +11,7 @@ t("koltuk2","İkili koltuk","koltuk2",[170,95,86],"2-sitzer|ikili koltuk|ikili k
 t("kose","Köşe koltuk","kose_sag",[285,170,86],"ecksofa|kose koltuk|kose takimi|kose koltuk takimi|l koltuk|kose kanepe|corner sofa|sectional|sectional sofa","kose",uzun="wd",sinir={"w":.56,"h":.42})
 t("berjer","Berjer","berjer",[78,84,92],"sessel|berjer|berjer koltuk|berjer koltugu|tekli koltuk|tekli kanepe|armchair|accent chair|tub chair|kanat koltuk|tv koltugu|baba koltugu|okuma koltugu|wing chair","tekli",uzun="wd",sinir={"h":.5})
 t("dinlenme","Dinlenme koltuğu","lounge",[80,92,95],"dinlenme koltugu|dinlenme koltuk|sallanan koltuk|sallanan sandalye|lounge chair|recliner|sezlong|josefin|rocking chair",uzun="wd",renksiz=1)
+t("armut","Armut koltuk","b:armut",[80,85,95],"armut koltuk|armut koltugu|armut puf|armut minder|bean bag|beanbag|bean bag chair|playstation koltugu|playstation koltuk|oyun koltugu armut|tembel koltuk|sitzsack",uzun="wd",esnek=1.3,izin="minder|oturma|kilif")
 t("puf","Puf","puf",[55,55,42],"puf|puff|puf koltuk|pouf|pouffe|ottoman|footstool|bank puf|yatak ucu puf|yatak ucu bench",uzun="wd",esnek=1.2,izin="minder|oturma")
 t("bank","Bank","b:bank",[110,42,46],"bank|bench|storage bench|antre banki|depolamali bank|bahce banki|yatak ucu banki",uzun="w",izin="oturma")
 t("sandalye","Sandalye","sandalye",[47,53,86],"stuhl|stuhle|sandalye|yemek sandalyesi|chair|dining chair|side chair",uzun="h",sinir={"h":.5})

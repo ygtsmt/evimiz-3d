@@ -164,6 +164,33 @@
 "renksiz": 1
 },
 {
+"id": "armut",
+"ad": "Armut koltuk",
+"kalip": "b:armut",
+"olcu": [
+80,
+85,
+95
+],
+"ara": [
+"armut koltuk",
+"armut koltugu",
+"armut puf",
+"armut minder",
+"bean bag",
+"beanbag",
+"bean bag chair",
+"playstation koltugu",
+"playstation koltuk",
+"oyun koltugu armut",
+"tembel koltuk",
+"sitzsack"
+],
+"uzun": "wd",
+"esnek": 1.3,
+"izin": "minder|oturma|kilif"
+},
+{
 "id": "puf",
 "ad": "Puf",
 "kalip": "puf",
