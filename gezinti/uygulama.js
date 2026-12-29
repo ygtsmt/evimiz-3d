@@ -134,16 +134,18 @@ async function isikYukle(mod) {
   const L = S.lm[mod] ||= {};
   await (L_[mod] ||= Promise.all(Object.entries(S.ev.isik[mod] || {}).map(async ([k, v]) => { const t = await inatla(() => TL.loadAsync(ISIK + v.f)); t.colorSpace = THREE.SRGBColorSpace; t.channel = 1; t.anisotropy = 4; L[k] = { t, k: v.k }; })).catch(e => { delete L_[mod]; throw e; }));
 }
-// eski esyanin cogu kaldirildiysa o odanin 'bos' isigina gec (duvarda dolap golgesi kalmasin)
-const bosMu = oda => { const e = S.ev.sokul?.[oda]; if (!e) return false; let t = 0, g = 0; for (const [b, a] of Object.entries(e)) { t += a; if (S.durum.gizli.includes(b)) g += a; } return g > t * .5; };
+// eski esya kaldirildiysa o odanin 'bos' isigina gec (duvarda dolap golgesi kalmasin)
+const bosMu = oda => { const e = S.ev.sokul?.[oda]; if (!e) return false; let t = 0, g = 0; for (const [b, a] of Object.entries(e)) { t += a; if (S.durum.gizli.includes(b)) g += a; } return g > Math.min(1, t * .5); };   // buyukce tek bir esya bile (1 m2 yuzey) kalksa bos oda isigi: yoksa dolabin golgesi duvarda kara leke kalir. Musluk, askilik gibi ufaklar degistirmez
 const isikSec = (L, b) => (b.lm && (b.lm.endsWith('_y') || S.ev.sokul?.[b.oda] && !(b.birim in S.ev.sokul[b.oda])) && bosMu(b.oda) && L[b.lm + '_b']) || L[b.lm];
 const GECE = new THREE.DataTexture(new Uint8Array([9, 11, 18, 255]), 1, 1); GECE.colorSpace = THREE.SRGBColorSpace; GECE.mapping = THREE.EquirectangularReflectionMapping; GECE.needsUpdate = true;
 let bosDurum = '', bosBekle;
 function bosDenetle() { clearTimeout(bosBekle); bosBekle = setTimeout(() => { const d = Object.keys(S.ev.sokul || {}).filter(bosMu).join(); if (d !== bosDurum) { bosDurum = d; isikUygula(); probKur(); } }, 60); }
 const isimaG = o => o.material.userData.isima ? (S.lamba[o.userData.b?.oda] ? 3 : S.isik === 'gece' ? 6 : .3) : 0;   /* lamba camı: acikken parlar */
+const ortDoku = {}, ortLamba = r => { const v = S.ev.odalar[r]?.lambaOrt; if (!v) return null; return ortDoku[r] ||= (() => { const t = new THREE.DataTexture(new Float32Array([...v, 1]), 1, 1, THREE.RGBAFormat, THREE.FloatType); t.needsUpdate = true; return t; })(); };   /* eski parcalarin (_t) kendi lamba isigi pisirilmedi: odanin ortalamasi, yoksa lamba yanarken simsiyah kaliyorlar */
 function lambaUygula(o) {   // o yuzeyin odasinin lambasi aciksa ayri pisirilmis lamba isigi eklenir (yalniz o odanin yuzeyleri)
-  const m = o.material, u = m.userData; if (!u.lmL) return; const k = (o.userData.b?.lm || '').replace(/_b$/, ''), l = S.lm.lamba?.[k], ac = l && S.lamba[k.split('_')[0]];
-  u.lmL.value = ac ? l.t : SIYAH; u.lmLk.value = ac ? l.k * Math.PI : 0;
+  const m = o.material, u = m.userData; if (!u.lmL) return; const b = o.userData.b || {}, l = S.lm.lamba && b.lm && isikSec(S.lm.lamba, b), ac = l && S.lamba[b.lm.split('_')[0]];   /* esyasi sokulmus odada lamba isigi da esyasiz (_b) */
+  const od = b.lm?.split('_')[0], t = !l && S.lm.lamba && b.lm?.endsWith('_t') && S.lamba[od] && ortLamba(od);
+  u.lmL.value = ac ? l.t : t || SIYAH; u.lmLk.value = ac ? l.k * Math.PI : t ? Math.PI : 0;
 }
 async function lambaDegis(oda) {   // lambaya tiklayinca o odanin lambasi acilir/kapanir (oturumluk, kayda yazilmaz)
   if (!S.ev.isik?.lamba) return; await isikYukle('lamba'); const ac = !S.lamba[oda]; for (const r of (S.ev.yenileme?.lamba_grup || []).find(g => g.includes(oda)) || [oda]) S.lamba[r] = ac;   /* giris ve koridor tek mekan: birlikte */ isikUygula(); clearTimeout(lambaDegis.b); lambaDegis.b = setTimeout(probKur, 250);
@@ -163,7 +165,10 @@ function probKur() {
   const env = {}, yeni = [];
   // tek mekan sayilan odalar (giris + koridor) tek kup paylasir: ayri kupler zeminin yansimasinda sinirda ton cizgisi birakiyordu
   const G = S.ev.yenileme?.lamba_grup || [], grup = id => G.find(g => g.includes(id) && g.every(r => S.ev.odalar[r])) || [id];
-  for (const id of Object.keys(S.ev.odalar)) { if (env[id]) continue; const g = grup(id), x = g.reduce((t, r) => t + S.ev.odalar[r].m[0], 0) / g.length, y = g.reduce((t, r) => t + S.ev.odalar[r].m[1], 0) / g.length; cc.position.copy(B(x, y, 1.35)); cc.update(R, sahne); const h = pm.fromCubemap(rt.texture); yeni.push(h); for (const r of g) env[r] = h.texture; }
+  // lambasi sonuk odanin kupu butun lambalar sonukken cekilir: komsunun yanan lambasi karanliga alismis gozle fayansta gri yama gibi parliyordu
+  const lam = S.lamba; let sonuk = false; const lamba = k => { if (k === sonuk) return; sonuk = k; S.lamba = k ? {} : lam; for (const o of S.yuzey) { if (o.material.isMeshPhysicalMaterial) o.material.emissiveIntensity = isimaG(o); lambaUygula(o); } KAPI.isik(); };
+  for (const id of Object.keys(S.ev.odalar)) { if (env[id]) continue; const g = grup(id); lamba(!g.some(r => lam[r])); const x = g.reduce((t, r) => t + S.ev.odalar[r].m[0], 0) / g.length, y = g.reduce((t, r) => t + S.ev.odalar[r].m[1], 0) / g.length; cc.position.copy(B(x, y, 1.35)); cc.update(R, sahne); const h = pm.fromCubemap(rt.texture); yeni.push(h); for (const r of g) env[r] = h.texture; }
+  lamba(false);
   R.toneMapping = tm; esyaG.visible = eg; tv.forEach(o => o.visible = false); sahne.background = ar; rt.dispose(); S.prob = env;
   for (const o of S.yuzey) if (o.material.isMeshPhysicalMaterial) { o.material.envMap = env[o.userData.b.oda] || env.hol; o.material.envMapIntensity = 1; o.material.needsUpdate = true; }
   for (const e of esyaG.children) esyaIsik(e); (S.probH || []).forEach(h => h.dispose()); S.probH = yeni;

@@ -9,6 +9,7 @@
 - **İç kapılar:** 7 iç kapının modeli (20 CNC desen), rengi, kasası, kolu seçiliyor; açılıp kapanıyor. Fotoğraftan kapı: Claude deseni okuyup çiziyor (canlı sitede açık, anahtar Vercel'de); anahtar yoksa köşeler elle gösterilip fotoğraf kaplanıyor.
 - **Fotoğraftan döşeme:** bir oda resminden zemin ve duvar kaplaması alınıp gerçek ölçüsünde eve döşeniyor (fayans, parke, düz doku). Claude yerini, boyunu, derzini, rengini okuyor; sayfa düzleştirip yeniden diziyor. Ölçü tahmindir, ekrandan değişir. Okuma olmazsa dört nokta elle konur. 11 resimle denendi (8 gerçek fotoğraf, 3 kendi evimizden görüntü).
 - **Lambalar ve prizler (29 Aralık akşamı):** avizeler kalktı, her odada sade plafonyer; lambaya tıklayınca o oda aydınlanır (ayrı pişirilmiş lamba ışığı); açılışta yalnız penceresiz yerlerin lambası yanık, giriş ile koridor birlikte yanar (aradaki zeminde ışık dikişi olmasın). Gündüz ışığı lambalar sönükken pişti, beyaz ayarı tek: koridordaki lamba lekesi ve oda oda parke ton farkı gitti. Priz ve anahtarlar kodla çiziliyor; 14 gerçek seri (Viko 4, Schneider Electric 3, Legrand 1, Makel 3, Günsan 3), 114 renk, çerçeve biçimi seriye göre.
+- **Işık hataları ve kablolar (29 Aralık akşamı, `isik-hata` dalı):** eski dolap kaldırılınca duvarda kalan kara leke gitti (lamba ışığının da eşyasız hali pişirildi; giriş, mutfak, banyo, tuvalet). Lamba kapalıyken penceresiz yerlerdeki kumlu karanlık gitti: `web_isik.py` ışık düşmemiş noktaları boş yer sanıp üstüne kum serpiyordu; artık yüzeyin gerçek alanı biliniyor, hafif ortam ışığı (`DOLGU`) ekleniyor. Bu yerler `data/yenileme.json` `los` listesinde. Salondaki yerde duran kablolar ile açık buat ve balkonlu odadaki kablo ucu yeni halde yok, "Tadilatsız hali"nde duruyor.
 - **Gerçek marka katalogları (29 Aralık):** 157 seçenek, marka marka gruplu, ad + kod + ebat görünüyor: AGT 13, Çamsan 14 parke; VitrA 19, Kalebodur 13, Çanakkale Seramik 12 karo; Filli Boya 20, Marshall 20 boya; Fıratpen 14 PVC rengi; Winhouse 3 (ustanın getirdiği numuneler, adlar Winhouse'un lamine tablosundan, ton numune fotoğrafından); RAL 16 ve Tosya Ahşap 16 kapı rengi. Kaynaklar `data/katalog_kaynak.json`. Renkler yaklaşık (çoğu addan tahmin; boyalarda markanın ekran rengi).
 - **Gerçek 3D (29 Aralık, `tripo-3d` dalı):** linkten eklerken "Gerçek 3D (Tripo)" seçilirse ürün fotoğrafından fal.ai Tripo ile gerçek model yapılıyor (~0,30 $, ~1,5 dk, günde en çok 20). Armut koltuk / puf / bean bag artık "Armut koltuk" türü (eskiden İkili koltuk sanılıyordu). Giriş-koridor zeminindeki ton çizgisi (iki ayrı yansıma küpü) giderildi.
 - **Kombide logolu magnet, arka plan müziği** (TikTok'un resmi oynatıcısı, "Sesi kapat" düğmesiyle).
@@ -25,13 +26,13 @@ Ev sahibi modeli gördü: "inanılmaz iyi olmuş".
 5. **Site şifresi:** ev sahibi "şifre koyma" dedi diye anlaşıldı, şifre yok.
 
 ## Hiç denenmeyenler
-- Gerçek 3D canlı sitede (Vercel `FAL_KEY` ve `api/model3d.js`) hiç çalıştırılmadı; yalnız bu bilgisayarda (8123) denendi.
 - Gerçek telefon ve gerçek Safari (yalnız bilgisayarda telefon boyutu, Chrome).
 - Windows ve Linux.
 - claude.ai/code bulut makinesinde sayfayı açıp ekran görüntüsü almak.
 
 ## Bilinen eksikler
-- Lamba ışığı yalnız kendi odasının yüzeylerine eklenir; komşu odaya sızan ışık yok. Penceresiz giriş ve koridor lamba kapalıyken loş.
+- Lamba ışığı yalnız kendi odasının yüzeylerine eklenir; komşu odaya sızan ışık yok. Penceresiz yerler lamba kapalıyken loş; oradaki hafif ortam ışığı gerçek değil, görünsün diye eklendi.
+- "Tadilatsız hali"nde eski kartonpiyerde gri lekeler var, mutfağın eski kapı kasası girişten bakınca siyah görünüyor (eski parçaların lamba ışığı pişirilmedi, odanın ortalaması veriliyor; mutfağın lambası sönükken kasa ışık almıyor).
 - Priz serilerinin çerçeve biçimi çoğunda resmi sayfada yazmıyor, tahmin (panelde "biçim tahmini").
 - Marka katalogu: Fıratpen, Filli Boya ve Marshall sitelerinde renk kodu yok ("kod belirtilmemiş"). RAL adları İngilizce (resmi Türkçe ad bulunamadı). Doku markanın gerçek deseni değil: aynı serbest lisanslı meşe/damar dokusu o tona boyanır. Balıksırtı parkede tahta ölçüsü dokuya göre yaklaşık. Marka ürünlerinin fiyatı ve stokta olup olmadığı bilinmiyor.
 - "Tadilatsız hali"nde duvar ve zeminin ışığı yeni hale göre pişti; eski kartonpiyer ve perdeliğin tavana düşen gölgesi yok (fark küçük). Eski kayıtlı seçenekler eski evle açılır.

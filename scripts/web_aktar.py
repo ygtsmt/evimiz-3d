@@ -1,5 +1,6 @@
 """ev.blend -> gezinti/data: ev.glb (geometri) + isik haritalari (.npy, sonra web_isik.py webp yapar) + birim listesi.
-Blender -b ev.blend -P scripts/web_aktar.py -- [--res 2048] [--samples 192] [--modlar gunduz,gece] [--odalar salon,mutfak] [--isiksiz]
+Blender -b ev.blend -P scripts/web_aktar.py -- [--res 2048] [--samples 192] [--modlar gunduz,gece] [--odalar salon,mutfak] [--isiksiz] [--los hol,koridor --los_ornek 1024]
+--los: penceresiz yerler; gun isigi yalniz kapidan gelir, az ornekle kumlu cikar. Bu odalarin gunduz haritalari --los_ornek ile pisirilir.
 """
 import json, math, sys, time
 from pathlib import Path
@@ -11,9 +12,11 @@ import render
 A = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
 opt = lambda k, d: A[A.index("--" + k) + 1] if "--" + k in A else d
 RES, SMP, MODS = int(opt("res", 2048)), int(opt("samples", 192)), opt("modlar", "gunduz,gece").split(",")
+LOS_N = int(opt("los_ornek", 1024))
 OUT = ROOT / "gezinti/data"; NP = ROOT / "data/isik_ham"; NP.mkdir(exist_ok=True, parents=True); (OUT / "isik").mkdir(exist_ok=True, parents=True)
 h = json.loads((ROOT / "data/house.json").read_text())
 YN = json.loads((ROOT / "data/yenileme.json").read_text()) if (ROOT / "data/yenileme.json").exists() else {}   # yenileme: eski birimler kendi isik haritasinda (_t), yenilerin adi _Yeni ile biter
+LOS = set(filter(None, opt("los", ",".join(YN.get("los", []))).split(",")))
 ESKI = set(YN.get("eski", []))
 rooms = {r["id"]: r["polygon"] for r in h["rooms"] if not r.get("outdoor")}
 sc = bpy.context.scene
@@ -324,6 +327,15 @@ if "--isiksiz" not in A:
                 if not render.lamba_modu(h, r, next((g for g in YN.get("lamba_grup", []) if r in g), ())): continue
                 for k in (r + "_y", r + "_e"):
                     if k in bake and k in ATL: pisir([bake[k]] + ([baken[k]] if k in baken else []), k, f"lamba_{k}")
+                # eski esyalari sokulmus oda: lamba isigi da esyasiz (yoksa dolabin golgesi duvarda kara leke kalir)
+                if r in KALAN and r + "_y" in ATL and r + "_e" in bake:
+                    sak = [q for q in (bake[r + "_e"], baken.get(r + "_e")) if q]
+                    for q in sak: q.hide_render = True
+                    KALAN[r].hide_render = False
+                    pisir([bake[r + "_y"]] + ([baken[r + "_y"]] if r + "_y" in baken else []), r + "_y", f"lamba_{r}_y_b")
+                    pisir([KALAN[r]], r + "_e", f"lamba_{r}_e_b")
+                    for q in sak: q.hide_render = False
+                    KALAN[r].hide_render = True
             continue
         render.isik_modu(mod == "gunduz", h)
         # bos 0: yenilenmis ev; 1: eski esyalari sokulmus oda (_b); 2: eski supurgelik, kartonpiyer, esikler (_t), yeniler saklanir
@@ -338,6 +350,7 @@ if "--isiksiz" not in A:
                 for q in kal: q.hide_render = False
             if bos == 2:
                 for q in TT: bake[q].hide_render = False
+            sc.cycles.samples = LOS_N if mod == "gunduz" and k.split("_")[0] in LOS else SMP
             t = time.time(); r_ = rz[k.removesuffix("_b")]; im = bpy.data.images.new("LM", r_, r_, alpha=False, float_buffer=True); im.colorspace_settings.name = "Non-Color"
             for m, i in nodes.items():
                 i.image = im; bpy.data.materials[m].node_tree.nodes.active = i
@@ -351,7 +364,7 @@ if "--isiksiz" not in A:
                 for q in kal: q.hide_render = True
             if bos == 2:
                 for q in TT: bake[q].hide_render = True
-            np.save(NP / f"{mod}_{k}.npy", a.astype(np.float16)); bpy.data.images.remove(im)
+            np.save(NP / f"{mod}_{k}.npy", a.astype(np.float16)); bpy.data.images.remove(im); sc.cycles.samples = SMP
             print("PISTI", mod, k, r_, "ort", round(float(a.mean()), 4), "maks", round(float(a.max()), 2), round(time.time() - t), "sn", flush=True)
     UVF.write_text(json.dumps(uvs))
     for o in [*bake.values(), *baken.values(), *KALAN.values()]:

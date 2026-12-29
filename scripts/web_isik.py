@@ -1,4 +1,5 @@
-"""data/isik_ham/*.npy -> gurultu temizle -> gezinti/data/isik/*.webp + ev.json (oda, yurunur alan, isik katsayilari)."""
+"""data/isik_ham/*.npy -> gurultu temizle -> gezinti/data/isik/*.webp + ev.json (oda, yurunur alan, isik katsayilari).
+[--odalar hol,koridor]: yalniz bu odalarin resimleri yeniden yazilir, digerleri ev.json'daki gibi kalir (hizli deneme; son hal icin secimsiz calistir)."""
 import json, sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -12,6 +13,11 @@ kilit = threading.Lock()
 R = Path(__file__).resolve().parent.parent; OUT = R / "gezinti/data"; h = json.loads((R / "data/house.json").read_text())
 AD = {"hol": "Giriş", "koridor": "Koridor", "salon": "Salon", "mutfak": "Mutfak", "banyo": "Banyo", "wc": "Tuvalet", "oda1": "Balkonlu oda", "oda2": "Orta oda", "oda3": "Giriş odası"}
 
+YL = json.loads((R / "data/yenileme.json").read_text()) if (R / "data/yenileme.json").exists() else {}
+LOS = set(YL.get("los", []))   # penceresiz yerler: gun isigi yalniz kapidan gelir
+DOLGU = .012   # bu yerlere eklenen hafif ortam isigi (goz karanliga alisinca gorulen kadar); lamba acikken fark edilmez
+SEC = set(filter(None, (sys.argv[sys.argv.index("--odalar") + 1] if "--odalar" in sys.argv else "").split(",")))
+
 
 def doldur(a, m):
     """bos texelleri cevreden yumusak doldur (it-cek piramidi)"""
@@ -22,6 +28,32 @@ def doldur(a, m):
     for c, w in P[-2::-1]:
         d = c + cv2.resize(d, (c.shape[1], c.shape[0]), interpolation=cv2.INTER_LINEAR) * (1 - np.clip(w, 0, 1)[..., None])
     return d
+
+
+def ort(x, m, s):
+    return cv2.GaussianBlur(x * (m[..., None] if x.ndim == 3 else m), (0, 0), s) / (np.maximum(cv2.GaussianBlur(m.astype(np.float32), (0, 0), s), 1e-3)[..., None] if x.ndim == 3 else np.maximum(cv2.GaussianBlur(m.astype(np.float32), (0, 0), s), 1e-3))
+
+
+def kapla(k):
+    """yuzeyin gercekten kapladigi texeller: ayni UV'li butun pisirmelerin birlesimi. Los odada isik dusmemis texel bos yer degil, karanlik yuzeydir;
+    tek pisirmeye bakilirsa bos sanilip parlak kumla dolduruluyordu (duvarlar yanik gibi benekli)."""
+    b = k.removesuffix("_b"); m = None
+    for f in [R / f"data/isik_ham/{q}_{b}{e}.npy" for q in ("gunduz", "lamba") for e in ("", "_b")]:
+        if f.exists():
+            x = np.load(f).max(2) > 0; m = x if m is None else m | x
+    return cv2.morphologyEx(m.astype(np.uint8), cv2.MORPH_CLOSE, np.ones((3, 3), np.uint8)).astype(bool)
+
+
+def los_isik(k):
+    """penceresiz yerin gunduz isigi: tek tuk parlayan texelleri kis, temizle, lamba isiginin yumusak biciminde (koseler koyu) ortam isigi ekle -> isik, kaplanan"""
+    a = np.load(R / f"data/isik_ham/gunduz_{k}.npy").astype(np.float32) * B0; m = kapla(k)
+    a = np.minimum(a, 25 * ort(a.mean(2), m, 8)[..., None] + 1e-4)
+    with kilit:
+        t = np.clip(temizle(doldur(a, m)), 0, None)
+    f = next((f for f in (R / f"data/isik_ham/lamba_{k}.npy", R / f"data/isik_ham/lamba_{k.removesuffix('_b')}.npy") if f.exists()), None); g = 1.
+    if f is not None:
+        L = ort(np.load(f).astype(np.float32).mean(2), m, 3); g = .55 + .45 * np.clip(L / max(float(np.median(L[m])), 1e-6), 0, 1.6)[..., None]
+    return (t + DOLGU * g).astype(np.float32), m
 
 
 def beyaz(mod, oda):
@@ -39,7 +71,7 @@ def poz(mod, oda, lamba=False):
     lamba: o odanin lambasi da acikken (gun + lamba)."""
     f = R / f"data/isik_ham/{mod}_{oda}_y.npy"
     if not f.exists(): return 1.
-    a = np.load(f).astype(np.float32)
+    a = LI[oda + "_y"][0] * LI[oda + "_y"][1][..., None] if mod == "gunduz" and oda in LOS else np.load(f).astype(np.float32)
     fl = R / f"data/isik_ham/lamba_{oda}_y.npy"
     if lamba and fl.exists(): a = a + np.load(fl).astype(np.float32)
     a = a.mean(2); a = a[a > 1e-4]
@@ -47,18 +79,23 @@ def poz(mod, oda, lamba=False):
 
 
 def tek(f):
-    mod, k = f.stem.split("_", 1); a = np.load(f).astype(np.float32) * BA[(mod, k.split("_")[0])]; m = a.max(2) > 1e-6
-    if k.endswith(("_y", "_y_b")):   # esyanin arkasinda kalan kapkara yer: esya kaldirilinca leke gorunmesin diye cevresiyle doldur
-        g = lambda x, s: cv2.GaussianBlur(x, (0, 0), s); L = a.mean(2); yer = g(L * m, 2) / np.maximum(g(m.astype(np.float32), 2), 1e-3); bol = g(L * m, 45) / np.maximum(g(m.astype(np.float32), 45), 1e-3)
-        m &= ~((yer < .10 * bol) & (yer < .25 * np.median(L[m])) & m); m = cv2.erode(m.astype(np.uint8), np.ones((3, 3), np.uint8)).astype(bool) | (m & (cv2.boxFilter(m.astype(np.float32), -1, (5, 5)) < .45))
+    mod, k = f.stem.split("_", 1); los = mod == "gunduz" and k.split("_")[0] in LOS
+    if los: a, m = LI.get(k) or los_isik(k); m = m.copy()
+    else: a = np.load(f).astype(np.float32) * BA[(mod, k.split("_")[0])]; m = a.max(2) > 1e-6
+    if k.endswith(("_y", "_y_b")):   # esyanin arkasinda kalan kapkara yer: esya kaldirilinca leke gorunmesin diye cevresiyle doldur.
+        # esik yalniz kapkara yeri tutmali: ortancanin .25'i iken los ama saglam duvar (salon kapisinin yani) yama yama parliyordu
+        g = lambda x, s: cv2.GaussianBlur(x, (0, 0), s); L = a.mean(2); yer = g(L * m, 5) / np.maximum(g(m.astype(np.float32), 5), 1e-3); bol = g(L * m, 45) / np.maximum(g(m.astype(np.float32), 45), 1e-3)
+        m &= ~((yer < .10 * bol) & (yer < .12 * np.median(L[m])) & m); m = cv2.erode(m.astype(np.uint8), np.ones((3, 3), np.uint8)).astype(bool) | (m & (cv2.boxFilter(m.astype(np.float32), -1, (5, 5)) < .45))
     if not m.any(): m[:] = True
     d = doldur(a, m); wm = cv2.GaussianBlur(m.astype(np.float32), (0, 0), 2.5); bl = cv2.GaussianBlur(a * m[..., None], (0, 0), 2.5) / np.maximum(wm, 1e-4)[..., None]
     # dolguya da ayni kumlanmayi serp: OIDN dar yuzeydeki gurultuyu doku sanip birakmasin
     r = (a / np.maximum(bl, 1e-5))[m & (wm > .9) & (bl.mean(2) > 1e-3)]
-    if len(r) > 500:
+    if len(r) > 500 and not los:
         r = np.clip(r, 0, 5); r /= r.mean(0); d[~m] *= r[np.random.default_rng(1).integers(0, len(r), int((~m).sum()))]
-    with kilit:
-        t = np.clip(temizle(d), 0, None)
+    if los: t = d   # los_isik temizledi
+    else:
+        with kilit:
+            t = np.clip(temizle(d), 0, None)
     s = min(float(np.percentile(t[m], 99.7)), 6 / PZ[(mod, k.split("_")[0])])   # ekranda zaten beyaza patlayan parlaklik 8 biti yemesin
     lin = np.clip(t / s, 0, 1); e = np.where(lin <= .0031308, lin * 12.92, 1.055 * lin ** (1 / 2.4) - .055)
     n = f"{mod}_{k}.webp"; e = e * 255 + np.random.default_rng(2).random(e.shape[:2])[..., None]   # yarim basamak serpme: duvarda bant izi olmasin
@@ -66,14 +103,19 @@ def tek(f):
     return mod, k, {"f": n, "k": round(s, 5)}
 
 
-isik = {}
+sec = lambda f: not SEC or f.stem.split("_")[1] in SEC or f.stem.split("_", 1)[1] not in ONC.get(f.stem.split("_")[0], {})   # listede olmayan yeni dosya her durumda yazilir
+isik = {}; ONC = json.loads((OUT / "ev.json").read_text())["isik"] if SEC else {}
 fs = sorted((R / "data/isik_ham").glob("*.npy"))
 if not fs: raise SystemExit("data/isik_ham bos: isik resimleri silinmesin diye durdum. Once isigi pisir (scripts/gezinti_yap.sh) ya da ev.json dosyasini elle duzenle.")
-PZ = {q: (poz("gunduz", q[1], True) if q[0] == "lamba" else poz(*q)) for q in {(f.stem.split("_")[0], f.stem.split("_")[1]) for f in fs}}
 B0 = beyaz("gunduz", None)   # tek beyaz ayari: lamba isigi da ayni ayarla (sicak kalir)
+LI = {o + "_y": los_isik(o + "_y") for o in sorted(LOS) if (R / f"data/isik_ham/gunduz_{o}_y.npy").exists()}
+PZ = {q: (poz("gunduz", q[1], True) if q[0] == "lamba" else poz(*q)) for q in {(f.stem.split("_")[0], f.stem.split("_")[1]) for f in fs}}
 BA = {q: B0 for q in {(f.stem.split("_")[0], f.stem.split("_")[1]) for f in fs}}; print("beyaz ayari", [round(float(x), 3) for x in B0])
 with ThreadPoolExecutor(4) as ex:
-    for mod, k, v in ex.map(tek, fs):
+    for f in fs:
+        q = f.stem.split("_", 1)
+        if not sec(f): isik.setdefault(q[0], {})[q[1]] = ONC[q[0]][q[1]]
+    for mod, k, v in ex.map(tek, [f for f in fs if sec(f)]):
         isik.setdefault(mod, {})[k] = v
 odalar = {r["id"]: r for r in h["rooms"] if not r.get("outdoor")}
 P = {k: Polygon(r["polygon"]) for k, r in odalar.items()}
